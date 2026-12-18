@@ -182,3 +182,20 @@ html{scroll-padding-top:124px}
   header.nav .wrap{height:54px}
   header.nav .regionbar .wrap{height:40px}
 }
+
+/* 依地區下拉：點地區展開該區國家 */
+.regionbar .caret{display:inline-block;width:6px;height:6px;margin-left:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.6;transition:transform .15s}
+.regionbar a[aria-expanded=true]{background:color-mix(in srgb,var(--lapis) 14%,transparent)}
+.regionbar a[aria-expanded=true] .caret{transform:rotate(-135deg) translateY(-1px)}
+.region-menu{border-top:1px solid var(--line);background:var(--card)}
+.region-menu .wrap{display:flex;flex-wrap:wrap;gap:6px;padding-top:12px;padding-bottom:14px}
+.region-menu a{font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);background:var(--paper,transparent)}
+.region-menu a small{font-size:11px;color:var(--mute);margin-left:5px}
+.region-menu a:hover{border-color:var(--lapis);color:var(--lapis-deep)}
+.region-menu a.rm-all{background:var(--lapis-deep);border-color:var(--lapis-deep);color:#fff}
+.region-menu a.rm-all small{color:#c9d3f2}
+.place-chips{display:flex;flex-wrap:wrap;gap:6px;margin:-6px 0 22px}
+.place-chips a{font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink)}
+.place-chips a small{font-size:11px;color:var(--mute);margin-left:5px}
+.place-chips a:hover{border-color:var(--lapis);color:var(--lapis-deep)}
+.sec-h h1 .en{font-size:.55em;color:var(--mute);font-weight:500;margin-left:6px}

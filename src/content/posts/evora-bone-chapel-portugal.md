@@ -58,4 +58,18 @@ faq:
 - **開放時間**：每天 9:00～17:00，夏季延長到 18:30
 - **門票**：成人 6 歐元，含禮拜堂、小型博物館和觀景台
 
+## 葡萄牙其他人骨教堂
+
+埃武拉這間最有名、也最大，但葡萄牙還有很多大大小小的人骨教堂，網路資訊不多。成因多半是原本的地下墓穴滿了，就把白骨拿出來當裝飾，騰出空間。自駕葡萄牙南部可以順路參觀（以下是 2024 年 11 月的價格）：
+
+| 教堂 | 搜尋關鍵字 | 門票 |
+|---|---|---|
+| 埃武拉（最大） | Capela dos Ossos (Évora) | 6 歐元 |
+| 法羅 | Capela dos Ossos de Faro | 2 歐元 |
+| Alcantarilha（法羅和拉各斯之間） | Capela dos Ossos, Alcantarilha | 免費 |
+
+Alcantarilha 這間很小，從路邊就看得到裡面一堆骨頭，而且沒有玻璃隔開，近到手可以摸到，晚上經過應該會嚇到。**開放時間不固定，去之前先查**，我第一次經過埃武拉和法羅都剛好遇到關門。
+
+<figure><img src="/images/posts/faro-bone-chapel-wall.webp" alt="小禮拜堂裡用頭骨砌成的牆" width="1200" height="1600" loading="lazy"><figcaption>南部的小型人骨教堂</figcaption></figure>
+
 夏天的葡萄牙還可以去內陸玩水，看 [葡萄牙中部河灘](/posts/portugal-river-beaches/)；物價看 [葡萄牙物價與淡季旅遊](/posts/portugal-cost-of-living-low-season/)。

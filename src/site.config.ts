@@ -71,3 +71,12 @@ export const AFFILIATES = [
   { group: 'gear', name: '萬用薄紗巾', code: '保暖、包頭、當沙灘巾', icon: 'scarf', url: 'https://s.shopee.tw/BWE990slz' },
   { group: 'gear', name: 'eSIM 網卡', code: '出國上網用', icon: 'sim', url: 'https://s.shopee.tw/AUwQSFAKrz' },
 ];
+
+// 首頁精選文章：第一篇是大卡，其餘依序。改這裡就能換
+export const FEATURED = [
+  { slug: '405-days-40-countries-travel-budget', label: '旅費總整理' },
+  { slug: 'egypt-33-days-itinerary-budget', label: '路線抄作業' },
+  { slug: 'africa-visa-guide-9-countries', label: '簽證攻略' },
+  { slug: 'afghanistan-women-story', label: '路上的人' },
+  { slug: 'travel-the-world-1800-a-day', label: '窮遊心法' },
+];

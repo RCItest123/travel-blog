@@ -3,8 +3,8 @@ title: 蘇格蘭勒威克 Lerwick 一日遊：郵輪靠港，走路就能逛、�
 description: 勒威克（Lerwick）是蘇格蘭最北的城鎮、雪特蘭群島首府，郵輪停靠一天走路就能玩完。整理免費的雪特蘭博物館、夏洛特堡、Clickimin 石塔、Knab 海岬步道和小海灘，公車單趟 1.5～2 英鎊。
 date: 2025-08-12
 country: cruise
-countryName: 英國蘇格蘭
-countryEn: Scotland
+countryName: 英國
+countryEn: United Kingdom
 city: 勒威克
 cityEn: Lerwick
 topics: [budget]

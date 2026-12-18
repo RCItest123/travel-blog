@@ -33,3 +33,24 @@ export function related(post: Post, all: Post[], n = 5) {
     .slice(0, n)
     .map(([, p]) => p);
 }
+
+// 文章裡的國家（多國文章用「、」分開）。泛稱不當成國家
+const NOT_COUNTRY = new Set(['環遊世界', '郵輪', '非洲', '中東', '中亞', '申根區', '非洲郵輪', '北歐郵輪', '巴爾幹半島']);
+export const slugify = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export function postCountries(p: Post) {
+  const names = (p.data.countryName ?? '').split('、').map((s) => s.trim()).filter(Boolean);
+  const ens = (p.data.countryEn ?? '').split(/\s+and\s+|,\s*/).map((s) => s.trim());
+  return names
+    .map((name, i) => ({ name, en: ens[i] ?? ens[0] ?? name, region: p.data.country }))
+    .filter((c) => !NOT_COUNTRY.has(c.name))
+    .map((c) => ({ ...c, slug: slugify(c.en) || slugify(c.name) }));
+}
+// 每個地區底下的國家與篇數
+export function countryIndex(all: Post[]) {
+  const map = new Map<string, { name: string; en: string; slug: string; region: string; posts: Post[] }>();
+  for (const p of all) for (const c of postCountries(p)) {
+    const e = map.get(c.slug) ?? { ...c, posts: [] };
+    e.posts.push(p); map.set(c.slug, e);
+  }
+  return [...map.values()].sort((a, b) => b.posts.length - a.posts.length);
+}

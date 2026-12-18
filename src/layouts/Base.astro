@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE, COUNTRIES, TOPICS } from '../site.config';
-import { u, livePosts } from '../lib';
+import { u, livePosts, countryIndex } from '../lib';
 import Bubble from '../components/Bubble.astro';
 
 interface Props {
@@ -14,7 +14,8 @@ interface Props {
 }
 const { title, description, image, type = 'website', jsonld = [], noindex = false } = Astro.props;
 const all = await livePosts();
-const regionBar = Object.entries(COUNTRIES).map(([k, v]) => ({ k, v, n: all.filter((p) => p.data.country === k).length })).filter((r) => r.n > 0);
+const places = countryIndex(all);
+const regionBar = Object.entries(COUNTRIES).map(([k, v]) => ({ k, v, n: all.filter((p) => p.data.country === k).length, cs: places.filter((c) => c.region === k) })).filter((r) => r.n > 0);
 const brand = `${SITE.name} ${SITE.nameEn}`;
 const fullTitle = title === brand ? title : `${title}｜${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -79,8 +80,31 @@ const personLd = {
   </nav>
   <nav class="regionbar" aria-label="依地區的故事"><div class="wrap">
     <span>依地區</span>
-    {regionBar.map((r) => <a href={u(`/country/${r.k}/`)} aria-current={Astro.url.pathname.startsWith(u(`/country/${r.k}/`)) ? 'page' : undefined}>{r.v}<small>{r.n}</small></a>)}
-  </div></nav>
+    {regionBar.map((r) => <a href={u(`/country/${r.k}/`)} data-region={r.cs.length > 1 ? r.k : undefined} aria-expanded={r.cs.length > 1 ? 'false' : undefined} aria-current={Astro.url.pathname.startsWith(u(`/country/${r.k}/`)) ? 'page' : undefined}>{r.v}<small>{r.n}</small>{r.cs.length > 1 && <i class="caret" aria-hidden="true"></i>}</a>)}
+  </div>
+  {regionBar.filter((r) => r.cs.length > 1).map((r) => (
+    <div class="region-menu" id={`rm-${r.k}`} hidden>
+      <div class="wrap">
+        <a class="rm-all" href={u(`/country/${r.k}/`)}>全部{r.v} <small>{r.n} 篇</small></a>
+        {r.cs.map((c) => <a href={u(`/place/${c.slug}/`)}>{c.name}<small>{c.posts.length}</small></a>)}
+      </div>
+    </div>
+  ))}
+  </nav>
+  <script>
+    const bar = document.querySelector('nav.regionbar:not(.topicbar)');
+    const close = () => bar?.querySelectorAll('[data-region]').forEach((a) => { a.setAttribute('aria-expanded', 'false'); document.getElementById('rm-' + a.getAttribute('data-region'))?.setAttribute('hidden', ''); });
+    bar?.querySelectorAll<HTMLAnchorElement>('[data-region]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const open = a.getAttribute('aria-expanded') === 'true';
+        close();
+        if (!open) { a.setAttribute('aria-expanded', 'true'); document.getElementById('rm-' + a.dataset.region)?.removeAttribute('hidden'); }
+      });
+    });
+    document.addEventListener('click', (e) => { if (!bar?.contains(e.target as Node)) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+  </script>
   </header>
   <slot />
   <Bubble />
