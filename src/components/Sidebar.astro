@@ -1,0 +1,20 @@
+---
+import { SITE, AFFILIATES } from '../site.config';
+import { postUrl, type Post } from '../lib';
+const { posts = [], title = '熱門文章' } = Astro.props as { posts?: Post[]; title?: string };
+---
+<aside>
+  <div class="box">
+    <div class="me"><span class="avatar" style="width:64px;height:64px;font-size:24px;border:0">旅</span><div><b>關於版主</b><div class="note">{SITE.author}</div></div></div>
+    <p style="margin:0 0 12px;font-size:15px">{SITE.authorIntro}</p>
+    <a class="btn" style="width:100%" href={SITE.facebook} rel="noopener">追蹤粉專</a>
+  </div>
+  {posts.length > 0 && (
+    <div class="box"><h3>{title}</h3><ol class="rank">{posts.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ol></div>
+  )}
+  <div class="box"><h3>旅遊平台優惠</h3>
+    {AFFILIATES.map((a) => (
+      <div class="code"><div><div class="note">{a.name}</div><b>{a.code}</b></div>{a.url && <a class="btn sea" style="min-height:36px;font-size:13px" href={a.url} rel="sponsored noopener">前往</a>}</div>
+    ))}
+  </div>
+</aside>

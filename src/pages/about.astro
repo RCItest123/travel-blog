@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.config';
+---
+<Base title="關於我" description={`${SITE.author}的介紹：${SITE.authorIntro}`}>
+<main class="wrap page">
+  <h1>關於我</h1>
+  <p>{SITE.authorIntro}</p>
+  <p>這裡的每一篇文章都是我自己走過、自己付錢的旅行（合作邀約會另外標示）。價格一律寫查價當日的含稅總價，並附上查價來源。</p>
+  <p>粉專：<a href={SITE.facebook} rel="noopener">{SITE.facebook}</a></p>
+</main>
+</Base>

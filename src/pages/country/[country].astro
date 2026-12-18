@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { SITE, COUNTRIES } from '../../site.config';
+import { livePosts } from '../../lib';
+
+export async function getStaticPaths() {
+  const all = await livePosts();
+  return Object.entries(COUNTRIES).map(([country, name]) => ({
+    params: { country },
+    props: { name, posts: all.filter((p) => p.data.country === country) },
+  }));
+}
+const { name, posts } = Astro.props;
+---
+<Base title={`${name}旅遊攻略與自由行日記`} description={`${SITE.author}的${name}自由行日記：行程安排、交通、住宿與花費，全部是親自走過的第一手心得。`} noindex={posts.length === 0}>
+<main class="wrap sec">
+  <div class="sec-h"><h1>{name}旅遊攻略與自由行日記</h1><span class="note">共 {posts.length} 篇</span></div>
+  {posts.length ? <div class="posts">{posts.map((p) => <PostCard post={p} />)}</div> : <div class="empty">{name}的文章還在整理中。</div>}
+</main>
+</Base>

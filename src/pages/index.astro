@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import Sidebar from '../components/Sidebar.astro';
+import { SITE, COUNTRIES } from '../site.config';
+import { livePosts, u } from '../lib';
+const posts = await livePosts();
+const count = (k: string) => posts.filter((p) => p.data.country === k).length;
+---
+<Base title={SITE.name} description={`${SITE.tagline}。${SITE.authorIntro}`}>
+<main>
+  <section class="hero"><div class="wrap">
+    <div>
+      <div style="display:flex;align-items:center;gap:14px"><span class="avatar">旅</span><span class="tag">{SITE.author}的旅行筆記</span></div>
+      <h1>嗨，我是{SITE.author}。<br />這裡記錄我走過的每一趟旅行</h1>
+      <p>{SITE.tagline}，也分享我自己訂票時找到的便宜機票和行程。</p>
+      <a class="btn" href="#latest">看我的旅行日記 →</a>
+      <div class="meta"><span>寫了 {posts.length} 篇遊記</span><span>{Object.keys(COUNTRIES).filter((k) => count(k)).length} 個國家與地區</span></div>
+    </div>
+    <svg viewBox="0 0 600 420" role="img" aria-label="城堡與飛機插畫">
+      <rect width="600" height="420" fill="#ffd9b8"/><circle cx="470" cy="110" r="56" fill="#ff6a3d"/>
+      <path d="M0 300 Q150 240 300 290 T600 270 V420 H0Z" fill="#7fc4b8"/><path d="M0 340 Q160 300 320 340 T600 330 V420 H0Z" fill="#0f5560"/>
+      <g fill="#10262c"><rect x="215" y="250" width="170" height="60"/><path d="M195 250 L300 214 L405 250Z"/><rect x="240" y="186" width="120" height="30"/><path d="M222 188 L300 156 L378 188Z"/><rect x="262" y="130" width="76" height="28"/><path d="M246 132 L300 100 L354 132Z"/></g>
+      <g fill="#ffd9b8"><rect x="236" y="266" width="14" height="18"/><rect x="266" y="266" width="14" height="18"/><rect x="320" y="266" width="14" height="18"/><rect x="350" y="266" width="14" height="18"/><rect x="290" y="276" width="20" height="34"/></g>
+      <path d="M120 120 l60 -20 l12 6 l-30 18 l40 6 l8 -8 l8 2 l-6 14 l-80 -6 z" fill="#fff"/>
+      <path d="M40 150 Q90 120 125 128" stroke="#fff" stroke-width="3" stroke-dasharray="6 8" fill="none"/>
+      <g fill="#fff" opacity=".9"><ellipse cx="90" cy="70" rx="40" ry="12"/><ellipse cx="380" cy="60" rx="34" ry="10"/></g>
+    </svg>
+  </div></section>
+
+  <nav class="wrap chips" aria-label="依國家瀏覽">
+    {Object.entries(COUNTRIES).map(([k, v]) => <a href={u(`/country/${k}/`)}>{v}（{count(k)}）</a>)}
+  </nav>
+
+  <section class="sec" id="latest" style="padding-top:8px"><div class="wrap main2">
+    <div>
+      <div class="sec-h"><h2>最新旅行日記</h2></div>
+      {posts.length ? <div class="posts">{posts.map((p) => <PostCard post={p} />)}</div>
+        : <div class="empty">第一篇旅行日記即將上線。</div>}
+    </div>
+    <Sidebar posts={posts.slice(0, 5)} />
+  </div></section>
+
+  <section class="collab"><div class="wrap">
+    <div><h2>品牌合作與業配</h2><p style="margin:0 0 18px;font-size:17px">開放旅宿體驗、航空與旅行社專案、票券與 eSIM 開箱、觀光單位活動合作。</p>
+      <a class="btn" href={u('/collab/')}>看合作方式</a></div>
+    <div class="stats"><div><b>{posts.length}</b>篇文章</div><div><b>{Object.keys(COUNTRIES).filter((k) => count(k)).length}</b>個地區</div><div><b>—</b>粉專追蹤</div></div>
+  </div></section>
+</main>
+</Base>

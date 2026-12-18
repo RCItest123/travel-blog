@@ -1,0 +1,63 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import { SITE, COUNTRIES } from '../../site.config';
+import { livePosts, related, fmt, u, type Post } from '../../lib';
+
+export async function getStaticPaths() {
+  const all = await livePosts();
+  return all.map((post) => ({ params: { slug: post.id }, props: { post, all } }));
+}
+const { post, all } = Astro.props as { post: Post; all: Post[] };
+const d = post.data;
+const { Content, headings } = await render(post);
+const toc = headings.filter((h) => h.depth === 2);
+const rel = related(post, all);
+const cName = COUNTRIES[d.country] ?? d.country;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const abs = (p: string) => new URL(u(p), Astro.site).href;
+const words = (post.body ?? '').length;
+
+const jsonld: object[] = [
+  {
+    '@context': 'https://schema.org', '@type': 'BlogPosting',
+    headline: d.title, description: d.description,
+    datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
+    author: { '@type': 'Person', name: SITE.author, url: abs('/about/') },
+    publisher: { '@type': 'Person', name: SITE.author },
+    mainEntityOfPage: url, inLanguage: SITE.lang,
+    ...(d.cover ? { image: abs(d.cover) } : {}),
+    keywords: d.tags.join(','),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首頁', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: cName, item: abs(`/country/${d.country}/`) },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+    ],
+  },
+];
+if (d.faq.length) jsonld.push({
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
+---
+<Base title={d.title} description={d.description} image={d.cover ? u(d.cover) : undefined} type="article" jsonld={jsonld} noindex={d.draft}>
+<main class="wrap art">
+  <article>
+    <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${d.country}/`)}>{cName}</a>{d.city && ` › ${d.city}`}</nav>
+    <h1>{d.title}</h1>
+    <div class="byline"><span>我親自走過・作者：<a href={u('/about/')}>{SITE.author}</a></span><span>發布：{fmt(d.date)}</span>{d.updated && <span>最後更新：{fmt(d.updated)}</span>}<span>閱讀約 {Math.max(1, Math.round(words / 500))} 分鐘</span></div>
+    {d.affiliate && <div class="disc">本文含聯盟行銷連結，透過連結購買我會獲得少量分潤，不影響你的價格。文中價格為查價當日含稅總價。</div>}
+    {d.cover && <img src={u(d.cover)} alt={d.coverAlt ?? d.title} width="1200" height="750" fetchpriority="high" />}
+    {d.summary.length > 0 && <div class="tldr"><h2>30 秒懶人包</h2><ul>{d.summary.map((s) => <li>{s}</li>)}</ul></div>}
+    {toc.length > 2 && <nav class="toc" aria-label="文章目錄"><b>文章目錄</b><ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}
+    <div class="body"><Content /></div>
+    {d.faq.length > 0 && <section class="body faq"><h2 id="faq">常見問題</h2>{d.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>}
+    <div class="author"><span class="avatar" style="border:0">旅</span><div><b>關於作者：{SITE.author}</b><p style="margin:4px 0 0;font-size:15px">{SITE.authorIntro}</p></div></div>
+  </article>
+  <div><div class="sticky"><Sidebar posts={rel} title="延伸閱讀" /></div></div>
+</main>
+</Base>
