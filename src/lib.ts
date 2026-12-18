@@ -22,7 +22,9 @@ export async function livePosts() {
 // 相關文章：同國家優先，再來同標籤
 export function related(post: Post, all: Post[], n = 5) {
   const score = (p: Post) =>
-    (p.data.country === post.data.country ? 3 : 0) +
+    (p.data.countryName && p.data.countryName === post.data.countryName ? 4 : 0) +
+    (p.data.country === post.data.country ? 2 : 0) +
+    p.data.topics.filter((t) => post.data.topics.includes(t)).length * 2 +
     p.data.tags.filter((t) => post.data.tags.includes(t)).length;
   return all
     .filter((p) => p.id !== post.id)

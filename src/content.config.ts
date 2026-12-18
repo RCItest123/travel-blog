@@ -9,7 +9,9 @@ const posts = defineCollection({
     description: z.string(),                 // 搜尋結果摘要（建議 70～120 字）
     date: z.coerce.date(),                   // 發布日期
     updated: z.coerce.date().optional(),     // 最後更新日期
-    country: z.string(),                     // 對應 site.config.ts 的 COUNTRIES
+    country: z.string(),                     // 地區，對應 site.config.ts 的 COUNTRIES
+    countryName: z.string().optional(),      // 實際國家，例如 伊朗、玻利維亞
+    topics: z.array(z.string()).default([]), // 主題，對應 site.config.ts 的 TOPICS
     city: z.string().optional(),
     tags: z.array(z.string()).default([]),
     cover: z.string().optional(),            // 封面圖路徑，例如 /images/osaka/cover.webp

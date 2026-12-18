@@ -2,49 +2,68 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
-import { SITE, COUNTRIES } from '../site.config';
+import { SITE, COUNTRIES, TOPICS } from '../site.config';
 import { livePosts, u } from '../lib';
 const posts = await livePosts();
 const count = (k: string) => posts.filter((p) => p.data.country === k).length;
+const tcount = (k: string) => posts.filter((p) => p.data.topics.includes(k)).length;
 ---
-<Base title={SITE.name} description={`${SITE.tagline}。${SITE.authorIntro}`}>
+<Base title={`${SITE.name} ${SITE.nameEn}`} description={`${SITE.tagline}。${SITE.authorIntro}`}>
 <main>
   <section class="hero"><div class="wrap">
     <div>
-      <div style="display:flex;align-items:center;gap:14px"><span class="avatar">旅</span><span class="tag">{SITE.author}的旅行筆記</span></div>
-      <h1>嗨，我是{SITE.author}。<br />這裡記錄我走過的每一趟旅行</h1>
-      <p>{SITE.tagline}，也分享我自己訂票時找到的便宜機票和行程。</p>
+      <div style="display:flex;align-items:center;gap:14px"><span class="avatar">涵</span><span class="tag">{SITE.nameEn}</span></div>
+      <h1>只想用自己的眼睛<br />看世界</h1>
+      <p>我是涵，自助旅行十幾年。曾經一個人花 405 天走過 40 個國家，從印度、非洲、中南美洲一路到伊朗和阿富汗。這裡記錄真實的路線、花費、簽證，和旅途上遇到的人。</p>
       <a class="btn" href="#latest">看我的旅行日記 →</a>
-      <div class="meta"><span>寫了 {posts.length} 篇遊記</span><span>{Object.keys(COUNTRIES).filter((k) => count(k)).length} 個國家與地區</span></div>
+      <div class="meta"><span>405 天長途旅行</span><span>40 個國家＋2 個海外屬地</span><span>粉專 {SITE.fbFollowers} 人追蹤</span></div>
     </div>
-    <svg viewBox="0 0 600 420" role="img" aria-label="城堡與飛機插畫">
-      <rect width="600" height="420" fill="#ffd9b8"/><circle cx="470" cy="110" r="56" fill="#ff6a3d"/>
-      <path d="M0 300 Q150 240 300 290 T600 270 V420 H0Z" fill="#7fc4b8"/><path d="M0 340 Q160 300 320 340 T600 330 V420 H0Z" fill="#0f5560"/>
-      <g fill="#10262c"><rect x="215" y="250" width="170" height="60"/><path d="M195 250 L300 214 L405 250Z"/><rect x="240" y="186" width="120" height="30"/><path d="M222 188 L300 156 L378 188Z"/><rect x="262" y="130" width="76" height="28"/><path d="M246 132 L300 100 L354 132Z"/></g>
-      <g fill="#ffd9b8"><rect x="236" y="266" width="14" height="18"/><rect x="266" y="266" width="14" height="18"/><rect x="320" y="266" width="14" height="18"/><rect x="350" y="266" width="14" height="18"/><rect x="290" y="276" width="20" height="34"/></g>
-      <path d="M120 120 l60 -20 l12 6 l-30 18 l40 6 l8 -8 l8 2 l-6 14 l-80 -6 z" fill="#fff"/>
-      <path d="M40 150 Q90 120 125 128" stroke="#fff" stroke-width="3" stroke-dasharray="6 8" fill="none"/>
-      <g fill="#fff" opacity=".9"><ellipse cx="90" cy="70" rx="40" ry="12"/><ellipse cx="380" cy="60" rx="34" ry="10"/></g>
+    <svg viewBox="0 0 600 420" role="img" aria-label="冰原、雪山與飛機插畫">
+      <rect width="600" height="420" fill="#cfe9f1"/>
+      <circle cx="470" cy="96" r="50" fill="#ff6a3d"/>
+      <path d="M0 250 L110 120 L170 190 L250 80 L360 230 L430 150 L600 260 V420 H0Z" fill="#7fb3c4"/>
+      <path d="M250 80 L285 128 L262 122 L245 140 L228 118Z M110 120 L135 150 L115 146 L100 160 L92 142Z" fill="#fff"/>
+      <path d="M0 290 Q150 260 300 285 T600 275 V420 H0Z" fill="#0f5560"/>
+      <g fill="#e8f6fa"><path d="M40 330 l40 -22 l50 10 l-20 30 l-60 4z"/><path d="M200 350 l60 -30 l70 12 l-10 34 l-100 6z"/><path d="M400 330 l50 -26 l70 14 l-14 30 l-90 2z"/><path d="M120 395 l50 -20 l60 8 l-10 24 l-90 4z"/><path d="M470 398 l40 -18 l60 8 l-8 20 l-80 2z"/></g>
+      <path d="M90 90 l60 -20 l12 6 l-30 18 l40 6 l8 -8 l8 2 l-6 14 l-80 -6 z" fill="#fff"/>
+      <path d="M10 120 Q60 90 95 98" stroke="#fff" stroke-width="3" stroke-dasharray="6 8" fill="none"/>
+      <g fill="#fff" opacity=".9"><ellipse cx="330" cy="50" rx="40" ry="11"/><ellipse cx="560" cy="170" rx="30" ry="9"/></g>
     </svg>
   </div></section>
 
-  <nav class="wrap chips" aria-label="依國家瀏覽">
+  <nav class="wrap chips" aria-label="依地區瀏覽">
     {Object.entries(COUNTRIES).map(([k, v]) => <a href={u(`/country/${k}/`)}>{v}（{count(k)}）</a>)}
   </nav>
 
   <section class="sec" id="latest" style="padding-top:8px"><div class="wrap main2">
     <div>
       <div class="sec-h"><h2>最新旅行日記</h2></div>
-      {posts.length ? <div class="posts">{posts.map((p) => <PostCard post={p} />)}</div>
+      {posts.length ? <div class="posts">{posts.slice(0, 12).map((p) => <PostCard post={p} />)}</div>
         : <div class="empty">第一篇旅行日記即將上線。</div>}
+
+      <div class="sec-h" style="margin-top:40px"><h2>依主題找文章</h2></div>
+      <div class="topics">
+        {Object.entries(TOPICS).map(([k, t]) => (
+          <a class="topic" href={u(`/topic/${k}/`)}><b>{t.name}</b><span>{t.intro}</span><em>{tcount(k)} 篇</em></a>
+        ))}
+      </div>
     </div>
     <Sidebar posts={posts.slice(0, 5)} />
   </div></section>
 
   <section class="collab"><div class="wrap">
-    <div><h2>品牌合作與業配</h2><p style="margin:0 0 18px;font-size:17px">開放旅宿體驗、航空與旅行社專案、票券與 eSIM 開箱、觀光單位活動合作。</p>
+    <div><h2>品牌合作與業配</h2><p style="margin:0 0 18px;font-size:17px">歡迎旅宿、航空、旅行社、旅遊保險、eSIM 與票券平台、觀光單位洽談合作。特別擅長長途旅行、冷門國家與深度人文題材。</p>
       <a class="btn" href={u('/collab/')}>看合作方式</a></div>
-    <div class="stats"><div><b>{posts.length}</b>篇文章</div><div><b>{Object.keys(COUNTRIES).filter((k) => count(k)).length}</b>個地區</div><div><b>—</b>粉專追蹤</div></div>
+    <div class="stats"><div><b>{SITE.fbFollowers}</b>粉專追蹤</div><div><b>40</b>個國家</div><div><b>405</b>天長途旅行</div></div>
   </div></section>
 </main>
 </Base>
+
+<style>
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;display:flex;flex-direction:column;gap:6px}
+.topic b{font-size:18px}
+.topic span{font-size:14px;color:var(--mute);line-height:1.6}
+.topic em{font-style:normal;font-size:13px;color:var(--coral);font-weight:700;margin-top:auto}
+.topic:hover{border-color:var(--coral)}
+</style>

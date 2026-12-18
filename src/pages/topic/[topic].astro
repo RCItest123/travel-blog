@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { TOPICS } from '../../site.config';
+import { livePosts } from '../../lib';
+
+export async function getStaticPaths() {
+  const all = await livePosts();
+  return Object.entries(TOPICS).map(([topic, t]) => ({
+    params: { topic },
+    props: { t, posts: all.filter((p) => p.data.topics.includes(topic)) },
+  }));
+}
+const { t, posts } = Astro.props;
+---
+<Base title={t.name} description={t.intro} noindex={posts.length === 0}>
+<main class="wrap sec">
+  <div class="sec-h"><h1>{t.name}</h1><span class="note">共 {posts.length} 篇</span></div>
+  <p style="margin-top:-6px;max-width:42em">{t.intro}</p>
+  {posts.length ? <div class="posts">{posts.map((p) => <PostCard post={p} />)}</div> : <div class="empty">這個主題的文章還在整理中。</div>}
+</main>
+</Base>

@@ -8,7 +8,7 @@ const d = post.data;
   <div class="th">
     {d.cover ? <img src={u(d.cover)} alt={d.coverAlt ?? d.title} loading="lazy" width="480" height="300" /> : (d.city ?? COUNTRIES[d.country] ?? '')}
   </div>
-  <span class="tag" style="align-self:start">{COUNTRIES[d.country] ?? d.country}</span>
+  <span class="tag" style="align-self:start">{d.countryName ?? COUNTRIES[d.country] ?? d.country}</span>
   <h3>{d.title}</h3>
   <div class="note">{fmt(d.updated ?? d.date)}{d.draft && '・草稿'}</div>
 </a>

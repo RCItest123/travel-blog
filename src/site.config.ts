@@ -1,25 +1,49 @@
 // 網站基本資料：改這裡就會套用到全站
 export const SITE = {
-  name: '旅點 Travel Notes',
-  tagline: '把每一趟旅行寫成完整的行程、花費和交通心得',
-  author: '版主',
-  authorIntro: '一個愛到處跑的人，用第一人稱寫真實走過的行程、踩過的雷和花了多少錢。',
-  facebook: 'https://www.facebook.com/',
-  email: 'hello@example.com',
+  name: '流浪涵的足跡',
+  nameEn: "Han's Wanderlust",
+  tagline: '只想用自己的眼睛看世界，分享各國最真實有趣的一面',
+  author: '涵',
+  authorFull: "流浪涵 Han",
+  authorIntro: '十幾年的自助旅行者，曾花 405 天一個人走過 40 個國家，從印度、非洲、中南美洲一路到伊朗和阿富汗。這裡寫真實的路線、花費、簽證和旅途上遇到的人。',
+  facebook: 'https://www.facebook.com/HansWanderlust0212/',
+  instagram: 'https://www.instagram.com/han_s_wanderlust/',
+  fbFollowers: '5.9 萬',
+  email: 'a22881912@outlook.com',
   lang: 'zh-Hant-TW',
 };
 
-// 國家分類：slug 會出現在網址，例如 /country/japan/
+// 地區分類：slug 會出現在網址，例如 /country/middle-east/
+// 文章的 country 欄位填這裡的 slug
 export const COUNTRIES: Record<string, string> = {
-  japan: '日本',
-  korea: '韓國',
-  thailand: '泰國',
-  vietnam: '越南',
+  'east-asia': '東亞',
+  'southeast-asia': '東南亞',
+  'south-asia': '南亞',
+  'central-asia': '中亞',
+  'middle-east': '中東',
+  africa: '非洲',
   europe: '歐洲',
-  taiwan: '台灣',
+  'latin-america': '中南美洲',
+  cruise: '郵輪',
 };
 
-// 分潤平台（換成你申請到的專屬連結與折扣碼）
+// 主題分類：文章的 topics 欄位填這裡的 slug，網址是 /topic/budget/
+export const TOPICS: Record<string, { name: string; intro: string }> = {
+  budget: { name: '旅費與花費', intro: '每個國家實際花了多少錢，機票、住宿、交通與簽證費用總整理。' },
+  visa: { name: '簽證攻略', intro: '各國簽證怎麼辦、要準備什麼、要等多久，親身辦過的心得。' },
+  safety: { name: '旅平險與安全', intro: '旅平險怎麼挑、SOS 救援與急難救助差在哪，以及在國外出事時該怎麼處理。' },
+  'long-trip': { name: '長途旅行準備', intro: '一年以上的長途旅行要怎麼規劃路線、預算、行李和保險。' },
+  stories: { name: '旅途故事', intro: '旅途上遇到的人和事，那些攻略不會寫的真實面。' },
+};
+
+// 自己做的旅行工具（顯示在側邊欄）
+export const TOOLS = [
+  { name: '旅平險比較小工具', desc: '各家保費、SOS 救援、不便險一次比較', url: 'https://insurance.xiaodianup.com/' },
+  { name: '插旗足跡', desc: '在世界地圖上插旗，做一張你的旅行足跡圖', url: 'https://flagfootprints.netlify.app/' },
+  { name: '霸總教你背單字', desc: '看小說背雅思單字', url: 'https://rcitest123.github.io/ielts-boss/' },
+];
+
+// 分潤平台（換成申請到的專屬連結與折扣碼後才會顯示「前往」按鈕）
 export const AFFILIATES = [
   { name: 'Klook', code: '待申請', url: '' },
   { name: 'KKday', code: '待申請', url: '' },

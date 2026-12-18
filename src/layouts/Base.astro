@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, COUNTRIES } from '../site.config';
+import { SITE, COUNTRIES, TOPICS } from '../site.config';
 import { u } from '../lib';
 
 interface Props {
@@ -12,13 +12,15 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, image, type = 'website', jsonld = [], noindex = false } = Astro.props;
-const fullTitle = title === SITE.name ? title : `${title}｜${SITE.name}`;
+const brand = `${SITE.name} ${SITE.nameEn}`;
+const fullTitle = title === brand ? title : `${title}｜${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = image ? new URL(image, Astro.site).href : undefined;
 const siteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: SITE.name,
+  name: brand,
+  alternateName: [SITE.name, SITE.nameEn],
   url: new URL(u('/'), Astro.site).href,
   inLanguage: SITE.lang,
 };
@@ -48,20 +50,21 @@ const siteLd = {
   {[siteLd, ...jsonld].map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
 <body>
-  <div class="top"><div class="wrap"><span>旅行日記・行程懶人包・我找到的機票優惠｜價格一律標示含稅總價</span><a href={u('/collab/')}>廣告與業配合作</a></div></div>
+  <div class="top"><div class="wrap"><span>405 天・40 個國家的長途自助旅行筆記｜價格一律標示含稅總價</span><a href={u('/collab/')}>廣告與業配合作</a></div></div>
   <header class="nav"><div class="wrap">
     <a class="logo" href={u('/')}><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></i>{SITE.name}</a>
     <nav class="menu" aria-label="主選單">
-      {Object.entries(COUNTRIES).map(([k, v]) => <a href={u(`/country/${k}/`)}>{v}</a>)}
-      <a href={u('/about/')}>關於我</a>
+      {Object.entries(TOPICS).map(([k, v]) => <a href={u(`/topic/${k}/`)}>{v.name}</a>)}
+      <a href={u('/about/')}>關於涵</a>
     </nav>
   </div></header>
   <slot />
   <footer>
     <div class="wrap cols">
-      <div><h4>{SITE.name}</h4><p style="font-size:14px;margin:0;opacity:.85">{SITE.tagline}</p></div>
-      <div><h4>依國家</h4>{Object.entries(COUNTRIES).slice(0, 4).map(([k, v]) => <a href={u(`/country/${k}/`)}>{v}</a>)}</div>
-      <div><h4>關於</h4><a href={u('/about/')}>關於我</a><a href={u('/collab/')}>廣告與業配合作</a><a href={u('/disclosure/')}>聯盟行銷與隱私聲明</a><a href={SITE.facebook} rel="noopener">Facebook 粉專</a></div>
+      <div><h4>{SITE.name} {SITE.nameEn}</h4><p style="font-size:14px;margin:0;opacity:.85">{SITE.tagline}</p></div>
+      <div><h4>依地區</h4>{Object.entries(COUNTRIES).map(([k, v]) => <a href={u(`/country/${k}/`)}>{v}</a>)}</div>
+      <div><h4>依主題</h4>{Object.entries(TOPICS).map(([k, v]) => <a href={u(`/topic/${k}/`)}>{v.name}</a>)}</div>
+      <div><h4>關於</h4><a href={u('/about/')}>關於涵</a><a href={u('/collab/')}>廣告與業配合作</a><a href={u('/disclosure/')}>聯盟行銷與隱私聲明</a><a href={SITE.facebook} rel="noopener">Facebook 粉專</a><a href={SITE.instagram} rel="noopener">Instagram</a></div>
     </div>
     <div class="wrap base">© {new Date().getFullYear()} {SITE.name}｜本站部分連結為聯盟行銷連結，價格以查價當日含稅總價為準。</div>
   </footer>
