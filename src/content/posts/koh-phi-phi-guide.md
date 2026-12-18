@@ -1,6 +1,6 @@
 ---
 title: 皮皮島必玩清單：跳島、Shark Point 浮潛、觀景台日落和看泰拳
-description: 如果只能選一個泰國海島，我選皮皮島（Koh Phi Phi）。整理半日跳島 Maya Bay 和 Pileh Lagoon、Shark Point 看黑鰭鯊寶寶、Phi Phi Viewpoint 日落、Reggae Bar 看觀光客打泰拳，建議至少待 2 晚。
+description: 如果只能選一個泰國海島，我選皮皮島（Koh Phi Phi）。整理半日跳島 Maya Bay 和 Pileh Lagoon、Shark Point 看黑鰭鯊寶寶、Phi Phi Viewpoint 日落、Reggae Bar 看泰拳，建議至少待 2 晚。
 date: 2026-04-27
 country: southeast-asia
 countryName: 泰國

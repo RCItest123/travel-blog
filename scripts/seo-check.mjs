@@ -35,7 +35,7 @@ for (const f of files) {
   for (const [tag] of body.matchAll(/<img\b[^>]*>/g)) if (!/alt="[^"]+"/.test(tag)) err('有 <img> 沒寫 alt');
   for (const [tag] of body.matchAll(/<a\b[^>]*href="https?:[^"]*"[^>]*>/g))
     if (/klook|kkday|booking|agoda|trip\.com|skyscanner|tp\.media|travelpayouts/i.test(tag) && !/sponsored/.test(tag)) err('分潤連結要加 rel="sponsored noopener"');
-  if (/klook|kkday|booking\.com|agoda/i.test(body) && get('affiliate') !== 'true') warn('內文有分潤平台連結，affiliate 應設為 true');
+  if (/(\]\(|href=")https?:[^)"]*(klook|kkday|booking\.com|agoda|trip\.com|skyscanner|pxf\.io)/i.test(body) && get('affiliate') !== 'true') warn('內文有分潤平台連結，affiliate 應設為 true');
   if (out.length) console.log(f + (draft ? '（草稿）' : '') + '\n' + out.join('\n'));
 }
 console.log(`\nSEO 檢查：${files.length} 篇，${errors} 個錯誤，${warns} 個提醒`);

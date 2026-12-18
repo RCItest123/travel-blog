@@ -1,5 +1,5 @@
 ---
-title: Huayna Potosí 登山：台幣 1800 爬上 6088 公尺，三天兩夜行程與高山症
+title: Huayna Potosí 登山：台幣 1800 爬上 6088 公尺，行程與高山症
 description: 玻利維亞（Bolivia）Huayna Potosí 是世界上最便宜的六千米。分享三天兩夜行程、920 玻幣（約台幣 1800）含技術裝備、選旅行社要問嚮導會不會英文、登頂日爬升 850 公尺的實況，以及全團 17 人有 4 人因高山症沒登頂。
 date: 2025-05-25
 country: latin-america
