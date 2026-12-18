@@ -32,6 +32,7 @@ export const COUNTRIES: Record<string, string> = {
 // 地區代表照片（沒有照片的地區顯示文字）
 export const REGION_IMAGES: Record<string, { src: string; alt: string }> = {
   world: { src: '/images/site/region-world.webp', alt: '涵在埃及金字塔前' },
+  'east-asia': { src: '/images/posts/mongolia-golden-eagle-festival.webp', alt: '蒙古金鷹節上騎馬的老鷹獵人' },
   'middle-east': { src: '/images/site/region-middle-east.webp', alt: '涵站在伊朗粉紅清真寺的彩色玻璃光影裡' },
   'central-asia': { src: '/images/site/region-central-asia.webp', alt: '涵和中亞的老鷹獵人' },
   africa: { src: '/images/site/region-africa.webp', alt: '非洲草原上的象群' },
