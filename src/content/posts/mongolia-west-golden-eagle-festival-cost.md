@@ -4,6 +4,8 @@ description: 去蒙古大西部看金鷹節要花多少錢？烏蘭巴托到烏�
 date: 2026-06-07
 country: east-asia
 countryName: 蒙古
+countryEn: Mongolia
+cityEn: Ölgii
 city: 烏列蓋
 topics: [budget, stories]
 tags: [蒙古, 金鷹節, 烏列蓋, 阿爾泰山, 老鷹獵人]
@@ -26,7 +28,7 @@ faq:
     a: 以 7 天行程為例，含包車、司機、嚮導、隨車廚師、門票和國內交通，四人分攤每人約 1,000～3,000 美元（約台幣 3～10 萬）。豪華攝影團或長天數行程，價格會再加倍。
 ---
 
-我們千辛萬苦跑去蒙古最西部，就是為了參加金鷹節（Golden Eagle Festival）。大老遠去一趟，當然不可能只看金鷹節，一定要順便探索原始的西部山區。
+我們千辛萬苦跑去蒙古（Mongolia）最西部的烏列蓋（Ölgii），就是為了參加金鷹節（Golden Eagle Festival）。大老遠去一趟，當然不可能只看金鷹節，一定要順便探索原始的西部山區。
 
 這篇先分享金鷹節現場，再整理交通、預算和生活條件的懶人包。
 

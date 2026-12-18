@@ -4,6 +4,7 @@ description: 女生一個人去印度旅行安全嗎？分享在印度獨旅的�
 date: 2026-04-08
 country: south-asia
 countryName: 印度
+countryEn: India
 topics: [safety]
 tags: [印度, 女生獨旅, 旅遊安全, 自助旅行, 背包客]
 cover: /images/posts/india-travel-buddy-mathura.webp

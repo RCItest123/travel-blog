@@ -11,6 +11,8 @@ const posts = defineCollection({
     updated: z.coerce.date().optional(),     // 最後更新日期
     country: z.string(),                     // 地區，對應 site.config.ts 的 COUNTRIES
     countryName: z.string().optional(),      // 實際國家，例如 伊朗、玻利維亞
+    countryEn: z.string().optional(),        // 國家英文名，例如 Iran（SEO：中英地名都對得到）
+    cityEn: z.string().optional(),           // 城市英文名，例如 Isfahan
     topics: z.array(z.string()).default([]), // 主題，對應 site.config.ts 的 TOPICS
     city: z.string().optional(),
     tags: z.array(z.string()).default([]),

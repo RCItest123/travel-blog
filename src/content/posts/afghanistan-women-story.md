@@ -4,6 +4,8 @@ description: 在阿富汗旅行時，一位 26 歲的當地女生告訴我，她
 date: 2025-12-19
 country: central-asia
 countryName: 阿富汗
+countryEn: Afghanistan
+cityEn: Kabul
 city: 喀布爾
 topics: [stories]
 cover: /images/posts/afghanistan-kabul-street.webp

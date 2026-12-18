@@ -4,6 +4,8 @@ description: 哈薩克阿拉木圖自助只花約一萬台幣的 7 天行程，�
 date: 2026-10-26
 country: central-asia
 countryName: 哈薩克
+countryEn: Kazakhstan
+cityEn: Almaty
 city: 阿拉木圖
 topics: [budget]
 tags: [哈薩克, 阿拉木圖, 中亞, 自由行, 行程, 健行]
@@ -24,7 +26,7 @@ faq:
     a: 體感比烏茲別克還便宜。大多數人會包車，價格就會變高；如果近的景點自己搭大眾運輸、遠的跟當地團，就非常省。
 ---
 
-我們在哈薩克的時間有限，只玩了阿拉木圖（Almaty），一週大約花了一萬台幣。哈薩克國土超大，能玩的遠不止這些，有時間的話待上一兩個月慢慢玩更好。像我們一樣有時間壓力的，可以直接參考這份一週行程。
+我們在哈薩克（Kazakhstan）的時間有限，只玩了阿拉木圖（Almaty），一週大約花了一萬台幣。哈薩克國土超大，能玩的遠不止這些，有時間的話待上一兩個月慢慢玩更好。像我們一樣有時間壓力的，可以直接參考這份一週行程。
 
 ## 阿拉木圖 7 天行程總覽
 
@@ -50,11 +52,11 @@ faq:
 
 ## Day 3：大阿拉木圖湖和溫泉
 
-上午搭公車再轉拼車，前往**大阿拉木圖湖**。這座被高山包圍的冰川湖，湖水是不可思議的蒂芬妮藍。
+上午搭公車再轉拼車，前往**大阿拉木圖湖**（Big Almaty Lake）。這座被高山包圍的冰川湖，湖水是不可思議的蒂芬妮藍。
 
-<figure><img src="/images/posts/almaty-turquoise-lake.webp" alt="涵背著背包站在湖邊，身後是雪山和藍綠色的湖水" width="1536" height="1546" loading="lazy"><figcaption>中亞的高山湖泊，湖水藍得不像真的</figcaption></figure>
+<figure><img src="/images/posts/almaty-turquoise-lake.webp" alt="涵背著背包站在大阿拉木圖湖邊，身後是雪山和藍綠色的湖水" width="1536" height="1546" loading="lazy"><figcaption>大阿拉木圖湖，湖水藍得不像真的</figcaption></figure>
 
-下午下山後，順路去 **Alma-Arasan Sanatoriy** 小小健行，可以看瀑布、泡溫泉消除疲勞，沿路景色也超美。
+下午下山後，順路去 **Alma-Arasan Sanatoriy** 小小健行，可以看瀑布、泡溫泉消除疲勞，沿路景色也超美。健行路線和交通的細節，整理在[大阿拉木圖湖健行懶人包](/posts/big-almaty-lake-hike/)。
 
 ## Day 4～6：兩湖一峽谷兩天兩夜團
 

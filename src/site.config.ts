@@ -26,12 +26,15 @@ export const COUNTRIES: Record<string, string> = {
   europe: '歐洲',
   'latin-america': '中南美洲',
   cruise: '郵輪',
+  taiwan: '台灣',
   world: '環遊世界',
 };
 
 // 地區代表照片（沒有照片的地區顯示文字）
 export const REGION_IMAGES: Record<string, { src: string; alt: string }> = {
   world: { src: '/images/site/region-world.webp', alt: '涵在埃及金字塔前' },
+  europe: { src: '/images/posts/rila-lakes-view.webp', alt: '保加利亞里拉七湖' },
+  taiwan: { src: '/images/posts/matsu-village-han.webp', alt: '涵在馬祖的石頭屋聚落' },
   'east-asia': { src: '/images/posts/mongolia-golden-eagle-festival.webp', alt: '蒙古金鷹節上騎馬的老鷹獵人' },
   'middle-east': { src: '/images/site/region-middle-east.webp', alt: '涵站在伊朗粉紅清真寺的彩色玻璃光影裡' },
   'central-asia': { src: '/images/site/region-central-asia.webp', alt: '涵和中亞的老鷹獵人' },

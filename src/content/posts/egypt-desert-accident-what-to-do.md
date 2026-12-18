@@ -4,6 +4,7 @@ description: 台灣旅客在埃及黑白沙漠翻車重傷、司機跑掉，最�
 date: 2026-12-06
 country: africa
 countryName: 埃及
+countryEn: Egypt
 topics: [safety]
 tags: [埃及, 黑白沙漠, 旅遊意外, SOS救援, 旅平險]
 cover: /images/posts/egypt-white-desert-sunset.webp

@@ -28,7 +28,8 @@ const jsonld: object[] = [
     publisher: { '@id': abs('/about/#han') },
     mainEntityOfPage: url, inLanguage: SITE.lang,
     ...(d.cover ? { image: abs(d.cover) } : {}),
-    keywords: d.tags.join(','),
+    keywords: [...d.tags, d.countryEn, d.cityEn].filter(Boolean).join(','),
+    ...(d.countryName ? { contentLocation: { '@type': 'Place', name: [d.city, d.countryName].filter(Boolean).join('，'), ...(d.countryEn ? { alternateName: [d.cityEn, d.countryEn].filter(Boolean).join(', ') } : {}) } } : {}),
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -49,7 +50,7 @@ if (d.faq.length) jsonld.push({
   {d.cover && <img class="cover" style={d.coverPosition ? `--pos:${d.coverPosition}` : undefined} src={u(d.cover)} alt={d.coverAlt ?? d.title} width="1600" height="1000" fetchpriority="high" />}
   <div class="wrap art">
     <article>
-      <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${d.country}/`)}>{cName}</a>{d.countryName && d.countryName !== cName && ` › ${d.countryName}`}</nav>
+      <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${d.country}/`)}>{cName}</a>{d.countryName && d.countryName !== cName && ` › ${d.countryName}${d.countryEn ? ` ${d.countryEn}` : ''}`}{d.city && ` › ${d.city}${d.cityEn ? ` ${d.cityEn}` : ''}`}</nav>
       {d.topics.length > 0 && <div class="topics-inline">{d.topics.map((t) => <a class="kicker" href={u(`/topic/${t}/`)}>{TOPICS[t]?.name ?? t}</a>)}</div>}
       <h1>{d.title}</h1>
       <div class="byline"><img src={u(SITE.avatar)} alt="" width="40" height="40" /><span>{SITE.authorFull}，親自走過</span><span>{d.updated ? `更新於 ${fmt(d.updated)}` : fmt(d.date)}</span><span>約 {Math.max(1, Math.round(words / 500))} 分鐘讀完</span></div>

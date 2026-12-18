@@ -4,6 +4,8 @@ description: 喀拉拉是印度旅遊的入門好地方，治安好、騙子少�
 date: 2026-03-24
 country: south-asia
 countryName: 印度
+countryEn: India
+cityEn: Kerala
 city: 喀拉拉
 topics: [budget]
 tags: [印度, 喀拉拉, Kerala, 阿勒皮, 船屋, 南印度]

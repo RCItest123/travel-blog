@@ -4,6 +4,8 @@ description: 納米比亞的少數民族不只辛巴族紅泥人。自駕到達�
 date: 2026-07-10
 country: africa
 countryName: 納米比亞
+countryEn: Namibia
+cityEn: Damaraland
 city: 達馬拉蘭
 topics: [stories]
 tags: [納米比亞, 達瑪拉, 辛巴族, 紅泥人, 非洲自駕, 部落]
