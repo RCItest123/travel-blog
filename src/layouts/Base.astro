@@ -1,7 +1,8 @@
 ---
 import '../styles/global.css';
 import { SITE, COUNTRIES, TOPICS } from '../site.config';
-import { u } from '../lib';
+import { u, livePosts } from '../lib';
+import Bubble from '../components/Bubble.astro';
 
 interface Props {
   title: string;
@@ -12,6 +13,8 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, image, type = 'website', jsonld = [], noindex = false } = Astro.props;
+const all = await livePosts();
+const regionBar = Object.entries(COUNTRIES).map(([k, v]) => ({ k, v, n: all.filter((p) => p.data.country === k).length })).filter((r) => r.n > 0);
 const brand = `${SITE.name} ${SITE.nameEn}`;
 const fullTitle = title === brand ? title : `${title}｜${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -70,8 +73,14 @@ const personLd = {
       {Object.entries(TOPICS).map(([k, v]) => <a href={u(`/topic/${k}/`)} aria-current={Astro.url.pathname.includes(`/topic/${k}/`) ? 'page' : undefined}>{v.name}</a>)}
       <a href={u('/about/')}>關於涵</a>
     </nav>
-  </div></header>
+  </div>
+  <nav class="regionbar" aria-label="依地區的故事"><div class="wrap">
+    <span>依地區</span>
+    {regionBar.map((r) => <a href={u(`/country/${r.k}/`)} aria-current={Astro.url.pathname.startsWith(u(`/country/${r.k}/`)) ? 'page' : undefined}>{r.v}<small>{r.n}</small></a>)}
+  </div></nav>
+  </header>
   <slot />
+  <Bubble />
   <footer>
     <div class="wrap cols">
       <div><h4>{SITE.name} {SITE.nameEn}</h4><p style="font-size:14px;margin:0">{SITE.tagline}</p></div>
@@ -79,7 +88,7 @@ const personLd = {
       <div><h4>依主題</h4>{Object.entries(TOPICS).map(([k, v]) => <a href={u(`/topic/${k}/`)}>{v.name}</a>)}</div>
       <div><h4>關於</h4><a href={u('/about/')}>關於涵</a><a href={u('/collab/')}>廣告與業配合作</a><a href={u('/disclosure/')}>聯盟行銷與隱私聲明</a><a href={SITE.facebook} rel="noopener">Facebook 粉專</a><a href={SITE.instagram} rel="noopener">Instagram</a></div>
     </div>
-    <div class="wrap base">© {new Date().getFullYear()} {SITE.name}｜本站部分連結為聯盟行銷連結，價格以查價當日含稅總價為準。</div>
+    <div class="wrap base">© {new Date().getFullYear()} {SITE.name}｜本站部分連結為聯盟行銷連結，透過連結訂購我會獲得少量分潤，不會增加你的花費。</div>
   </footer>
 </body>
 </html>

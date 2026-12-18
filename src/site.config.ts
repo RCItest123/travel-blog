@@ -32,6 +32,9 @@ export const COUNTRIES: Record<string, string> = {
 
 // 地區代表照片（沒有照片的地區顯示文字）
 export const REGION_IMAGES: Record<string, { src: string; alt: string }> = {
+  'southeast-asia': { src: '/images/posts/phi-phi-viewpoint.webp', alt: '泰國皮皮島觀景台俯瞰葫蘆形海灣' },
+  'latin-america': { src: '/images/posts/cusco-horse-riding-han.webp', alt: '涵在秘魯庫斯科騎馬' },
+  cruise: { src: '/images/posts/cruise-ship-norway.webp', alt: '停靠在挪威峽灣的郵輪' },
   world: { src: '/images/site/region-world.webp', alt: '涵在埃及金字塔前' },
   europe: { src: '/images/posts/rila-lakes-view.webp', alt: '保加利亞里拉七湖' },
   taiwan: { src: '/images/posts/matsu-village-han.webp', alt: '涵在馬祖的石頭屋聚落' },
@@ -59,8 +62,9 @@ export const TOOLS = [
 ];
 
 // 分潤平台（換成申請到的專屬連結與折扣碼後才會顯示「前往」按鈕）
+// 分潤連結：url 留空的不會顯示。泡泡按鈕和側欄都讀這裡
 export const AFFILIATES = [
-  { name: 'Klook', code: '待申請', url: '' },
-  { name: 'KKday', code: '待申請', url: '' },
-  { name: 'Booking.com', code: '專屬連結', url: '' },
+  { name: 'Skyscanner', code: '比價找便宜機票', icon: 'plane', url: 'https://skyscanner.pxf.io/m477ND' },
+  { name: 'Trip.com', code: '訂飯店、機票、車票', icon: 'bed', url: '' },
+  { name: '蝦皮購物', code: '旅行用品與行李', icon: 'bag', url: '' },
 ];
