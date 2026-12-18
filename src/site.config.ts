@@ -58,13 +58,16 @@ export const TOPICS: Record<string, { name: string; title: string; intro: string
 export const TOOLS = [
   { name: '旅平險比較小工具', desc: '各家保費、SOS 救援、不便險一次比較', url: 'https://insurance.xiaodianup.com/' },
   { name: '插旗足跡', desc: '在世界地圖上插旗，做一張你的旅行足跡圖', url: 'https://flagfootprints.netlify.app/' },
-  { name: '霸總教你背單字', desc: '看小說背雅思單字', url: 'https://rcitest123.github.io/ielts-boss/' },
+  { name: '霸總教你背單字', desc: '看小說背雅思單字', url: 'https://en.bazonglearn.com/' },
 ];
 
 // 分潤平台（換成申請到的專屬連結與折扣碼後才會顯示「前往」按鈕）
-// 分潤連結：url 留空的不會顯示。泡泡按鈕和側欄都讀這裡
+// 分潤連結：url 留空的不會顯示。group: book＝訂票平台、gear＝旅遊小物。泡泡按鈕和側欄都讀這裡
 export const AFFILIATES = [
-  { name: 'Skyscanner', code: '比價找便宜機票', icon: 'plane', url: 'https://skyscanner.pxf.io/m477ND' },
-  { name: 'Trip.com', code: '訂飯店、機票、車票', icon: 'bed', url: '' },
-  { name: '蝦皮購物', code: '旅行用品與行李', icon: 'bag', url: '' },
+  { group: 'book', name: 'Trip.com', code: '買機票、訂飯店、訂車票和行程', icon: 'bed', url: 'https://www.trip.com/t/9dl9T9lobX2' },
+  { group: 'book', name: 'Skyscanner', code: '比價找便宜機票', icon: 'plane', url: 'https://skyscanner.pxf.io/m477ND' },
+  { group: 'gear', name: '超迷你轉接頭', code: '出國充電用', icon: 'plug', url: 'https://s.shopee.tw/7KzOgH9BS8' },
+  { group: 'gear', name: '廉航神器頸枕', code: '長途飛行、搭廉航用', icon: 'pillow', url: 'https://s.shopee.tw/1gL1vwOKxO' },
+  { group: 'gear', name: '萬用薄紗巾', code: '保暖、包頭、當沙灘巾', icon: 'scarf', url: 'https://s.shopee.tw/BWE990slz' },
+  { group: 'gear', name: 'eSIM 網卡', code: '出國上網用', icon: 'sim', url: 'https://s.shopee.tw/AUwQSFAKrz' },
 ];

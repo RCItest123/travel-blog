@@ -156,9 +156,12 @@ html{scroll-padding-top:124px}
 .bubble summary::-webkit-details-marker{display:none}
 .bubble summary:focus-visible{outline:3px solid var(--lapis);outline-offset:3px}
 .bubble[open] summary{background:var(--lapis-deep);color:#fff}
-.bubble-panel{position:absolute;right:0;bottom:calc(100% + 10px);width:264px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.bubble-panel{position:absolute;right:0;bottom:calc(100% + 10px);width:288px;max-height:min(72vh,620px);overflow-y:auto;overscroll-behavior:contain;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .bubble-panel p{margin:0 0 8px;font-size:13px;color:var(--mute)}
-.bubble-panel p.fine{margin:8px 0 0;font-size:12px}
+.bubble-panel p.fine{margin:6px 10px 4px;font-size:12px;color:var(--mute)}
+.bubble-panel h4{margin:10px 10px 4px;font-size:13px;font-weight:700;color:var(--lapis-deep);letter-spacing:.02em}
+.bubble-panel h4:first-child{margin-top:2px}
+.bubble-panel a{padding:8px 10px}
 .bubble-panel a{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;text-decoration:none;color:var(--ink)}
 .bubble-panel a:hover{background:color-mix(in srgb,var(--saffron) 16%,transparent)}
 .bubble-panel a svg{flex:none;color:var(--lapis)}

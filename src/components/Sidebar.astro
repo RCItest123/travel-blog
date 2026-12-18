@@ -2,7 +2,8 @@
 import { SITE, AFFILIATES, TOOLS } from '../site.config';
 import { postUrl, u, type Post } from '../lib';
 const { posts = [], title = '熱門文章' } = Astro.props as { posts?: Post[]; title?: string };
-const aff = AFFILIATES.filter((a) => a.url);
+const book = AFFILIATES.filter((a) => a.url && a.group === 'book');
+const gear = AFFILIATES.filter((a) => a.url && a.group === 'gear');
 ---
 <aside>
   <div class="box me">
@@ -17,9 +18,15 @@ const aff = AFFILIATES.filter((a) => a.url);
   <div class="box"><h3>我做的旅行小工具</h3>
     {TOOLS.map((t) => <a class="tool" href={t.url} rel="noopener"><b>{t.name}</b><span class="note">{t.desc}</span></a>)}
   </div>
-  {aff.length > 0 && (
-    <div class="box"><h3>旅遊平台優惠</h3>
-      {aff.map((a) => <a class="tool" href={a.url} rel="sponsored noopener"><b>{a.name}</b><span class="note">{a.code}</span></a>)}
+  {book.length > 0 && (
+    <div class="box"><h3>訂機票、飯店、車票</h3>
+      {book.map((a) => <a class="tool" href={a.url} rel="sponsored noopener" target="_blank"><b>{a.name}</b><span class="note">{a.code}</span></a>)}
+    </div>
+  )}
+  {gear.length > 0 && (
+    <div class="box"><h3>我常帶的旅遊小物</h3>
+      {gear.map((a) => <a class="tool" href={a.url} rel="sponsored noopener" target="_blank"><b>{a.name}</b><span class="note">{a.code}</span></a>)}
+      <p class="note" style="margin-top:8px">分潤連結，不會增加你的花費</p>
     </div>
   )}
 </aside>

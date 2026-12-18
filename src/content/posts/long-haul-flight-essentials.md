@@ -7,6 +7,7 @@ countryName: 環遊世界
 countryEn: World
 topics: [long-trip]
 tags: [長途飛行, 飛機必備, 廉航, 頸枕, 旅行小物, 打包]
+affiliate: true
 cover: /images/posts/airplane-legrest-scarf.webp
 coverAlt: 飛機座位前用薄巾綁在小桌板上，雙腳翹在上面
 coverPosition: center 50%
@@ -28,6 +29,8 @@ faq:
 ## 1. 頸枕
 
 我常用那種可以塞衣服進去的頸枕，除了撐脖子，還能把衣服塞進去，**直接少 1～2 公斤行李重量**，常搭廉航的人很有感。
+
+我整理在蝦皮的頸枕：<a href="https://s.shopee.tw/1gL1vwOKxO" rel="sponsored noopener" target="_blank">廉航神器頸枕</a>（分潤連結，不會增加你的花費）。
 
 ## 2. 眼罩
 
@@ -52,6 +55,6 @@ faq:
 - 海邊當沙灘巾，還能綁成裙子
 - 住到沒提供毛巾的青旅，直接當浴巾
 
-薄薄一條不到 100 公克，非常萬用。
+薄薄一條不到 100 公克，非常萬用。我整理在蝦皮的：<a href="https://s.shopee.tw/BWE990slz" rel="sponsored noopener" target="_blank">萬用薄紗巾</a>（分潤連結）。
 
 以上這幾樣，我都塞在頸枕裡，上飛機隨手就拿得出來。買機票的方法看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)。
