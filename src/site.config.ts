@@ -25,6 +25,7 @@ export const COUNTRIES: Record<string, string> = {
   europe: '歐洲',
   'latin-america': '中南美洲',
   cruise: '郵輪',
+  world: '環遊世界',
 };
 
 // 主題分類：文章的 topics 欄位填這裡的 slug，網址是 /topic/budget/
