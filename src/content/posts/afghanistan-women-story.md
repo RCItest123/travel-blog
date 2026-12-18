@@ -7,7 +7,7 @@ countryName: 阿富汗
 city: 喀布爾
 topics: [stories]
 cover: /images/posts/afghanistan-kabul-street.webp
-coverAlt: 阿富汗街頭，一位穿著藍色罩袍的婦女牽著孩子走過
+coverAlt: 阿富汗街頭，一位穿著黑色長袍的婦女牽著孩子走在路上
 tags: [阿富汗, 塔利班, 女性, 人文, 獨旅]
 summary:
   - 在阿富汗，女性進餐廳要到獨立的女性隔間用餐，外出也需要男性監護人同意

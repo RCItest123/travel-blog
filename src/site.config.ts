@@ -39,12 +39,12 @@ export const REGION_IMAGES: Record<string, { src: string; alt: string }> = {
 };
 
 // 主題分類：文章的 topics 欄位填這裡的 slug，網址是 /topic/budget/
-export const TOPICS: Record<string, { name: string; intro: string }> = {
-  budget: { name: '旅費與花費', intro: '每個國家實際花了多少錢，機票、住宿、交通與簽證費用總整理。' },
-  visa: { name: '簽證攻略', intro: '各國簽證怎麼辦、要準備什麼、要等多久，親身辦過的心得。' },
-  safety: { name: '旅平險與安全', intro: '旅平險怎麼挑、SOS 救援與急難救助差在哪，以及在國外出事時該怎麼處理。' },
-  'long-trip': { name: '長途旅行準備', intro: '一年以上的長途旅行要怎麼規劃路線、預算、行李和保險。' },
-  stories: { name: '旅途故事', intro: '旅途上遇到的人和事，那些攻略不會寫的真實面。' },
+export const TOPICS: Record<string, { name: string; title: string; intro: string }> = {
+  budget: { name: '旅費與花費', title: '自助旅行花費總整理：各國實際旅費、機票與預算', intro: '每個國家實際花了多少錢？機票、住宿、交通與簽證費用總整理，全部是長途自助旅行親身記帳的真實數字。' },
+  visa: { name: '簽證攻略', title: '各國簽證攻略：怎麼辦、要準備什麼、要等多久', intro: '伊朗、阿富汗、印度、中亞與非洲各國簽證怎麼辦、要準備哪些文件、要等多久，親身辦過的第一手心得。' },
+  safety: { name: '旅平險與安全', title: '旅平險怎麼買？旅遊安全與國外出事處理指南', intro: '旅平險怎麼挑、SOS 救援與急難救助差在哪、在國外生病受傷該怎麼處理，自助旅行十幾年的安全經驗整理。' },
+  'long-trip': { name: '長途旅行準備', title: '長途旅行準備：環遊世界的路線、預算與行前規劃', intro: '一年以上的長途旅行要怎麼規劃路線、預算、行李和保險？405 天走過 40 國的真實經驗分享。' },
+  stories: { name: '旅途故事', title: '旅途故事：阿富汗、伊朗、非洲的真實見聞', intro: '一個人走過阿富汗、伊朗、非洲與中南美洲，旅途上遇到的人和事，那些攻略不會寫的真實面。' },
 };
 
 // 自己做的旅行工具（顯示在側邊欄）

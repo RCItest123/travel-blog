@@ -24,8 +24,8 @@ const jsonld: object[] = [
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: d.title, description: d.description,
     datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
-    author: { '@type': 'Person', name: SITE.author, url: abs('/about/') },
-    publisher: { '@type': 'Person', name: SITE.author },
+    author: { '@id': abs('/about/#han') },
+    publisher: { '@id': abs('/about/#han') },
     mainEntityOfPage: url, inLanguage: SITE.lang,
     ...(d.cover ? { image: abs(d.cover) } : {}),
     keywords: d.tags.join(','),
@@ -46,7 +46,7 @@ if (d.faq.length) jsonld.push({
 ---
 <Base title={d.title} description={d.description} image={d.cover ? u(d.cover) : undefined} type="article" jsonld={jsonld} noindex={d.draft}>
 <main>
-  {d.cover && <img class="cover" src={u(d.cover)} alt={d.coverAlt ?? d.title} width="1600" height="1000" fetchpriority="high" />}
+  {d.cover && <img class="cover" style={d.coverPosition ? `--pos:${d.coverPosition}` : undefined} src={u(d.cover)} alt={d.coverAlt ?? d.title} width="1600" height="1000" fetchpriority="high" />}
   <div class="wrap art">
     <article>
       <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${d.country}/`)}>{cName}</a>{d.countryName && d.countryName !== cName && ` › ${d.countryName}`}</nav>

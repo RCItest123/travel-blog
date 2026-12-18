@@ -6,6 +6,7 @@ country: world
 topics: [budget, long-trip]
 cover: /images/posts/budget-egypt-pyramids.webp
 coverAlt: 涵穿著白色長裙站在埃及金字塔前，頭髮被風吹起
+coverPosition: center 72%
 tags: [環遊世界, 長途旅行, 旅費, 花費, 背包客]
 summary:
   - 405 天、40 個國家＋2 個海外屬地，旅費總計約 70 萬台幣

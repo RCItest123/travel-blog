@@ -16,6 +16,7 @@ const posts = defineCollection({
     tags: z.array(z.string()).default([]),
     cover: z.string().optional(),            // 封面圖路徑，例如 /images/osaka/cover.webp
     coverAlt: z.string().optional(),
+    coverPosition: z.string().optional(),    // 封面裁切位置，例如 'center top'
     summary: z.array(z.string()).default([]),// 文章開頭的「30 秒懶人包」
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     affiliate: z.boolean().default(false),   // 文章有分潤連結時設 true，會顯示揭露說明

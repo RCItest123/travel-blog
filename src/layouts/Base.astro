@@ -15,7 +15,7 @@ const { title, description, image, type = 'website', jsonld = [], noindex = fals
 const brand = `${SITE.name} ${SITE.nameEn}`;
 const fullTitle = title === brand ? title : `${title}｜${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const ogImage = image ? new URL(image, Astro.site).href : undefined;
+const ogImage = new URL(image ?? u('/images/site/og-default.jpg'), Astro.site).href;
 const siteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -23,6 +23,18 @@ const siteLd = {
   alternateName: [SITE.name, SITE.nameEn],
   url: new URL(u('/'), Astro.site).href,
   inLanguage: SITE.lang,
+  publisher: { '@id': new URL(u('/about/#han'), Astro.site).href },
+};
+const personLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': new URL(u('/about/#han'), Astro.site).href,
+  name: SITE.authorFull,
+  alternateName: [SITE.name, SITE.nameEn],
+  url: new URL(u('/about/'), Astro.site).href,
+  image: new URL(u(SITE.avatar), Astro.site).href,
+  description: SITE.authorIntro,
+  sameAs: [SITE.facebook, SITE.instagram],
 };
 ---
 <!DOCTYPE html>
@@ -40,14 +52,16 @@ const siteLd = {
   <meta property="og:type" content={type} />
   <meta property="og:url" content={canonical} />
   <meta property="og:locale" content="zh_TW" />
-  {ogImage && <meta property="og:image" content={ogImage} />}
-  <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+  <meta property="og:image" content={ogImage} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#1b2f6b" />
+  <link rel="alternate" type="application/rss+xml" title={brand} href={u('/rss.xml')} />
   <link rel="sitemap" href={u('/sitemap-index.xml')} />
   <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
-  {[siteLd, ...jsonld].map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+  {[siteLd, personLd, ...jsonld].map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
 <body>
   <header class="nav"><div class="wrap">

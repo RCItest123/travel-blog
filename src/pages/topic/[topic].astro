@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 }
 const { t, posts } = Astro.props;
 ---
-<Base title={t.name} description={t.intro} noindex={posts.length === 0}>
+<Base title={t.title} description={t.intro} noindex={posts.length === 0}>
 <main class="wrap sec">
   <div class="sec-h"><h1>{t.name}</h1><span class="note">共 {posts.length} 篇</span></div>
   <p style="margin-top:-6px;max-width:42em">{t.intro}</p>

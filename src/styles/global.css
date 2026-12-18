@@ -77,7 +77,7 @@ aside{display:flex;flex-direction:column;gap:36px}
 .tool b{display:block}.tool:hover b{color:var(--lapis)}
 
 /* article */
-.cover{width:100%;max-height:72vh;object-fit:cover}
+.cover{width:100%;height:clamp(260px,52vw,660px);object-fit:cover;object-position:var(--pos,center 30%)}
 .art{display:grid;grid-template-columns:minmax(0,720px) 280px;gap:64px;justify-content:center;padding-block:40px 72px}
 @media(max-width:1100px){.art{grid-template-columns:minmax(0,720px)}.art>div:last-child{display:none}}
 .crumb{font-size:14px;color:var(--mute);margin-bottom:14px}
