@@ -13,7 +13,7 @@
 
 - 網站名稱、作者介紹、粉專網址、聯絡信箱、地區與主題分類、自己的工具、分潤平台：`src/site.config.ts`
 - 每篇文章要填 `country`（地區 slug）、`countryName`（實際國家）和 `topics`（主題 slug）
-- 接上自己的子網域：在 `public/CNAME` 寫入網址（例如 `blog.xiaodianup.com`），再到網域管理處加 CNAME 紀錄指向 `rcitest123.github.io`
+- 網址：https://hanswanderlust.xiaodianup.com（`public/CNAME`，DNS 在 Cloudflare，CNAME 指向 `rcitest123.github.io`，DNS only）
 
 ## 粉專文章搬運規則
 
