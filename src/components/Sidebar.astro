@@ -1,31 +1,25 @@
 ---
 import { SITE, AFFILIATES, TOOLS } from '../site.config';
-import { postUrl, type Post } from '../lib';
+import { postUrl, u, type Post } from '../lib';
 const { posts = [], title = '熱門文章' } = Astro.props as { posts?: Post[]; title?: string };
 const aff = AFFILIATES.filter((a) => a.url);
 ---
 <aside>
-  <div class="box">
-    <div class="me"><span class="avatar" style="width:64px;height:64px;font-size:24px;border:0">涵</span><div><b>{SITE.authorFull}</b><div class="note">粉專 {SITE.fbFollowers} 人追蹤</div></div></div>
-    <p style="margin:0 0 12px;font-size:15px">{SITE.authorIntro}</p>
-    <div style="display:flex;gap:8px"><a class="btn" style="flex:1" href={SITE.facebook} rel="noopener">追蹤粉專</a><a class="btn sea" style="flex:1" href={SITE.instagram} rel="noopener">Instagram</a></div>
+  <div class="box me">
+    <h3>關於涵</h3>
+    <img src={u(SITE.avatar)} alt="流浪涵" width="96" height="96" loading="lazy" />
+    <p>{SITE.authorIntro}</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href={SITE.facebook} rel="noopener">追蹤粉專</a><a class="btn ghost" href={SITE.instagram} rel="noopener">Instagram</a></div>
   </div>
   {posts.length > 0 && (
-    <div class="box"><h3>{title}</h3><ol class="rank">{posts.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ol></div>
+    <div class="box"><h3>{title}</h3><ul class="list">{posts.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul></div>
   )}
   <div class="box"><h3>我做的旅行小工具</h3>
     {TOOLS.map((t) => <a class="tool" href={t.url} rel="noopener"><b>{t.name}</b><span class="note">{t.desc}</span></a>)}
   </div>
   {aff.length > 0 && (
     <div class="box"><h3>旅遊平台優惠</h3>
-      {aff.map((a) => (
-        <div class="code"><div><div class="note">{a.name}</div><b>{a.code}</b></div><a class="btn sea" style="min-height:36px;font-size:13px" href={a.url} rel="sponsored noopener">前往</a></div>
-      ))}
+      {aff.map((a) => <a class="tool" href={a.url} rel="sponsored noopener"><b>{a.name}</b><span class="note">{a.code}</span></a>)}
     </div>
   )}
 </aside>
-<style>
-.tool{display:flex;flex-direction:column;padding:10px 0;border-top:1px solid var(--line);text-decoration:none}
-.tool:first-of-type{border-top:0;padding-top:0}
-.tool:hover b{color:var(--coral)}
-</style>

@@ -5,6 +5,7 @@ export const SITE = {
   tagline: '只想用自己的眼睛看世界，分享各國最真實有趣的一面',
   author: '涵',
   authorFull: "流浪涵 Han",
+  avatar: '/images/site/han-avatar.webp',
   authorIntro: '十幾年的自助旅行者，曾花 405 天一個人走過 40 個國家，從印度、非洲、中南美洲一路到伊朗和阿富汗。這裡寫真實的路線、花費、簽證和旅途上遇到的人。',
   facebook: 'https://www.facebook.com/HansWanderlust0212/',
   instagram: 'https://www.instagram.com/han_s_wanderlust/',
@@ -26,6 +27,15 @@ export const COUNTRIES: Record<string, string> = {
   'latin-america': '中南美洲',
   cruise: '郵輪',
   world: '環遊世界',
+};
+
+// 地區代表照片（沒有照片的地區顯示文字）
+export const REGION_IMAGES: Record<string, { src: string; alt: string }> = {
+  world: { src: '/images/site/region-world.webp', alt: '涵在埃及金字塔前' },
+  'middle-east': { src: '/images/site/region-middle-east.webp', alt: '涵站在伊朗粉紅清真寺的彩色玻璃光影裡' },
+  'central-asia': { src: '/images/site/region-central-asia.webp', alt: '涵和中亞的老鷹獵人' },
+  africa: { src: '/images/site/region-africa.webp', alt: '非洲草原上的象群' },
+  'south-asia': { src: '/images/site/region-south-asia.webp', alt: '涵在印度灑紅節滿身彩粉' },
 };
 
 // 主題分類：文章的 topics 欄位填這裡的 slug，網址是 /topic/budget/

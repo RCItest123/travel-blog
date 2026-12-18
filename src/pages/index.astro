@@ -2,68 +2,98 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
-import { SITE, COUNTRIES, TOPICS } from '../site.config';
+import { SITE, COUNTRIES, TOPICS, REGION_IMAGES } from '../site.config';
 import { livePosts, u } from '../lib';
 const posts = await livePosts();
 const count = (k: string) => posts.filter((p) => p.data.country === k).length;
 const tcount = (k: string) => posts.filter((p) => p.data.topics.includes(k)).length;
+const regions = Object.entries(COUNTRIES).filter(([k]) => REGION_IMAGES[k] || count(k));
+const [first, ...rest] = posts;
 ---
-<Base title={`${SITE.name} ${SITE.nameEn}`} description={`${SITE.tagline}。${SITE.authorIntro}`}>
+<Base title={`${SITE.name} ${SITE.nameEn}`} description={`${SITE.tagline}。${SITE.authorIntro}`} image="/images/site/hero-camels-snow-mountains.webp">
 <main>
-  <section class="hero"><div class="wrap">
-    <div>
-      <div style="display:flex;align-items:center;gap:14px"><span class="avatar">涵</span><span class="tag">{SITE.nameEn}</span></div>
-      <h1>只想用自己的眼睛<br />看世界</h1>
-      <p>我是涵，自助旅行十幾年。曾經一個人花 405 天走過 40 個國家，從印度、非洲、中南美洲一路到伊朗和阿富汗。這裡記錄真實的路線、花費、簽證，和旅途上遇到的人。</p>
-      <a class="btn" href="#latest">看我的旅行日記 →</a>
-      <div class="meta"><span>405 天長途旅行</span><span>40 個國家＋2 個海外屬地</span><span>粉專 {SITE.fbFollowers} 人追蹤</span></div>
+  <section class="hero">
+    <img class="hero-bg" src={u('/images/site/hero-camels-snow-mountains.webp')} alt="雪山下的湖邊，一列駱駝走過金黃的樹林" width="2000" height="1500" fetchpriority="high" />
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <h1>只想用自己的眼睛<br />看世界</h1>
+        <p>我是涵，自助旅行十幾年。曾經一個人花 405 天走過 40 個國家，從印度、非洲、中南美洲一路到伊朗和阿富汗。這裡寫真實的路線、花費、簽證，和路上遇到的人。</p>
+        <div class="hero-cta"><a class="btn" href="#latest">讀最新的旅行日記</a><a class="btn ghost" href={u('/about/')}>認識涵</a></div>
+      </div>
+      <figure class="polaroid">
+        <img src={u('/images/site/han-lake.webp')} alt="涵背著背包，站在雪山下的藍色湖邊微笑" width="900" height="906" />
+        <figcaption>405 天、40 個國家，還在路上</figcaption>
+      </figure>
     </div>
-    <svg viewBox="0 0 600 420" role="img" aria-label="冰原、雪山與飛機插畫">
-      <rect width="600" height="420" fill="#cfe9f1"/>
-      <circle cx="470" cy="96" r="50" fill="#ff6a3d"/>
-      <path d="M0 250 L110 120 L170 190 L250 80 L360 230 L430 150 L600 260 V420 H0Z" fill="#7fb3c4"/>
-      <path d="M250 80 L285 128 L262 122 L245 140 L228 118Z M110 120 L135 150 L115 146 L100 160 L92 142Z" fill="#fff"/>
-      <path d="M0 290 Q150 260 300 285 T600 275 V420 H0Z" fill="#0f5560"/>
-      <g fill="#e8f6fa"><path d="M40 330 l40 -22 l50 10 l-20 30 l-60 4z"/><path d="M200 350 l60 -30 l70 12 l-10 34 l-100 6z"/><path d="M400 330 l50 -26 l70 14 l-14 30 l-90 2z"/><path d="M120 395 l50 -20 l60 8 l-10 24 l-90 4z"/><path d="M470 398 l40 -18 l60 8 l-8 20 l-80 2z"/></g>
-      <path d="M90 90 l60 -20 l12 6 l-30 18 l40 6 l8 -8 l8 2 l-6 14 l-80 -6 z" fill="#fff"/>
-      <path d="M10 120 Q60 90 95 98" stroke="#fff" stroke-width="3" stroke-dasharray="6 8" fill="none"/>
-      <g fill="#fff" opacity=".9"><ellipse cx="330" cy="50" rx="40" ry="11"/><ellipse cx="560" cy="170" rx="30" ry="9"/></g>
-    </svg>
+  </section>
+
+  <section class="regions" aria-label="依地區瀏覽"><div class="wrap">
+    <div class="sec-h"><h2>從地圖找故事</h2></div>
+    <div class="strip">
+      {regions.map(([k, name]) => (
+        <a class="reg" href={u(`/country/${k}/`)}>
+          {REGION_IMAGES[k] ? <img src={u(REGION_IMAGES[k].src)} alt={REGION_IMAGES[k].alt} loading="lazy" width="400" height="530" /> : <span class="reg-blank" />}
+          <span class="reg-name"><b>{name}</b>{count(k)} 篇</span>
+        </a>
+      ))}
+    </div>
+    <p class="others">其他地區：{Object.entries(COUNTRIES).filter(([k]) => !regions.find(([r]) => r === k)).map(([k, v], i) => <>{i > 0 && '、'}<a href={u(`/country/${k}/`)}>{v}</a></>)}</p>
   </div></section>
 
-  <nav class="wrap chips" aria-label="依地區瀏覽">
-    {Object.entries(COUNTRIES).map(([k, v]) => <a href={u(`/country/${k}/`)}>{v}（{count(k)}）</a>)}
-  </nav>
-
-  <section class="sec" id="latest" style="padding-top:8px"><div class="wrap main2">
+  <section class="sec" id="latest"><div class="wrap main2">
     <div>
       <div class="sec-h"><h2>最新旅行日記</h2></div>
-      {posts.length ? <div class="posts">{posts.slice(0, 12).map((p) => <PostCard post={p} />)}</div>
-        : <div class="empty">第一篇旅行日記即將上線。</div>}
+      {first ? <PostCard post={first} feature /> : <div class="empty">第一篇旅行日記即將上線。</div>}
+      {rest.length > 0 && <div class="rows">{rest.slice(0, 12).map((p) => <PostCard post={p} />)}</div>}
 
-      <div class="sec-h" style="margin-top:40px"><h2>依主題找文章</h2></div>
-      <div class="topics">
+      <div class="sec-h" style="margin-top:72px"><h2>依主題找文章</h2></div>
+      <ul class="topics">
         {Object.entries(TOPICS).map(([k, t]) => (
-          <a class="topic" href={u(`/topic/${k}/`)}><b>{t.name}</b><span>{t.intro}</span><em>{tcount(k)} 篇</em></a>
+          <li><a href={u(`/topic/${k}/`)}><b>{t.name}</b><span>{t.intro}</span></a><em>{tcount(k)} 篇</em></li>
         ))}
-      </div>
+      </ul>
     </div>
     <Sidebar posts={posts.slice(0, 5)} />
   </div></section>
 
   <section class="collab"><div class="wrap">
-    <div><h2>品牌合作與業配</h2><p style="margin:0 0 18px;font-size:17px">歡迎旅宿、航空、旅行社、旅遊保險、eSIM 與票券平台、觀光單位洽談合作。特別擅長長途旅行、冷門國家與深度人文題材。</p>
+    <div><h2>品牌合作與業配</h2><p>歡迎旅宿、航空、旅行社、旅遊保險、eSIM 與票券平台、觀光單位洽談合作。擅長長途旅行、冷門國家與深度人文題材。</p>
       <a class="btn" href={u('/collab/')}>看合作方式</a></div>
-    <div class="stats"><div><b>{SITE.fbFollowers}</b>粉專追蹤</div><div><b>40</b>個國家</div><div><b>405</b>天長途旅行</div></div>
+    <div class="figs"><div><b>{SITE.fbFollowers}</b><span>粉專追蹤</span></div><div><b>40</b><span>個國家</span></div><div><b>405</b><span>天長途旅行</span></div></div>
   </div></section>
 </main>
 </Base>
 
 <style>
-.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
-.topic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;display:flex;flex-direction:column;gap:6px}
-.topic b{font-size:18px}
-.topic span{font-size:14px;color:var(--mute);line-height:1.6}
-.topic em{font-style:normal;font-size:13px;color:var(--coral);font-weight:700;margin-top:auto}
-.topic:hover{border-color:var(--coral)}
+.hero{position:relative;min-height:min(86vh,820px);display:grid;align-items:end;color:#fff;overflow:hidden;background:#1b2f6b}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,40,.05) 30%,rgba(10,16,40,.78))}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:48px;align-items:end;padding-block:72px 64px;width:100%}
+.hero h1{font-size:clamp(40px,6.4vw,84px);line-height:1.08;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero p{max-width:34em;font-size:18px;margin:22px 0 28px;opacity:.94}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.polaroid{margin:0;background:#fff;padding:10px 10px 14px;transform:rotate(3deg);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.polaroid img{aspect-ratio:1;object-fit:cover;width:100%}
+.polaroid figcaption{color:#16181d;font-family:var(--serif);font-size:15px;text-align:center;margin-top:8px}
+@media(max-width:820px){.hero-in{grid-template-columns:minmax(0,1fr)}.polaroid{display:none}}
+
+.regions{padding-top:64px}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(180px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.reg{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff;scroll-snap-align:start;background:var(--lapis-deep)}
+.reg img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.reg:hover img{transform:scale(1.04)}
+.reg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(10,16,40,.8))}
+.reg-name{position:absolute;left:14px;bottom:12px;z-index:1;font-size:14px}
+.reg-name b{display:block;font-family:var(--serif);font-size:24px}
+.others{margin:16px 0 0;font-size:15px;color:var(--mute)}
+.others a{color:var(--ink)}
+
+.topics{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.topics li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.topics a{text-decoration:none;display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px}
+.topics b{font-family:var(--serif);font-size:20px}
+.topics span{color:var(--mute);font-size:15px}
+.topics a:hover b{color:var(--lapis)}
+.topics em{font-style:normal;font-size:14px;color:var(--mute)}
+@media(max-width:600px){.topics a{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>

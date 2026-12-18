@@ -6,6 +6,8 @@ country: central-asia
 countryName: 阿富汗
 city: 喀布爾
 topics: [stories]
+cover: /images/posts/afghanistan-kabul-street.webp
+coverAlt: 阿富汗街頭，一位穿著藍色罩袍的婦女牽著孩子走過
 tags: [阿富汗, 塔利班, 女性, 人文, 獨旅]
 summary:
   - 在阿富汗，女性進餐廳要到獨立的女性隔間用餐，外出也需要男性監護人同意
@@ -23,6 +25,8 @@ faq:
 當地一位女生對我說的話，我應該一輩子都忘不了。她說，她之所以這麼想認識外國人，是因為她想透過我們的照片、我們的故事，去滿足一個她一輩子都不可能實現的夢。
 
 ## 在女性隔間裡遇見她
+
+<figure><img src="/images/posts/afghanistan-dinner-with-women.webp" alt="涵戴著頭巾，和當地女生圍坐在餐桌旁吃飯" width="1478" height="1108" loading="lazy"><figcaption>旅途中和當地女生同桌吃飯</figcaption></figure>
 
 在阿富汗，女性進餐廳時會被帶進單獨的女性隔間用餐。每次我們一踏進隔間，就會成為所有人目光的焦點。
 
@@ -63,6 +67,8 @@ faq:
 而禁錮她夢想的，不只是塔利班的政策，還有延續了百年的社區習俗與傳統。即使她來自重視教育的哈扎拉族，即使她上過大學，在這樣的傳統下，教育也救不了她的人生選擇權。
 
 ## 我的自由，是很多人一生都碰不到的奢侈
+
+<figure><img src="/images/posts/afghanistan-kabul-hillside.webp" alt="從山上俯瞰依山而建、密密麻麻的房子" width="1600" height="1600" loading="lazy"><figcaption>從山上俯瞰整片山城</figcaption></figure>
 
 那天之後，我更確定自己有多幸運。因為我的自由，是很多人一生都碰不到的奢侈。
 

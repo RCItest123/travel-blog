@@ -1,14 +1,27 @@
 ---
 import { COUNTRIES } from '../site.config';
 import { postUrl, fmt, u, type Post } from '../lib';
-const { post } = Astro.props as { post: Post };
+const { post, feature = false } = Astro.props as { post: Post; feature?: boolean };
 const d = post.data;
+const place = d.countryName ?? COUNTRIES[d.country] ?? '';
 ---
-<a class="post" href={postUrl(post)}>
-  <div class="th">
-    {d.cover ? <img src={u(d.cover)} alt={d.coverAlt ?? d.title} loading="lazy" width="480" height="300" /> : (d.city ?? COUNTRIES[d.country] ?? '')}
-  </div>
-  <span class="tag" style="align-self:start">{d.countryName ?? COUNTRIES[d.country] ?? d.country}</span>
-  <h3>{d.title}</h3>
-  <div class="note">{fmt(d.updated ?? d.date)}{d.draft && '・草稿'}</div>
-</a>
+{feature ? (
+  <a class="feature" href={postUrl(post)}>
+    {d.cover ? <img src={u(d.cover)} alt={d.coverAlt ?? d.title} width="800" height="600" /> : <div class="row th" style="aspect-ratio:4/3">{place}</div>}
+    <div>
+      <span class="kicker">{place}</span>
+      <h3>{d.title}</h3>
+      <p>{d.description}</p>
+      <p class="note" style="margin-top:14px">{fmt(d.updated ?? d.date)}</p>
+    </div>
+  </a>
+) : (
+  <a class="row" href={postUrl(post)}>
+    <div class="th">{d.cover ? <img src={u(d.cover)} alt={d.coverAlt ?? d.title} loading="lazy" width="280" height="280" /> : place}</div>
+    <div>
+      <span class="kicker">{place}</span>
+      <h3>{d.title}</h3>
+      <div class="note">{fmt(d.updated ?? d.date)}{d.draft && '・草稿'}</div>
+    </div>
+  </a>
+)}

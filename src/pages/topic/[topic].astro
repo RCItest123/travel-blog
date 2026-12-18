@@ -17,6 +17,6 @@ const { t, posts } = Astro.props;
 <main class="wrap sec">
   <div class="sec-h"><h1>{t.name}</h1><span class="note">共 {posts.length} 篇</span></div>
   <p style="margin-top:-6px;max-width:42em">{t.intro}</p>
-  {posts.length ? <div class="posts">{posts.map((p) => <PostCard post={p} />)}</div> : <div class="empty">這個主題的文章還在整理中。</div>}
+  {posts.length ? <div class="rows">{posts.map((p) => <PostCard post={p} />)}</div> : <div class="empty">這個主題的文章還在整理中。</div>}
 </main>
 </Base>
