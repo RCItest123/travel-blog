@@ -5,7 +5,7 @@ date: 2026-11-24
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget]
+topics: [budget, hacks]
 tags: [物價, 窮遊, 埃及, 印度, 玻利維亞, 伊朗]
 cover: /images/posts/pangong-lake-han.webp
 coverAlt: 涵穿著粉紅色紗麗站在藍色高山湖邊

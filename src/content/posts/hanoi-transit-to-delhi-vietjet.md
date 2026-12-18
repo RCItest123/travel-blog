@@ -7,7 +7,7 @@ countryName: 印度
 countryEn: India
 city: 新德里
 cityEn: New Delhi
-topics: [budget, visa]
+topics: [budget, visa, hacks]
 tags: [越捷, 河內轉機, 便宜機票, 印度, 新德里, 過境]
 cover: /images/posts/hanoi-transit-backpack-han.webp
 coverAlt: 涵背著大背包在機場自拍

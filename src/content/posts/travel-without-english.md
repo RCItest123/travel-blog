@@ -6,7 +6,7 @@ updated: 2026-11-26
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [long-trip]
+topics: [long-trip, hacks]
 tags: [語言不通, 翻譯App, 自助旅行, 英文不好, VPN, 背包客]
 cover: /images/posts/st-petersburg-window-han.webp
 coverAlt: 涵坐在俄羅斯聖彼得堡的窗邊，窗外是教堂

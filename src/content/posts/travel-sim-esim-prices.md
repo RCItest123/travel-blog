@@ -5,7 +5,7 @@ date: 2026-06-16
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget]
+topics: [budget, hacks]
 tags: [eSIM, SIM卡, 出國上網, 桃園機場, 網卡, 旅行省錢]
 affiliate: true
 cover: /images/posts/taoyuan-airport-sim-prices.webp

@@ -5,7 +5,7 @@ date: 2026-11-22
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget, long-trip]
+topics: [budget, long-trip, hacks]
 tags: [環遊世界, 旅費, 窮遊, 長途旅行, 省錢, 背包客]
 cover: /images/posts/victoria-falls-backpack-han.webp
 coverAlt: 涵背著大背包站在維多利亞瀑布前

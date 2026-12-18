@@ -7,7 +7,7 @@ countryName: 土耳其
 countryEn: Turkey
 city: 伊斯坦堡
 cityEn: Istanbul
-topics: [budget, long-trip]
+topics: [budget, long-trip, hacks]
 tags: [土耳其航空, 中轉旅館, 伊斯坦堡, 轉機, 免費住宿, 長途飛行]
 cover: /images/posts/istanbul-transit-hotel-room.webp
 coverAlt: 土航免費中轉旅館的飯店房間

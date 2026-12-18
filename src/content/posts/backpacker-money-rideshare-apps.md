@@ -5,7 +5,7 @@ date: 2025-04-26
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget, long-trip]
+topics: [budget, long-trip, hacks]
 tags: [旅行App, ATM手續費, BlaBlaCar, 順風車, 背包客, 省錢]
 cover: /images/posts/la-paz-snowboard-han.webp
 coverAlt: 涵在玻利維亞高山雪地上

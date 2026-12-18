@@ -7,7 +7,7 @@ countryName: 瑞士
 countryEn: Switzerland
 city: 日內瓦
 cityEn: Geneva
-topics: [budget]
+topics: [budget, hacks]
 tags: [瑞士, 日內瓦, 轉機, 一日遊, 省錢, 歐洲]
 cover: /images/posts/geneva-lake-clear-water.webp
 coverAlt: 日內瓦湖畔清澈透藍的湖水和秋天的樹

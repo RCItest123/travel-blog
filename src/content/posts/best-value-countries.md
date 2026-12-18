@@ -5,7 +5,7 @@ date: 2026-07-19
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget]
+topics: [budget, hacks]
 tags: [便宜國家, 高CP值, 窮遊, 自助旅行, 出國推薦, 背包客]
 cover: /images/posts/el-nido-climbing-view.webp
 coverAlt: 從菲律賓巴拉望的岩峰上俯瞰海灣

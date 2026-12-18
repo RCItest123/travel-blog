@@ -5,7 +5,7 @@ date: 2025-12-11
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [long-trip, budget]
+topics: [long-trip, budget, hacks]
 tags: [打包清單, 背包旅行, 廉航行李, 長途旅行, 極簡, 旅行小物]
 affiliate: true
 cover: /images/posts/backpack-10kg-flatlay.webp

@@ -6,7 +6,7 @@ export const SITE = {
   author: '涵',
   authorFull: "流浪涵 Han",
   avatar: '/images/site/han-avatar.webp',
-  authorIntro: '十幾年的自助旅行者，曾花 405 天一個人走過 40 個國家，從印度、非洲、中南美洲一路到伊朗和阿富汗。這裡寫真實的路線、花費、簽證和旅途上遇到的人。',
+  authorIntro: '在工作、辭職、再工作之間來回的自助旅行者。走走停停去過 50 多個國家，大多是一個人，最長的一趟走了 405 天。這裡寫真實的路線、花費、簽證，和旅途上遇到的人。',
   facebook: 'https://www.facebook.com/HansWanderlust0212/',
   instagram: 'https://www.instagram.com/han_s_wanderlust/',
   fbFollowers: '5.9 萬',
@@ -17,16 +17,17 @@ export const SITE = {
 // 地區分類：slug 會出現在網址，例如 /country/middle-east/
 // 文章的 country 欄位填這裡的 slug
 export const COUNTRIES: Record<string, string> = {
-  'east-asia': '東亞',
-  'southeast-asia': '東南亞',
-  'south-asia': '南亞',
+  // 依筆畫排序：中(4) 台(5) 東(8) 非(8) 南(9) 郵(11) 歐(15) 環(17)
   'central-asia': '中亞',
   'middle-east': '中東',
-  africa: '非洲',
-  europe: '歐洲',
   'latin-america': '中南美洲',
-  cruise: '郵輪',
   taiwan: '台灣',
+  'east-asia': '東亞',
+  'southeast-asia': '東南亞',
+  africa: '非洲',
+  'south-asia': '南亞',
+  cruise: '郵輪',
+  europe: '歐洲',
   world: '環遊世界',
 };
 
@@ -51,6 +52,7 @@ export const TOPICS: Record<string, { name: string; title: string; intro: string
   visa: { name: '簽證攻略', short: '怎麼辦、要什麼文件、等多久', icon: 'M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM15 9.5a3 3 0 1 1-6 0a3 3 0 1 1 6 0M9 16h6', title: '各國簽證攻略：怎麼辦、要準備什麼、要等多久', intro: '伊朗、阿富汗、印度、中亞與非洲各國簽證怎麼辦、要準備哪些文件、要等多久，親身辦過的第一手心得。' },
   safety: { name: '旅平險與安全', short: '旅平險、生病受傷、防偷防騙', icon: 'M12 3l8 3v6c0 4.5-3.4 8-8 9c-4.6-1-8-4.5-8-9V6zM9 12l2 2l4-4', title: '旅平險怎麼買？旅遊安全與國外出事處理指南', intro: '旅平險怎麼挑、SOS 救援與急難救助差在哪、在國外生病受傷該怎麼處理，自助旅行十幾年的安全經驗整理。' },
   'long-trip': { name: '長途旅行準備', short: '路線、預算、打包和交通', icon: 'M7 9a5 5 0 0 1 10 0v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2zM9.5 7V5.5a2.5 2.5 0 0 1 5 0V7M9 14h6', title: '長途旅行準備：環遊世界的路線、預算與行前規劃', intro: '一年以上的長途旅行要怎麼規劃路線、預算、行李和保險？405 天走過 40 國的真實經驗分享。' },
+  hacks: { name: '窮遊小密技', short: '便宜機票、免費貴賓室、省錢工具', icon: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z', title: '窮遊小密技：便宜機票、免費貴賓室與旅行省錢方法', intro: '怎麼買到便宜機票、免費進貴賓室、轉機拿免費旅館、出國上網和打包怎麼省？長途旅行實測過的省錢方法。' },
   stories: { name: '旅途故事', short: '路上遇到的人和事', icon: 'M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4zM9 9h6M9 13h4', title: '旅途故事：阿富汗、伊朗、非洲的真實見聞', intro: '一個人走過阿富汗、伊朗、非洲與中南美洲，旅途上遇到的人和事，那些攻略不會寫的真實面。' },
 };
 

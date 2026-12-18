@@ -6,7 +6,7 @@ updated: 2026-11-11
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [safety]
+topics: [safety, hacks]
 tags: [防扒, 藏錢, 旅行安全, 換錢, 西聯匯款, 背包客]
 cover: /images/posts/giza-pyramid-rooftop-han.webp
 coverAlt: 涵站在開羅屋頂上，背後是吉薩金字塔

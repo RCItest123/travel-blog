@@ -5,7 +5,7 @@ date: 2025-07-30
 country: cruise
 countryName: 郵輪
 countryEn: Cruise
-topics: [budget, long-trip]
+topics: [budget, long-trip, hacks]
 tags: [郵輪, 移航季, 便宜郵輪, 岸上行程, AI排行程, 北歐郵輪]
 cover: /images/posts/cruise-dining-fjord-han.webp
 coverAlt: 涵坐在郵輪餐廳窗邊，窗外是峽灣

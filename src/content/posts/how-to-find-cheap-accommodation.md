@@ -3,7 +3,7 @@ title: 便宜住宿怎麼找？金字塔旁套房台幣 530 的訂房 5 步驟 S
 description: 金字塔旁的飯店套房台幣 530、葡萄牙四星飯店台幣 1500，我都是這樣找的：先用地圖圈區域再比價、在地圖上比較各訂房網和飯店官網、只看含稅總價、看最新和最低分的評論，以及先訂免費取消卡位。
 date: 2026-11-03
 country: world
-topics: [budget]
+topics: [budget, hacks]
 tags: [便宜住宿, 訂房技巧, 比價, 自助旅行, 省錢]
 cover: /images/posts/cheap-stay-pyramid-view.webp
 coverAlt: 涵站在飯店陽台上，遠方就是吉薩金字塔

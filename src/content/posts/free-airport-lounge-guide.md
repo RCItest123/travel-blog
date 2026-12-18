@@ -6,7 +6,7 @@ updated: 2025-12-10
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget, long-trip]
+topics: [budget, long-trip, hacks]
 tags: [機場貴賓室, JCB, 轉機, 曼谷, 長途飛行, 省錢]
 cover: /images/posts/airport-lounge-buffet.webp
 coverAlt: 機場貴賓室的自助餐檯和咖啡機

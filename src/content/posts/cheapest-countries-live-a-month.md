@@ -5,7 +5,7 @@ date: 2026-11-23
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget, long-trip]
+topics: [budget, long-trip, hacks]
 tags: [旅居, 長住, 便宜國家, 數位遊牧, 生活費, 窮遊]
 cover: /images/posts/almaty-lake-backpack-han.webp
 coverAlt: 涵背著背包站在中亞雪山下的藍綠色湖邊

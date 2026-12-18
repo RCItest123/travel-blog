@@ -5,7 +5,7 @@ date: 2025-08-14
 country: cruise
 countryName: 郵輪
 countryEn: Cruise
-topics: [budget]
+topics: [budget, hacks]
 tags: [郵輪, 訂郵輪, 郵輪比價, CruiseCompete, Vacations To Go, 省錢]
 cover: /images/posts/cruise-friends-port.webp
 coverAlt: 涵和郵輪旅伴們在港口舉手歡呼

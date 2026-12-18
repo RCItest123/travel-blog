@@ -5,7 +5,7 @@ date: 2026-11-17
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [safety, long-trip]
+topics: [safety, long-trip, hacks]
 tags: [當地交通, 叫車App, Yandex Go, 夜車, 背包客, 自助旅行]
 cover: /images/posts/ethiopia-minibus-roof.webp
 coverAlt: 衣索比亞的小巴車頂堆滿行李，旁邊站著乘客

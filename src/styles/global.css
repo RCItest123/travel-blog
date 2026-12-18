@@ -204,20 +204,9 @@ html{scroll-padding-top:124px}
 header.nav .region-menu .wrap{display:flex;flex-wrap:wrap;align-items:center;height:auto;gap:8px;padding-top:12px;padding-bottom:14px;max-height:60vh;overflow-y:auto}
 @media(max-width:860px){header.nav .region-menu .wrap{height:auto;gap:8px}}
 
-/* 分潤泡泡：大一點、立體、像可以按下去的按鈕 */
-.bubble{right:16px;bottom:20px}
-.bubble summary{position:relative;gap:10px;font-size:16px;padding:14px 22px 14px 16px;color:#2a1c00;
-  background:linear-gradient(180deg,#ffd24d 0%,#f5b400 55%,#e29e00 100%);
-  border:1px solid #c98a00;
-  box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(150,95,0,.35),0 5px 0 #b57c00,0 12px 22px rgba(27,47,107,.32);
-  transform:translateY(0);transition:transform .12s ease,box-shadow .12s ease}
-.bubble summary svg{filter:drop-shadow(0 1px 0 rgba(255,255,255,.5))}
-.bubble summary:hover{transform:translateY(-2px);box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(150,95,0,.35),0 7px 0 #b57c00,0 16px 26px rgba(27,47,107,.34)}
-.bubble summary:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.4),inset 0 -2px 0 rgba(150,95,0,.3),0 1px 0 #b57c00,0 5px 10px rgba(27,47,107,.28)}
-.bubble[open] summary{background:linear-gradient(180deg,#3654a8 0%,#24408e 55%,#1b2f6b 100%);border-color:#14245a;color:#fff;box-shadow:inset 0 2px 0 rgba(255,255,255,.25),inset 0 -3px 0 rgba(0,0,0,.25),0 5px 0 #101d47,0 12px 22px rgba(27,47,107,.32)}
-.bubble summary::after{content:'';position:absolute;inset:-6px;border-radius:999px;border:2px solid rgba(245,180,0,.55);animation:bubble-ping 2.6s ease-out 1.2s 3;pointer-events:none;opacity:0}
-.bubble[open] summary::after{display:none}
-@keyframes bubble-ping{0%{transform:scale(.9);opacity:.9}70%{transform:scale(1.25);opacity:0}100%{opacity:0}}
-.bubble-panel{bottom:calc(100% + 16px)}
-@media(max-width:600px){.bubble summary{padding:0;width:64px;height:64px;justify-content:center}.bubble summary svg{width:28px;height:28px}}
-@media(prefers-reduced-motion:reduce){.bubble summary{transition:none}.bubble summary::after{animation:none}}
+/* 分潤泡泡：比原本大一點，維持簡單的樣子 */
+.bubble summary{font-size:16px;padding:14px 20px 14px 16px;box-shadow:0 4px 14px rgba(27,47,107,.25);transition:transform .15s ease}
+.bubble summary:hover{transform:translateY(-1px)}
+.bubble-panel{bottom:calc(100% + 12px)}
+@media(max-width:600px){.bubble summary{padding:0;width:56px;height:56px;justify-content:center}.bubble summary svg{width:24px;height:24px}}
+@media(prefers-reduced-motion:reduce){.bubble summary{transition:none}}

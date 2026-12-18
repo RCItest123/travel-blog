@@ -5,7 +5,7 @@ date: 2026-11-28
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget]
+topics: [budget, hacks]
 tags: [便宜機票, 廉航, 機票比價, 出國, 日本, 東南亞]
 cover: /images/posts/airport-departures-han.webp
 coverAlt: 涵背著背包站在機場的航班看板前

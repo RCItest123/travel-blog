@@ -3,7 +3,7 @@ title: 便宜機票怎麼找？我買機票的 5 步驟 SOP：彈性日期、比
 description: 自助旅行十幾年的便宜機票搜尋流程：用彈性日期和探索功能找最低價、跨比價網再查一次、比較轉機點和行李、結帳前確認最終價格與訂票平台，付款後再確認開票，避開非聯程的陷阱。
 date: 2026-11-01
 country: world
-topics: [budget]
+topics: [budget, hacks]
 affiliate: true
 tags: [便宜機票, 機票比價, 訂機票, 自助旅行, 省錢]
 cover: /images/posts/cheap-flights-mountain-trail.webp

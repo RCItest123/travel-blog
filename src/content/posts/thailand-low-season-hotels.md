@@ -7,7 +7,7 @@ countryName: 泰國
 countryEn: Thailand
 city: 甲米
 cityEn: Krabi
-topics: [budget]
+topics: [budget, hacks]
 tags: [泰國, 甲米, 皮皮島, 蘭塔島, 淡季, 住宿推薦]
 cover: /images/posts/thailand-ao-nang-pool-bar.webp
 coverAlt: 奧南飯店的網美泳池，池中有吧台座椅

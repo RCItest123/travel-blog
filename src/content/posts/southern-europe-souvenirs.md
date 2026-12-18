@@ -5,7 +5,7 @@ date: 2026-02-12
 country: europe
 countryName: 葡萄牙、西班牙
 countryEn: Portugal and Spain
-topics: [budget]
+topics: [budget, hacks]
 tags: [伴手禮, 南歐, 葡萄牙, 西班牙, 紅酒, 橄欖油]
 cover: /images/posts/europe-supermarket-wine.webp
 coverAlt: 歐洲超市裡一整排紅白酒的貨架

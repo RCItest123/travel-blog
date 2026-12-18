@@ -18,12 +18,12 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
     <div class="wrap hero-in">
       <div class="hero-txt">
         <h1>只想用自己的眼睛<br />看世界</h1>
-        <p>我是涵，自助旅行十幾年。曾經一個人花 405 天走過 40 個國家，從印度、非洲、中南美洲一路到伊朗和阿富汗。這裡寫真實的路線、花費、簽證，和路上遇到的人。</p>
+        <p>我是涵，一個在工作、辭職、再工作之間來回的人。走走停停去過 50 多個國家，大多是一個人，最長的一趟走了 405 天。這裡寫真實的路線、花費、簽證，和路上遇到的人。</p>
         <div class="hero-cta"><a class="btn" href="#latest">讀最新的旅行日記</a><a class="btn ghost" href={u('/about/')}>認識涵</a></div>
       </div>
       <figure class="polaroid">
         <img src={u('/images/site/han-lake.webp')} alt="涵背著背包，站在雪山下的藍色湖邊微笑" width="900" height="906" />
-        <figcaption>405 天、40 個國家，還在路上</figcaption>
+        <figcaption>50 多個國家，還在路上</figcaption>
       </figure>
     </div>
   </section>
@@ -78,7 +78,7 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
   <section class="collab"><div class="wrap">
     <div><h2>品牌合作與業配</h2><p>歡迎旅宿、航空、旅行社、旅遊保險、eSIM 與票券平台、觀光單位洽談合作。擅長長途旅行、冷門國家與深度人文題材。</p>
       <a class="btn" href={u('/collab/')}>看合作方式</a></div>
-    <div class="figs"><div><b>{SITE.fbFollowers}</b><span>粉專追蹤</span></div><div><b>40</b><span>個國家</span></div><div><b>405</b><span>天長途旅行</span></div></div>
+    <div class="figs"><div><b>{SITE.fbFollowers}</b><span>粉專追蹤</span></div><div><b>50+</b><span>個國家</span></div><div><b>405</b><span>天最長一趟</span></div></div>
   </div></section>
 </main>
 </Base>
@@ -101,7 +101,7 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
 .bt-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px}
 .bt-head h2{color:#fff;margin:0}
 .bt-head p{margin:0;color:#c9d3f2;font-size:15px}
-.topic-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.topic-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .topic-grid a{position:relative;display:flex;flex-direction:column;gap:6px;height:100%;padding:22px 18px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
 .topic-grid a:hover,.topic-grid a:focus-visible{background:rgba(255,255,255,.12);border-color:var(--saffron);transform:translateY(-2px)}
 .topic-grid i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--saffron);color:#1b1404;margin-bottom:10px}
@@ -109,8 +109,8 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
 .topic-grid span{font-size:14px;line-height:1.55;color:#c9d3f2}
 .topic-grid em{margin-top:10px;align-self:flex-start;font-style:normal;font-size:12.5px;font-weight:700;color:#1b1404;background:#fff;border-radius:999px;padding:2px 10px}
 @media(prefers-reduced-motion:reduce){.topic-grid a{transition:none}.topic-grid a:hover{transform:none}}
-@media(max-width:1000px){.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.topic-grid li:last-child{grid-column:1/-1}}
-@media(max-width:600px){.by-topic{padding:40px 0 44px}.topic-grid{grid-template-columns:1fr;gap:8px}.topic-grid li:last-child{grid-column:auto}.topic-grid a{display:grid;grid-template-columns:40px 1fr auto;grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:12px 14px;border-radius:12px}.topic-grid i{width:40px;height:40px;margin:0;grid-row:1/3}.topic-grid i svg{width:22px;height:22px}.topic-grid b{font-size:17px;grid-column:2}.topic-grid span{font-size:13px;line-height:1.4;grid-column:2}.topic-grid em{grid-column:3;grid-row:1/3;margin:0;align-self:center;font-size:12px;padding:2px 9px}.topic-grid a:hover{transform:none}}
+@media(max-width:1000px){.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+@media(max-width:600px){.by-topic{padding:40px 0 44px}.topic-grid{grid-template-columns:1fr;gap:8px}.topic-grid a{display:grid;grid-template-columns:40px 1fr auto;grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:12px 14px;border-radius:12px}.topic-grid i{width:40px;height:40px;margin:0;grid-row:1/3}.topic-grid i svg{width:22px;height:22px}.topic-grid b{font-size:17px;grid-column:2}.topic-grid span{font-size:13px;line-height:1.4;grid-column:2}.topic-grid em{grid-column:3;grid-row:1/3;margin:0;align-self:center;font-size:12px;padding:2px 9px}.topic-grid a:hover{transform:none}}
 .regions{padding-top:64px}
 .strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min(42vw,180px),1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .reg{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff;scroll-snap-align:start;background:var(--lapis-deep)}

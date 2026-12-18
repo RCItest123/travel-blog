@@ -6,7 +6,7 @@ updated: 2026-12-18
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [budget]
+topics: [budget, hacks]
 tags: [過年出國, 便宜機票, 春節機票, 非洲, 行程規劃, 轉機]
 cover: /images/posts/ethiopia-stilt-boys.webp
 coverAlt: 涵和妹妹站在衣索比亞路邊，旁邊是踩高蹺的部落男孩

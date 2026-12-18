@@ -5,7 +5,7 @@ date: 2026-01-09
 country: world
 countryName: 環遊世界
 countryEn: World
-topics: [long-trip]
+topics: [long-trip, hacks]
 tags: [長途飛行, 飛機必備, 廉航, 頸枕, 旅行小物, 打包]
 affiliate: true
 cover: /images/posts/airplane-legrest-scarf.webp
