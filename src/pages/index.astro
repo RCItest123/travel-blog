@@ -27,6 +27,15 @@ const [first, ...rest] = posts;
     </div>
   </section>
 
+  <section class="by-topic" aria-label="依主題找文章"><div class="wrap">
+    <div class="sec-h"><h2>依主題找文章</h2></div>
+    <ul class="topic-grid">
+      {Object.entries(TOPICS).map(([k, t]) => (
+        <li><a href={u(`/topic/${k}/`)}><b>{t.name}</b><span>{t.intro}</span><em>{tcount(k)} 篇</em></a></li>
+      ))}
+    </ul>
+  </div></section>
+
   <section class="regions" aria-label="依地區瀏覽"><div class="wrap">
     <div class="sec-h"><h2>從地圖找故事</h2></div>
     <div class="strip">
@@ -46,12 +55,6 @@ const [first, ...rest] = posts;
       {first ? <PostCard post={first} feature /> : <div class="empty">第一篇旅行日記即將上線。</div>}
       {rest.length > 0 && <div class="rows">{rest.slice(0, 12).map((p) => <PostCard post={p} />)}</div>}
 
-      <div class="sec-h" style="margin-top:72px"><h2>依主題找文章</h2></div>
-      <ul class="topics">
-        {Object.entries(TOPICS).map(([k, t]) => (
-          <li><a href={u(`/topic/${k}/`)}><b>{t.name}</b><span>{t.intro}</span></a><em>{tcount(k)} 篇</em></li>
-        ))}
-      </ul>
     </div>
     <Sidebar posts={posts.slice(0, 5)} />
   </div></section>
@@ -77,6 +80,14 @@ const [first, ...rest] = posts;
 .polaroid figcaption{color:#16181d;font-family:var(--serif);font-size:15px;text-align:center;margin-top:8px}
 @media(max-width:820px){.hero-in{grid-template-columns:minmax(0,1fr)}.polaroid{display:none}}
 
+.by-topic{padding-top:56px}
+.topic-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.topic-grid a{display:flex;flex-direction:column;gap:6px;height:100%;padding:18px 16px;border:1px solid var(--line);border-top:4px solid var(--lapis-deep);background:var(--card);text-decoration:none;color:var(--ink)}
+.topic-grid a:hover{border-top-color:var(--saffron)}
+.topic-grid b{font-family:var(--serif);font-size:19px}
+.topic-grid span{font-size:13.5px;line-height:1.6;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.topic-grid em{margin-top:auto;font-style:normal;font-size:13px;color:var(--lapis)}
+@media(max-width:1000px){.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-grid span{display:none}.topic-grid a{padding:14px}}
 .regions{padding-top:64px}
 .strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min(42vw,180px),1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .reg{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff;scroll-snap-align:start;background:var(--lapis-deep)}

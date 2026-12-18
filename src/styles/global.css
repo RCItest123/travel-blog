@@ -165,3 +165,17 @@ html{scroll-padding-top:124px}
 .bubble-panel b{display:block;font-size:15px}
 .bubble-panel small{display:block;font-size:12.5px;color:var(--mute)}
 @media(max-width:600px){.bubble summary span{display:none}.bubble summary{padding:14px}}
+
+/* 手機：主題列放在依地區前面，頂端選單只留關於涵 */
+.topicbar{display:none}
+@media(max-width:860px){
+  .topicbar{display:block}
+  .topicbar a{font-weight:500}
+  .menu a:not(:last-child){display:none}
+  .menu{justify-content:flex-end}
+  html{scroll-padding-top:168px}
+}
+@media(max-width:860px){
+  header.nav .wrap{height:54px}
+  header.nav .regionbar .wrap{height:40px}
+}

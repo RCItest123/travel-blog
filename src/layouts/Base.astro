@@ -74,6 +74,9 @@ const personLd = {
       <a href={u('/about/')}>關於涵</a>
     </nav>
   </div>
+  <nav class="regionbar topicbar" aria-label="依主題">
+    <div class="wrap"><span>依主題</span>{Object.entries(TOPICS).map(([k, v]) => <a href={u(`/topic/${k}/`)} aria-current={Astro.url.pathname.includes(`/topic/${k}/`) ? 'page' : undefined}>{v.name}</a>)}</div>
+  </nav>
   <nav class="regionbar" aria-label="依地區的故事"><div class="wrap">
     <span>依地區</span>
     {regionBar.map((r) => <a href={u(`/country/${r.k}/`)} aria-current={Astro.url.pathname.startsWith(u(`/country/${r.k}/`)) ? 'page' : undefined}>{r.v}<small>{r.n}</small></a>)}
