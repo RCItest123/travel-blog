@@ -6,7 +6,7 @@ export const SITE = {
   author: '涵',
   authorFull: "流浪涵 Han",
   avatar: '/images/site/han-avatar.webp',
-  authorIntro: '在工作、辭職、再工作之間來回的自助旅行者。走走停停去過 50 多個國家，大多是一個人，最長的一趟走了 405 天。這裡寫真實的路線、花費、簽證，和旅途上遇到的人。',
+  authorIntro: '在工作、辭職、再工作之間來回的自助旅行者。走走停停去過幾十個國家，大多是一個人，最長的一趟走了 405 天。這裡寫真實的路線、花費、簽證，和旅途上遇到的人。',
   facebook: 'https://www.facebook.com/HansWanderlust0212/',
   instagram: 'https://www.instagram.com/han_s_wanderlust/',
   fbFollowers: '5.9 萬',
