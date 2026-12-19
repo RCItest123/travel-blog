@@ -1,5 +1,5 @@
 ---
-import { AFFILIATES, TOOLS } from '../site.config';
+import { AFFILIATES, TOOLS, SITE } from '../site.config';
 const book = AFFILIATES.filter((a) => a.url && a.group === 'book');
 const gear = AFFILIATES.filter((a) => a.url && a.group === 'gear');
 const icons: Record<string, string> = {
@@ -19,6 +19,7 @@ const icons: Record<string, string> = {
       <span>訂票・旅遊小物</span>
     </summary>
     <div class="bubble-panel">
+      {SITE.donate && <a class="bubble-donate" href={SITE.donate} rel="noopener" target="_blank"><span aria-hidden="true">🧋</span><span><b>請我喝杯珍奶</b><small>文章有幫到你的話，斗內支持涵</small></span></a>}
       {book.length > 0 && <h4>訂票</h4>}
       {book.map((a) => (
         <a href={a.url} rel="sponsored noopener" target="_blank">

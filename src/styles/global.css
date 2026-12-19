@@ -210,3 +210,14 @@ header.nav .region-menu .wrap{display:flex;flex-wrap:wrap;align-items:center;hei
 .bubble-panel{bottom:calc(100% + 12px)}
 @media(max-width:600px){.bubble summary{padding:0;width:56px;height:56px;justify-content:center}.bubble summary svg{width:24px;height:24px}}
 @media(prefers-reduced-motion:reduce){.bubble summary{transition:none}}
+
+/* 斗內：請我喝杯珍奶 */
+.donate-box{margin:28px 0;padding:20px 22px;border-radius:14px;background:color-mix(in srgb,#e2365b 8%,var(--card));border:1px solid color-mix(in srgb,#e2365b 30%,transparent)}
+.donate-box p{margin:0 0 14px}
+.donate-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:#e2365b;color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 4px 12px rgba(226,54,91,.3)}
+.donate-btn:hover{background:#c92a4c}
+.donate-btn:focus-visible{outline:3px solid var(--lapis);outline-offset:3px}
+.bubble-panel a.bubble-donate{background:#e2365b;color:#fff;margin-bottom:6px}
+.bubble-panel a.bubble-donate:hover{background:#c92a4c}
+.bubble-panel a.bubble-donate small{color:#ffe1e8}
+.bubble-panel a.bubble-donate>span:first-child{font-size:20px;line-height:1}

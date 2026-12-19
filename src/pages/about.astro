@@ -9,6 +9,10 @@ import { u } from '../lib';
   <img src={u('/images/site/han-lake.webp')} alt="涵背著背包站在雪山下的藍色湖邊" width="900" height="906" style="max-width:360px;margin:0 0 24px" />
   <p>嗨，我是涵，{SITE.name} {SITE.nameEn} 的版主。</p>
   <p>{SITE.authorIntro}</p>
+  <div class="donate-box">
+    <p>如果這些文章有幫到你的旅程，歡迎請我喝杯珍奶，讓我繼續寫下去。</p>
+    <a class="donate-btn" href={SITE.donate} rel="noopener" target="_blank"><span aria-hidden="true">🧋</span>請我喝杯珍奶</a>
+  </div>
   <p>Facebook：<a href={SITE.facebook} rel="noopener">{SITE.name}</a><br />Instagram：<a href={SITE.instagram} rel="noopener">han_s_wanderlust</a></p>
 </main>
 </Base>
