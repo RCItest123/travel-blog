@@ -94,3 +94,5 @@ faq:
 一定要帶一台好一點的相機，旅伴也請選會拍照的。這裡每個角落都很美，我妹超不會拍，幾百張只選出幾張能用的。
 
 出國前別忘了保旅平險，怎麼挑可以看[旅平險買 300 萬還是 1500 萬](/posts/travel-insurance-sos-coverage/)。
+
+布哈拉老城路線看 [布哈拉自由行](/posts/bukhara-uzbekistan-guide/)，門票漲價和查票狀況看 [烏茲別克門票](/posts/uzbekistan-ticket-prices-samarkand/)。

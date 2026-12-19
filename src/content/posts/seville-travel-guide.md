@@ -70,7 +70,7 @@ faq:
 
 ### 8. 古羅馬遺跡 Itálica
 
-在塞維亞郊區的古羅馬城市遺跡。
+在塞維亞郊區的古羅馬城市遺跡。競技場和馬賽克地磚都很精彩，非歐盟旅客門票 1.5 歐元（2024 年 11 月），詳細看 [Itálica 古羅馬遺跡](/posts/italica-roman-ruins-seville/)。
 
 <figure><img src="/images/posts/seville-red-alley.webp" alt="紅色牆壁的狹窄巷弄" width="720" height="960" loading="lazy"><figcaption>老城區的小巷</figcaption></figure>
 
