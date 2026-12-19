@@ -10,7 +10,7 @@ export const SITE = {
   facebook: 'https://www.facebook.com/HansWanderlust0212/',
   instagram: 'https://www.instagram.com/han_s_wanderlust/',
   fbFollowers: '5.9 萬',
-  donate: 'https://app.anyonelab.com/boba', // 斗內：請我喝杯珍奶
+  donate: 'https://han.bobaboba.me', // 斗內：請我喝杯珍奶
   email: 'a22881912@outlook.com',
   lang: 'zh-Hant-TW',
 };
