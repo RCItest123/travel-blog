@@ -77,6 +77,13 @@ export const AFFILIATES = [
   { group: 'gear', name: 'eSIM 網卡', code: '出國上網用', icon: 'sim', url: 'https://s.shopee.tw/AUwQSFAKrz' },
 ];
 
+// KKday 各國行程頁（分潤）：文章或國家頁的國家對到這裡，就會顯示「去這國玩」的連結
+export const KKDAY_DEST: Record<string, string> = {
+  日本: 'https://www.kkday.com/zh-tw/destination/jp-japan?cid=23781',
+  韓國: 'https://www.kkday.com/zh-tw/destination/kr-south-korea?cid=23781',
+  泰國: 'https://www.kkday.com/zh-tw/destination/th-thailand?cid=23781',
+};
+
 // 首頁精選文章：第一篇是大卡，其餘依序。改這裡就能換
 export const FEATURED = [
   { slug: '405-days-40-countries-travel-budget', label: '旅費總整理' },

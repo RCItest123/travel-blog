@@ -221,3 +221,10 @@ header.nav .region-menu .wrap{display:flex;flex-wrap:wrap;align-items:center;hei
 .bubble-panel a.bubble-donate:hover{background:#c92a4c}
 .bubble-panel a.bubble-donate small{color:#ffe1e8}
 .bubble-panel a.bubble-donate>span:first-child{font-size:20px;line-height:1}
+
+/* KKday 各國行程連結 */
+.kk-box{display:grid;gap:4px;margin:32px 0;padding:18px 20px;border:1.5px solid var(--saffron);border-radius:10px;background:light-dark(#fff8e6,#2a2410);color:var(--ink);text-decoration:none}
+.kk-box b{font-size:18px;color:var(--lapis)}
+.kk-box span{font-size:16px}
+.kk-box small{font-size:13px;color:var(--mute)}
+.kk-box:hover b,.kk-box:focus-visible b{text-decoration:underline}

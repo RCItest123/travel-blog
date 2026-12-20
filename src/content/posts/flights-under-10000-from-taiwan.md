@@ -52,6 +52,8 @@ faq:
 
 日本、韓國、泰國、越南、菲律賓、印尼、新加坡、馬來西亞，再加上香港和上海，一萬以內的選擇很多。
 
+機票買好之後，當地行程和票券可以在 KKday 找：<a href="https://www.kkday.com/zh-tw/destination/jp-japan?cid=23781" rel="sponsored noopener" target="_blank">日本</a>、<a href="https://www.kkday.com/zh-tw/destination/kr-south-korea?cid=23781" rel="sponsored noopener" target="_blank">韓國</a>、<a href="https://www.kkday.com/zh-tw/destination/th-thailand?cid=23781" rel="sponsored noopener" target="_blank">泰國</a>（分潤連結）。
+
 ## 最便宜的票都有但書
 
 1. **大部分不含託運行李**：我出國只帶手提，所以這就是實際價錢；要託運的話，可能多好幾千。

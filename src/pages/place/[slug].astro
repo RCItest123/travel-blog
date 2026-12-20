@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
-import { COUNTRIES } from '../../site.config';
+import { COUNTRIES, KKDAY_DEST } from '../../site.config';
 import { livePosts, countryIndex, u } from '../../lib';
 
 export async function getStaticPaths() {
@@ -15,6 +15,7 @@ const region = COUNTRIES[c.region];
 <main class="wrap sec">
   <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${c.region}/`)}>{region}</a> › {c.name}</nav>
   <div class="sec-h"><h1>{c.name}旅遊攻略 <span class="en">{c.en}</span></h1><span class="note">共 {c.posts.length} 篇</span></div>
+  {KKDAY_DEST[c.name] && <a class="kk-box" href={KKDAY_DEST[c.name]} rel="sponsored noopener" target="_blank"><b>要去{c.name}玩？</b><span>在 KKday 找{c.name}的行程、門票和交通票券</span><small>分潤連結，不會增加你的花費</small></a>}
   <div class="rows">{c.posts.map((p) => <PostCard post={p} />)}</div>
 </main>
 </Base>
