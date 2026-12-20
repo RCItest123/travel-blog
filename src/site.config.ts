@@ -10,6 +10,7 @@ export const SITE = {
   facebook: 'https://www.facebook.com/HansWanderlust0212/',
   instagram: 'https://www.instagram.com/han_s_wanderlust/',
   fbFollowers: '5.9 萬',
+  googleTag: 'GTM-TJ4S6Q8J', // Google Analytics（GA4）的 Google 代碼
   donate: 'https://han.bobaboba.me', // 斗內：請我喝杯珍奶
   email: 'a22881912@outlook.com',
   lang: 'zh-Hant-TW',

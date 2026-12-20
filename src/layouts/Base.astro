@@ -45,6 +45,8 @@ const personLd = {
 <html lang={SITE.lang}>
 <head>
   <meta charset="utf-8" />
+  {SITE.googleTag && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.googleTag}`}></script>}
+  {SITE.googleTag && <script is:inline set:html={`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`} />}
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
