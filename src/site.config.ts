@@ -85,6 +85,10 @@ export const KKDAY_DEST: Record<string, string> = {
   埃及: 'https://www.kkday.com/zh-tw/destination/eg-egypt?cid=23781',
   秘魯: 'https://www.kkday.com/zh-tw/destination/pe-peru?cid=23781',
   越南: 'https://www.kkday.com/zh-tw/destination/vn-vietnam?cid=23781',
+  美國: 'https://www.kkday.com/zh-tw/destination/us-united-states?cid=23781',
+  澳洲: 'https://www.kkday.com/zh-tw/destination/au-australia?cid=23781',
+  澳大利亞: 'https://www.kkday.com/zh-tw/destination/au-australia?cid=23781',
+  冰島: 'https://www.kkday.com/zh-tw/destination/is-iceland?cid=23781',
 };
 
 // 首頁精選文章：第一篇是大卡，其餘依序。改這裡就能換
