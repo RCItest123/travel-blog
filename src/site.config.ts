@@ -71,11 +71,12 @@ export const AFFILIATES = [
   { group: 'book', name: 'KKday', code: '機票、行程、車票、飯店', icon: 'bed', url: 'https://www.kkday.com/zh-tw?cid=23781' },
   { group: 'book', name: 'Trip.com', code: '買機票、訂飯店、訂車票和行程', icon: 'bed', url: 'https://www.trip.com/t/9dl9T9lobX2' },
   { group: 'book', name: 'Skyscanner', code: '比價找便宜機票', icon: 'plane', url: 'https://skyscanner.pxf.io/m477ND' },
+  { group: 'book', name: 'ShopBack', code: '先從 ShopBack 進去再訂房、網購，拿回部分現金', icon: 'coin', url: 'https://app.shopback.com/zkaP6MsSZ8b' },
   { group: 'gear', name: 'KKday 網卡、WiFi 機', code: '各國 SIM 卡、eSIM、WiFi 分享器', icon: 'sim', url: 'https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781' },
   { group: 'gear', name: '超迷你轉接頭', code: '出國充電用', icon: 'plug', url: 'https://s.shopee.tw/7KzOgH9BS8' },
   { group: 'gear', name: '廉航神器頸枕', code: '長途飛行、搭廉航用', icon: 'pillow', url: 'https://s.shopee.tw/1gL1vwOKxO' },
   { group: 'gear', name: '萬用薄紗巾', code: '保暖、包頭、當沙灘巾', icon: 'scarf', url: 'https://s.shopee.tw/BWE990slz' },
-  { group: 'gear', name: 'eSIM 網卡', code: '出國上網用', icon: 'sim', url: 'https://s.shopee.tw/AUwQSFAKrz' },
+  { group: 'gear', name: 'eSIM 網卡', code: '出國上網用，KKday 各國方案', icon: 'sim', url: 'https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781' },
 ];
 
 // KKday 各國行程頁（分潤）：文章或國家頁的國家對到這裡，就會顯示「去這國玩」的連結
