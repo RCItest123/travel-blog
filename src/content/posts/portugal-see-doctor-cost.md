@@ -62,3 +62,4 @@ faq:
 - 收好**收據、診斷證明、處方箋**，回台申請旅平險。突發疾病要在海外當地就醫才賠，看 [旅平險理賠踩雷實例](/posts/travel-insurance-claim-lessons/)。
 - 語言不通就先把症狀翻好，看 [在國外生病怎麼辦](/posts/sick-while-traveling-abroad/)。
 - 瓜地馬拉那次的花費看 [在瓜地馬拉看醫生](/posts/guatemala-parasite-dengue-hospital/)。
+- 去歐洲哪幾家旅平險的醫療有加倍、SOS 能不能代墊，看 [去歐洲旅平險要注意什麼](https://insurance.xiaodianup.com/guide/europe/)。

@@ -55,3 +55,4 @@ faq:
 4. **帶備用手機**，照片隨時備份到雲端。
 5. **東西不離身**，就算只是去一下廁所。
 6. 報案拿單據，理賠怎麼準備看 [旅平險理賠踩雷實例](/posts/travel-insurance-claim-lessons/)。
+7. 手機被偷能不能賠，各家不便險的差別看 [出國手機被偷有賠嗎](https://insurance.xiaodianup.com/guide/phone-theft/)。

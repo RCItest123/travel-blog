@@ -75,3 +75,5 @@ faq:
 這些都是申請理賠會用到的。另外要知道，家人飛過去探視、送返這類項目，很多保單要「連續住院 7 天以上」才會給付。住院幾天就出院的話，主要靠的是醫療理賠。
 
 出國是為了開心，但沒有人知道意外什麼時候會來。希望大家都用不到這篇，但真的遇到的時候，知道第一通電話要打給誰。生病的情況可以參考[在國外生病怎麼辦](/posts/sick-while-traveling-abroad/)。
+
+埃及當地的報警、救護車和駐外館處急難電話，整理在[埃及緊急求助電話](https://insurance.xiaodianup.com/emergency/egypt/)；其他國家可以查[各國求助電話總表](https://insurance.xiaodianup.com/emergency/countries/)。
