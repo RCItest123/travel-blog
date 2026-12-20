@@ -53,3 +53,5 @@ faq:
 <figure><img src="/images/posts/isafjordur-valley.webp" srcset="/images/posts/isafjordur-valley-800.webp 800w, /images/posts/isafjordur-valley.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="綠色山谷和溪流" width="1200" height="1600" loading="lazy"><figcaption>西峽灣的山谷</figcaption></figure>
 
 伊薩菲厄澤很小，不花錢跟團的話，健行是最好的玩法。其他冰島港口看 [教堂山](/posts/kirkjufell-grundarfjordur/) 和 [雷克雅維克平價溫泉](/posts/reykjavik-nautholsvik-geothermal-beach/)。
+
+延伸閱讀：[荷蘭風車村怎麼選](/posts/netherlands-windmills-zaanse-kinderdijk/)。

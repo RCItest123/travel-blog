@@ -47,3 +47,5 @@ faq:
 <figure><img src="/images/posts/panama-canal-han.webp" srcset="/images/posts/panama-canal-han-800.webp 800w, /images/posts/panama-canal-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在運河觀景台，背後是閘門和船" width="1600" height="1600" loading="lazy"><figcaption>Miraflores 觀景台</figcaption></figure>
 
 如果你對歷史、工程或人類的瘋狂壯舉有興趣，很值得來。巴拿馬市其他玩法和交通看 [巴拿馬市自由行](/posts/panama-city-guide/)。
+
+延伸閱讀：[巴拿馬市海鮮市場](/posts/panama-fish-market-seafood/)。

@@ -79,3 +79,5 @@ faq:
 - 問清楚嚮導或教練會不會英文，很多便宜的只有西文。
 
 拉巴斯市區怎麼玩看 [Red Cap Walking Tour](/posts/la-paz-red-cap-walking-tour/)。
+
+延伸閱讀：[玻利維亞烏尤尼一日團](/posts/uyuni-one-day-tour/)。

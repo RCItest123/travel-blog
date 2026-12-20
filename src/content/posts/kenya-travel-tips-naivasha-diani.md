@@ -83,3 +83,5 @@ faq:
 <figure><img src="/images/posts/kenya-roadside-kitchen.webp" srcset="/images/posts/kenya-roadside-kitchen-800.webp 800w, /images/posts/kenya-roadside-kitchen.webp 1041w" sizes="(max-width: 820px) 100vw, 760px" alt="肯亞路邊的簡易廚房和炊煙" width="1041" height="1600" loading="lazy"><figcaption>肯亞路邊的小吃攤</figcaption></figure>
 
 東非的電子簽證看 [東非電子簽證怎麼辦](/posts/east-africa-evisa-guide/)，女生獨旅的提醒看 [女生獨旅注意事項](/posts/solo-female-travel-tips/)。
+
+延伸閱讀：[去非洲部落帶什麼禮物](/posts/what-to-bring-african-tribes/)、[台灣護照入境肯亞的荒謬經驗，和護照封面被誤認成中國的應對方法](/posts/kenya-entry-taiwan-passport/)。

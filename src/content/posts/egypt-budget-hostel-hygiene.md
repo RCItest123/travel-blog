@@ -49,3 +49,5 @@ faq:
 說真的，印度的旅館都比埃及乾淨，至少會當著我的面鋪新床單。食物方面印度略勝一籌，住宿方面埃及「贏」，街道整潔不相上下。
 
 盧克索和赫爾格達我住過的幾間看 [盧克索住宿與景點](/posts/luxor-temples-tombs-guide/) 和 [赫爾格達省錢攻略](/posts/hurghada-budget-guide/)，長途旅行帶什麼看 [10 公斤背包清單](/posts/10kg-backpack-packing-list/)。
+
+延伸閱讀：[開羅舊埃及博物館攻略](/posts/egyptian-museum-cairo/)。

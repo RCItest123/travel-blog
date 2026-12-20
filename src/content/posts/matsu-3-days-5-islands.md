@@ -79,3 +79,5 @@ faq:
 除了南竿，**其他島晚上 7 點過後餐廳幾乎全關**，東莒的 7-11 甚至只開到 9 點，想吃宵夜要自己帶泡麵。
 
 國外的省錢行程，可以看[巴爾幹三國 6 天只花一萬一](/posts/balkans-3-countries-budget/)。
+
+延伸閱讀：[墾丁不開車怎麼去](/posts/kenting-public-transport-camping/)。

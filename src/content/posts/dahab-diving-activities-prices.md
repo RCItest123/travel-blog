@@ -96,3 +96,5 @@ faq:
 - 人多現場還能再殺價。
 
 紅海其他城市看 [赫爾格達省錢攻略](/posts/hurghada-budget-guide/) 和 [沙姆沙依赫一日行程](/posts/sharm-el-sheikh-one-day/)。
+
+延伸閱讀：[埃及馬特魯 Mersa Matruh](/posts/mersa-matruh-egypt/)。

@@ -82,6 +82,9 @@ export const KKDAY_DEST: Record<string, string> = {
   日本: 'https://www.kkday.com/zh-tw/destination/jp-japan?cid=23781',
   韓國: 'https://www.kkday.com/zh-tw/destination/kr-south-korea?cid=23781',
   泰國: 'https://www.kkday.com/zh-tw/destination/th-thailand?cid=23781',
+  埃及: 'https://www.kkday.com/zh-tw/destination/eg-egypt?cid=23781',
+  秘魯: 'https://www.kkday.com/zh-tw/destination/pe-peru?cid=23781',
+  越南: 'https://www.kkday.com/zh-tw/destination/vn-vietnam?cid=23781',
 };
 
 // 首頁精選文章：第一篇是大卡，其餘依序。改這裡就能換

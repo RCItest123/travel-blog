@@ -88,3 +88,5 @@ faq:
 哈薩克沒有烏茲別克那種華麗的建築，但有更多壯麗的峽谷和湖景，兩國排在一起玩剛好。我們在哈薩克玩了一週，不含機票一萬多。最花錢的就是邀請函和簽證。
 
 阿拉木圖的行程看 [阿拉木圖 7 天行程](/posts/almaty-kazakhstan-itinerary/)，下一站看 [烏茲別克自由行](/posts/uzbekistan-travel-guide/)。
+
+延伸閱讀：[阿拉木圖兩湖一峽谷 2 日遊](/posts/almaty-two-lakes-canyon-tour/)。

@@ -99,3 +99,5 @@ faq:
 伊朗因為制裁，旅行起來會比一般國家麻煩一點，但人民超友善、騙子少、消費便宜得誇張、文化又很特別，旅遊體驗意外地好。
 
 伊朗最美的景點可以看[粉紅清真寺拍照攻略](/posts/iran-pink-mosque-shiraz/)和[伊斯法罕一日路線](/posts/isfahan-iran-guide/)。從伊朗可以接著飛阿富汗，注意事項整理在[阿富汗旅遊注意事項](/posts/afghanistan-travel-tips/)。
+
+延伸閱讀：[伊朗德黑蘭、庫姆、卡尚](/posts/tehran-qom-kashan-iran/)。

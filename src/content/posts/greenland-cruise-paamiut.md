@@ -69,3 +69,5 @@ Paamiut 是只有約 1000 人的小漁村，船公司登陸前還辦了說明會
 **最後提醒**：這是連續三天海上日後的第一站，我拼命找 WiFi，結果整個小鎮連咖啡店都沒開。不期不待，不受傷害。
 
 整趟郵輪的花費看 [北歐北極海郵輪 28 天](/posts/northern-europe-cruise-cost/)，冰島的港口看 [阿克雷里眾神瀑布](/posts/akureyri-godafoss-bus/) 和 [胡薩維克](/posts/husavik-iceland-guide/)。
+
+延伸閱讀：[法羅群島 Runavík 郵輪靠港](/posts/faroe-islands-runavik-cruise/)。

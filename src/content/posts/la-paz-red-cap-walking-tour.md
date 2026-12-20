@@ -63,3 +63,5 @@ faq:
 拉巴斯是個讓我待幾週也完全不無聊的地方，非常推薦用這個導覽換個角度認識它。
 
 在拉巴斯換錢的方法看 [玻利維亞換錢攻略](/posts/bolivia-money-exchange-tips/)，從這裡出發的行程有 [Huayna Potosí 登山](/posts/huayna-potosi-bolivia-climb/) 和 [亞馬遜雨林三日遊](/posts/bolivia-amazon-rurrenabaque-tour/)。
+
+延伸閱讀：[拉巴斯女巫市集 Witches Market](/posts/la-paz-witches-market/)。

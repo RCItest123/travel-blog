@@ -58,3 +58,5 @@ faq:
 辛巴威瀑布國家公園門票要 **50 美元**，太狠了。另一個選擇是辛巴威和尚比亞之間的**邊境鐵橋**：帶著護照走過去，就能看到維多利亞瀑布的日落，一毛錢都不用花。
 
 辛巴威和尚比亞的電子簽證怎麼辦，看 [辛巴威、尚比亞、肯亞電子簽證教學](/posts/east-africa-evisa-guide/)；納米比亞的故事看 [達瑪拉生活博物館](/posts/namibia-damara-living-museum/)。
+
+延伸閱讀：[辛巴威物價有多高](/posts/zimbabwe-prices-victoria-falls/)。

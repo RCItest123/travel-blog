@@ -100,3 +100,5 @@ faq:
 埃及的簽證政策相對寬鬆，單次可以延簽好幾個月。達哈卜早就是數位遊牧者的聚集地，很多人一住就是好幾年。
 
 從達哈卜可以參加約旦佩特拉一日遊，看[從埃及去約旦佩特拉一日遊](/posts/petra-day-trip-from-egypt/)；整趟埃及的路線和花費，看[埃及自由行 33 天路線與花費](/posts/egypt-33-days-itinerary-budget/)。
+
+延伸閱讀：[開羅舊埃及博物館攻略](/posts/egyptian-museum-cairo/)。

@@ -62,3 +62,5 @@ faq:
 - **同行要同一框**：有同行朋友的話，一定要求放在同一顆球的同一框，才好互拍。
 
 盧克索的其他景點和整趟埃及的路線、花費，整理在[埃及自由行 33 天路線與花費](/posts/egypt-33-days-itinerary-budget/)。
+
+延伸閱讀：[埃及馬特魯 Mersa Matruh](/posts/mersa-matruh-egypt/)。

@@ -57,3 +57,5 @@ faq:
 我在雷克雅維克時，附近的 Fagradalsfjall 火山正在噴發，可惜我要離開才知道。當時查到的去法：租車自駕最省；人少可以參加火山健行團；包計程車來回 1～4 人約 470 歐元、5～8 人約 620 歐元。車開到停車處後要走約 1 小時，或付約 70 歐元搭吉普車。**火山活動隨時變化，出發前一定要查冰島官方的最新資訊。**
 
 更多冰島港口看 [冰島黃金圈一日遊](/posts/iceland-golden-circle-day-tour/)、[胡薩維克](/posts/husavik-iceland-guide/)、[伊薩菲厄澤健行](/posts/isafjordur-hikes/)。
+
+延伸閱讀：[荷蘭風車村怎麼選](/posts/netherlands-windmills-zaanse-kinderdijk/)。

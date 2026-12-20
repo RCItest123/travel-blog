@@ -95,3 +95,5 @@ faq:
 <figure><img src="/images/posts/mongolia-ger-inside.webp" srcset="/images/posts/mongolia-ger-inside-800.webp 800w, /images/posts/mongolia-ger-inside.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="蒙古包內部，中間是火爐，四周鋪著彩色毯子" width="1200" height="1600" loading="lazy"><figcaption>蒙古包裡，火爐就是全部的暖氣</figcaption></figure>
 
 整體來說，去一趟蒙古大西部很花錢也很花心力，裝備和心態都要準備好，做好功課再出發，才能好好享受與世隔絕的野性體驗。去這種偏遠地區，旅平險記得挑有搜救的方案，可以參考[旅平險 SOS 救援和急難救助怎麼挑](/posts/travel-insurance-sos-coverage/)。
+
+延伸閱讀：[蒙古美食推薦](/posts/mongolia-food-guide/)。

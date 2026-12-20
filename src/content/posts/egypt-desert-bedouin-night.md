@@ -52,3 +52,5 @@ faq:
 這類營火晚會偏向**沙漠派對**，不是靜靜感受沙漠寧靜的活動。想安靜的話可以參加沙漠露營，運氣好還能看到耳廓狐（我沒去）。
 
 達哈卜其他活動看 [達哈卜潛水和活動價格](/posts/dahab-diving-activities-prices/)。
+
+延伸閱讀：[埃及簽證延長怎麼辦](/posts/egypt-visa-extension/)。

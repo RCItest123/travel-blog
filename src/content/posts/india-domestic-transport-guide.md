@@ -77,3 +77,5 @@ faq:
 每次來印度都覺得越來越方便：電子簽證以前填兩小時，現在手機 30 分鐘搞定；火車訂票以前常刷卡失敗，我都氣到直接去臨櫃或找旅行社，現在躺在床上就能訂。簽證的最新變化看 [印度簽證新制](/posts/india-visa-new-rules-2026/)。
 
 如果你腸胃夠強、喜歡新鮮刺激的旅行，印度真的會讓你一去再去。其他國家的交通安排看 [開發中國家當地交通怎麼安排](/posts/local-transport-developing-countries/)。
+
+延伸閱讀：[印度月亮湖 Chandratal 怎麼去](/posts/chandratal-lake-india/)。

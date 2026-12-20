@@ -85,3 +85,5 @@ faq:
 島上穆斯林比例接近一半，但因為長期接觸外國觀光客，整體氛圍很自在，不太會對穿著指指點點，很多餐廳也有賣豬肉。
 
 淡季各島住宿價格整理在 [泰國淡季住宿推薦](/posts/thailand-low-season-hotels/)，皮皮島怎麼玩看 [皮皮島必玩清單](/posts/koh-phi-phi-guide/)。
+
+延伸閱讀：[曼谷 Outlet 好逛嗎](/posts/bangkok-airport-outlet-shopping/)。

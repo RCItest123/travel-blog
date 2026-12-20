@@ -79,3 +79,5 @@ faq:
 出境海關大排長龍，效率極差。我們提早 2.5 小時過安檢還差點來不及，是地勤開路帶我們走特別通道才趕上。
 
 南非治安讓我真正害怕的經驗，寫在 [旅行真正害怕的 4 個地方](/posts/four-scariest-places-travel/)；從南非開車進鄰國看 [史瓦帝尼自駕](/posts/eswatini-road-trip/)。
+
+延伸閱讀：[約翰尼斯堡自駕注意事項](/posts/johannesburg-self-drive-safety/)。

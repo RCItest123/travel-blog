@@ -65,3 +65,5 @@ Alqueva 水庫建成後，成了歐洲最大的人工湖之一，湖畔有多個
 夏天沿海住宿動輒 200 歐元，連青旅一床都要 60 歐元。中部靠河灘的小鎮，還能找到 **60～80 歐元有廚房的公寓或飯店**，物價大概比城市便宜三成，還有田園鄉村的美。
 
 淡季玩海邊看 [葡萄牙物價與淡季旅遊](/posts/portugal-cost-of-living-low-season/) 和 [阿爾加維淡季住宿](/posts/algarve-portugal-cheap-stay/)，怕熱也可以去 [埃武拉人骨禮拜堂](/posts/evora-bone-chapel-portugal/)。
+
+延伸閱讀：[在葡萄牙看醫生要多少錢](/posts/portugal-see-doctor-cost/)。

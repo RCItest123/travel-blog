@@ -73,3 +73,5 @@ faq:
 **另外**：飯店退房後寄放行李，晚上去拿時背包拉鍊大開。還好我裡面沒放錢。寄放行李別放貴重物品。
 
 更多埃及騙術看 [埃及自由行詐騙與偷竊](/posts/egypt-scams-and-theft/)，從這裡去約旦看 [佩特拉一日遊](/posts/petra-day-trip-from-egypt/)。
+
+延伸閱讀：[埃及沙漠營火晚會](/posts/egypt-desert-bedouin-night/)。

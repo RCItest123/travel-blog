@@ -64,3 +64,5 @@ faq:
 <figure><img src="/images/posts/portugal-castle-han.webp" srcset="/images/posts/portugal-castle-han-800.webp 800w, /images/posts/portugal-castle-han.webp 960w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在葡萄牙古城堡的紅磚城牆前" width="960" height="1280" loading="lazy"><figcaption>葡萄牙的古城堡</figcaption></figure>
 
 秋天的海邊住宿看 [阿爾加維淡季住宿](/posts/algarve-portugal-cheap-stay/)，怎麼找便宜住宿看 [便宜住宿 5 步驟](/posts/how-to-find-cheap-accommodation/)。
+
+延伸閱讀：[葡萄牙康斯坦西亞](/posts/constancia-portugal-town/)。

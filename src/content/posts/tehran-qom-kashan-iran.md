@@ -76,3 +76,5 @@ faq:
 
 - 住宿平台上的價格偏高，**直接打電話問會便宜很多**。
 - 伊朗的錢、網路、服裝規定看 [伊朗旅遊注意事項](/posts/iran-travel-tips/)，其他城市看 [伊斯法罕](/posts/isfahan-iran-guide/) 和 [設拉子粉紅清真寺](/posts/iran-pink-mosque-shiraz/)。
+
+延伸閱讀：[伊斯蘭女性頭巾怎麼分](/posts/islamic-head-coverings-guide/)。

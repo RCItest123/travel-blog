@@ -83,3 +83,5 @@ faq:
 4. **查好天氣**：下雨真的很耗體力。
 
 庫斯科附近的一日遊看 [彩虹山、Humantay 湖、七湖](/posts/cusco-day-hikes-rainbow-mountain/) 和 [騎馬遊免費印加遺跡](/posts/cusco-horse-riding-inca-ruins/)。
+
+延伸閱讀：[庫斯科住宿推薦怎麼找](/posts/cusco-cheap-guesthouse/)。

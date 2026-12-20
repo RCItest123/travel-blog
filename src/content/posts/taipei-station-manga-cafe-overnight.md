@@ -59,3 +59,5 @@ faq:
 店名我就不寫了，這篇沒收錢 😂 有需要的人，在台北車站附近搜尋「網咖」就會看到。
 
 給同樣「半夜到台北、又不想花大錢」的人參考。其他找便宜住宿的方法看 [便宜住宿怎麼找](/posts/how-to-find-cheap-accommodation/)。
+
+延伸閱讀：[墾丁不開車怎麼去](/posts/kenting-public-transport-camping/)。

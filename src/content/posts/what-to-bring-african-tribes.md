@@ -53,3 +53,5 @@ faq:
 **透過嚮導分送**，比直接發東西給圍上來的小孩好，也比較能送到需要的家庭。
 
 部落怎麼參觀看 [衣索比亞奧莫河谷部落](/posts/ethiopia-omo-valley-tribes/)，非洲簽證看 [非洲 9 國簽證整理](/posts/africa-visa-guide-9-countries/)。
+
+延伸閱讀：[模里西斯和抹香鯨游泳](/posts/mauritius-swim-with-sperm-whales/)。

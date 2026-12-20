@@ -71,3 +71,5 @@ faq:
 - **適合誰**：比起人擠人，更享受在飯店放空，而且不怕熱的人，淡季來泰國能體驗住宿財富自由。
 
 各島要怎麼玩，可以看 [蘭塔島攻略](/posts/koh-lanta-thailand-guide/)、[奧南與萊利攀岩](/posts/krabi-ao-nang-railay-climbing/)、[皮皮島必玩](/posts/koh-phi-phi-guide/)；訂房比價的方法在 [便宜住宿 5 步驟](/posts/how-to-find-cheap-accommodation/)。
+
+延伸閱讀：[黃熱病疫苗在泰國打](/posts/yellow-fever-vaccine-thailand/)。

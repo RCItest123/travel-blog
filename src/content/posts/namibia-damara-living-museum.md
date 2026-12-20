@@ -71,3 +71,5 @@ faq:
 那一刻，真的有一種跨越時空和文化的感動。納米比亞自駕不只有風景，這樣有故事的文化體驗，很值得排進行程裡。
 
 非洲段的旅費，整理在[405 天 40 國旅費總整理](/posts/405-days-40-countries-travel-budget/)。
+
+延伸閱讀：[納米比亞 Sossusvlei 45 號沙丘](/posts/sossusvlei-dune-45-namibia/)。

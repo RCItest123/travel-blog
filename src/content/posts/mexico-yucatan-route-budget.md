@@ -54,3 +54,5 @@ faq:
 - **門票是大開銷**：遺跡門票是這趟最貴的，預算要留給它們。
 
 想找便宜機票可以看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)，中南美洲的其他國家看 [哥倫比亞安全注意事項](/posts/colombia-travel-safety/)。
+
+延伸閱讀：[坎昆入境墨西哥經驗](/posts/cancun-immigration-mexico-entry/)。

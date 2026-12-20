@@ -56,3 +56,5 @@ faq:
 - **語言**：官方語言是法文，但路人大多會一點英文，觀光區很流利。
 
 接下來的非洲行程怎麼排出來的，看 [過年出國機票太貴怎麼辦](/posts/lunar-new-year-cheap-flights/)；非洲各國簽證看 [非洲 9 國簽證整理](/posts/africa-visa-guide-9-countries/)。
+
+延伸閱讀：[台灣護照入境肯亞的荒謬經驗，和護照封面被誤認成中國的應對方法](/posts/kenya-entry-taiwan-passport/)。

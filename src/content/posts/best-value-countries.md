@@ -72,3 +72,5 @@ faq:
 ## 還有很多
 
 俄羅斯、蒙古、印尼……高 CP 值的國家還有一大堆，最好就是全部走一遍。長住的話怎麼算，看 [台幣 3 萬住一個月的國家](/posts/cheapest-countries-live-a-month/)。
+
+延伸閱讀：[機票現在買還是再等等](/posts/when-to-buy-flights-airhint/)。

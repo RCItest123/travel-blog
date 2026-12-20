@@ -58,3 +58,5 @@ faq:
 薄薄一條不到 100 公克，非常萬用。我整理在蝦皮的：<a href="https://s.shopee.tw/BWE990slz" rel="sponsored noopener" target="_blank">萬用薄紗巾</a>（分潤連結）。
 
 以上這幾樣，我都塞在頸枕裡，上飛機隨手就拿得出來。買機票的方法看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)。
+
+延伸閱讀：[長途旅行遇到生理期怎麼辦](/posts/period-while-traveling-menstrual-disc/)。

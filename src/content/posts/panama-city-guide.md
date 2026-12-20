@@ -74,3 +74,5 @@ faq:
 <figure><img src="/images/posts/panama-umbrella-street-han.webp" srcset="/images/posts/panama-umbrella-street-han-800.webp 800w, /images/posts/panama-umbrella-street-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在掛滿彩色雨傘的街道上" width="1200" height="1600" loading="lazy"><figcaption>市區的雨傘街</figcaption></figure>
 
 叫車 App 怎麼事先準備，看 [開發中國家當地交通怎麼安排](/posts/local-transport-developing-countries/)。
+
+延伸閱讀：[巴拿馬市海鮮市場](/posts/panama-fish-market-seafood/)。

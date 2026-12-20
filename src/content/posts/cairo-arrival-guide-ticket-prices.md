@@ -91,3 +91,5 @@ faq:
 <figure><img src="/images/posts/tutankhamun-mask.webp" srcset="/images/posts/tutankhamun-mask-800.webp 800w, /images/posts/tutankhamun-mask.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="圖坦卡門黃金面具的特寫" width="1200" height="1600" loading="lazy"><figcaption>博物館裡的圖坦卡門黃金面具</figcaption></figure>
 
 整趟埃及怎麼排看 [埃及 33 天行程與花費](/posts/egypt-33-days-itinerary-budget/)，吃什麼看 [埃及美食攻略](/posts/egypt-food-guide/)，棉堡的售票陷阱看 [棉堡售票詐騙](/posts/pamukkale-ticket-scam/)。
+
+延伸閱讀：[埃及簽證延長怎麼辦](/posts/egypt-visa-extension/)。

@@ -62,3 +62,5 @@ faq:
 **注意**：AI 可能漏掉冷門景點，交通班次和門票也可能變動，**一定要自己再查一次**。
 
 用這個方法排出來的港口一日遊，看 [挪威郵輪靠港](/posts/norway-cruise-ports-guide/)、[勒威克](/posts/lerwick-shetland-free-day/)、[多佛](/posts/dover-white-cliffs-free-day/)。
+
+延伸閱讀：[用郵輪玩非洲](/posts/africa-by-cruise/)。

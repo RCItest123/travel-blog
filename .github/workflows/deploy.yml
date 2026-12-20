@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: '把全站網址都送給 IndexNow（Bing 等）'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -44,3 +49,30 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  indexnow:
+    # 部署完通知 Bing 等搜尋引擎：有改到的文章，或手動執行時整站
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 送出 IndexNow
+        env:
+          KEY: d582202bbd9f0bca658bc8164934bdf5
+          HOST: hanswanderlust.xiaodianup.com
+          BEFORE: ${{ github.event.before }}
+          ALL: ${{ inputs.indexnow_all }}
+        run: |
+          set -e
+          if [ "$ALL" = "true" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+            sleep 30
+            urls=$(curl -s "https://$HOST/sitemap-0.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+          else
+            urls=$( (echo "https://$HOST/"; git diff --name-only "$BEFORE" "$GITHUB_SHA" -- src/content/posts | grep '\.md$' | sed -E "s#src/content/posts/(.*)\.md#https://$HOST/posts/\1/#") )
+          fi
+          n=$(echo "$urls" | grep -c . || true)
+          echo "送出 $n 個網址"
+          [ "$n" -gt 1 ] || exit 0
+          json=$(echo "$urls" | python3 -c 'import sys,json,os; print(json.dumps({"host":os.environ["HOST"],"key":os.environ["KEY"],"keyLocation":"https://"+os.environ["HOST"]+"/"+os.environ["KEY"]+".txt","urlList":[l.strip() for l in sys.stdin if l.strip()]}))')
+          curl -s -o /dev/null -w "IndexNow 回應 %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" -d "$json"

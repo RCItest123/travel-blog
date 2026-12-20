@@ -64,3 +64,5 @@ faq:
 <figure><img src="/images/posts/bolivia-amazon-monkeys.webp" alt="雨林裡的松鼠猴在樹枝上" width="746" height="1008" loading="lazy"><figcaption>雨林裡的猴子，也是這個月的回憶</figcaption></figure>
 
 怎麼換到好匯率看 [玻利維亞換錢攻略](/posts/bolivia-money-exchange-tips/)，在這裡學西文看 [玻利維亞語言學校](/posts/bolivia-spanish-school/)。
+
+延伸閱讀：[拉巴斯女巫市集 Witches Market](/posts/la-paz-witches-market/)。

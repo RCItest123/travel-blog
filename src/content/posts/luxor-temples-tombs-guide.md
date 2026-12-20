@@ -111,3 +111,5 @@ faq:
 ‼️ 盧克索的馬車詐騙、扒手、強迫推銷、就地起價特別多，不可掉以輕心。
 
 整趟埃及行程看 [埃及 33 天行程與花費](/posts/egypt-33-days-itinerary-budget/)。
+
+延伸閱讀：[吉薩金字塔拍照攻略](/posts/giza-pyramids-photo-tips/)。

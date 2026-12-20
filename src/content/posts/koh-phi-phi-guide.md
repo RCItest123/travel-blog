@@ -64,3 +64,5 @@ Phi Phi Viewpoint 可以把整個島特殊的葫蘆形一覽無遺，大概要�
 我覺得至少要待 **2 晚**才不會太匆忙，因為每一個海灘都好美，不想錯過。
 
 從皮皮島可以搭船去 [蘭塔島](/posts/koh-lanta-thailand-guide/) 或回 [奧南](/posts/krabi-ao-nang-railay-climbing/)。
+
+延伸閱讀：[黃熱病疫苗在泰國打](/posts/yellow-fever-vaccine-thailand/)。

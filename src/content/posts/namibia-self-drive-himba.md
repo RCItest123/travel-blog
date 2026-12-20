@@ -61,3 +61,5 @@ faq:
 文化保存和現代化衝擊總是並存，觀光已經在無形中改變他們的生活，加上政府安排的強制學童教育，或許再過幾年就看不到了。
 
 納米比亞其他部落看 [赫雷羅族婦女](/posts/namibia-herero-women/) 和 [達馬拉生活博物館](/posts/namibia-damara-living-museum/)，簽證怎麼辦看 [非洲 9 國簽證整理](/posts/africa-visa-guide-9-countries/)。
+
+延伸閱讀：[納米比亞 Sossusvlei 45 號沙丘](/posts/sossusvlei-dune-45-namibia/)。

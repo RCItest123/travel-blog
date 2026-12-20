@@ -62,3 +62,5 @@ faq:
 不過這趟認識的人、聽到的故事、計畫外的驚喜，我覺得很值得。
 
 便宜的去程怎麼買看 [台北飛德里河內轉機](/posts/hanoi-transit-to-delhi-vietjet/)，灑紅節看 [加德滿都灑紅節](/posts/nepal-holi-festival-kathmandu/) 和 [馬圖拉灑紅節](/posts/mathura-holi-india/)，印度物價看 [印度旅行花費](/posts/india-travel-cost-breakdown/)。
+
+延伸閱讀：[印度月亮湖 Chandratal 怎麼去](/posts/chandratal-lake-india/)、[加德滿都便宜語言學校](/posts/kathmandu-cheap-language-school/)。

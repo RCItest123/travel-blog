@@ -60,3 +60,5 @@ faq:
 3. **提早報到**，留時間給對方查。
 
 我們的護照真的非常好用。我遇過很多拿其他護照的旅客，聽到我們的免簽國數量都很羨慕。在機場多解釋幾句，真的不算什麼。肯亞怎麼玩看 [肯亞自由行注意事項](/posts/kenya-travel-tips-naivasha-diani/)。
+
+延伸閱讀：[模里西斯和抹香鯨游泳](/posts/mauritius-swim-with-sperm-whales/)。

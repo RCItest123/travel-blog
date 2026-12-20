@@ -81,3 +81,5 @@ faq:
 下山後強烈建議再搭公車到附近的 **Alma-Arasan Hot Spring**。那是一條很美的溪流步道，中間有野溪溫泉，剛好洗去一身塵土。不過冬天水溫有點不夠，比較適合拍照。
 
 這座湖真的不用修圖，怎麼拍都像明信片。體力 OK 的話，強烈建議自己走上去，帶點零食飲料，挑個最美的角落野餐。完整的阿拉木圖一週行程在[阿拉木圖 7 天行程](/posts/almaty-kazakhstan-itinerary/)，簽證怎麼辦看[中亞簽證邀請函攻略](/posts/central-asia-visa-guide/)。
+
+延伸閱讀：[阿拉木圖兩湖一峽谷 2 日遊](/posts/almaty-two-lakes-canyon-tour/)。

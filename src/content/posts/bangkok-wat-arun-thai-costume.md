@@ -60,3 +60,5 @@ faq:
 5. **四月熱到爆**，一早或下午 3 點後再來，不然還沒開始拍就要昏倒。
 
 在蘇州也有類似的旗袍體驗，看 [蘇州旗袍體驗](/posts/suzhou-qipao-photoshoot/)；泰國淡季住宿看 [泰國淡季住宿](/posts/thailand-low-season-hotels/)。
+
+延伸閱讀：[曼谷 Outlet 好逛嗎](/posts/bangkok-airport-outlet-shopping/)。

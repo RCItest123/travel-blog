@@ -57,3 +57,5 @@ faq:
 | 缺點 | 手機失竊的賠償額度改得很低；便宜方案的不便險額度低 | 醫療保額高的方案比別家貴很多；理賠文件多、網站不好用 |
 
 以上是我在意 CP 值的考量，不適用所有人。理賠踩雷的例子看 [旅平險理賠踩雷實例](/posts/travel-insurance-claim-lessons/)，SOS 救援看 [旅平險 SOS 與急難救助](/posts/travel-insurance-sos-coverage/)。
+
+延伸閱讀：[網路揪團旅伴詐騙](/posts/travel-buddy-scam-warning/)。

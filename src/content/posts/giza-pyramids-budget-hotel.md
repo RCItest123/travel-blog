@@ -62,3 +62,5 @@ faq:
 <figure><img src="/images/posts/giza-great-pyramid.webp" srcset="/images/posts/giza-great-pyramid-800.webp 800w, /images/posts/giza-great-pyramid.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="從飯店看出去的大金字塔" width="1200" height="1600" loading="lazy"><figcaption>走路就到金字塔</figcaption></figure>
 
 每個人接受度不同，多看評論再訂。埃及便宜住宿的衛生看 [埃及便宜住宿的衛生](/posts/egypt-budget-hostel-hygiene/)，門票看 [開羅落地懶人包](/posts/cairo-arrival-guide-ticket-prices/)。
+
+延伸閱讀：[埃及沙漠營火晚會](/posts/egypt-desert-bedouin-night/)。

@@ -65,3 +65,5 @@ faq:
 很多人問我怎麼能一直旅行都不累？答案是：**已開發國家和開發中國家交錯待**。當你被床蟲咬得滿身包、很想家的時候，就該移動到乾乾淨淨的國家，好好放鬆。
 
 不會找便宜住宿的，可以看 [便宜住宿 5 步驟](/posts/how-to-find-cheap-accommodation/)；更便宜的歐洲在 [巴爾幹三國 6 天一萬一](/posts/balkans-3-countries-budget/)。
+
+延伸閱讀：[葡萄牙康斯坦西亞](/posts/constancia-portugal-town/)。

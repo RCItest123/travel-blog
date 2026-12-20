@@ -73,3 +73,5 @@ faq:
 - **肯亞**：看到單人座一定先搶！看到瘦子旁邊的位子也趕快搶。
 
 衣索比亞的小巴有多擠，看 [衣索比亞南部部落之旅](/posts/ethiopia-omo-valley-tribes/)。
+
+延伸閱讀：[住飯店不小心弄壞設施要賠嗎](/posts/broke-something-in-hotel/)。

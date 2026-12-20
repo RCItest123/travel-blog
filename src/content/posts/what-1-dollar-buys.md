@@ -62,3 +62,5 @@ faq:
 每次在國外用 1 美元買到一頓飯，我都會想到，這些錢對當地人來說可能是半天的薪水。所以殺價差不多就好，不用為了幾塊錢吵。
 
 更多便宜國家看 [10 個高 CP 值國家](/posts/best-value-countries/) 和 [3 萬住一個月的國家](/posts/cheapest-countries-live-a-month/)。
+
+延伸閱讀：[機票現在買還是再等等](/posts/when-to-buy-flights-airhint/)。

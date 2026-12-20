@@ -75,3 +75,5 @@ faq:
 | Cenote Hubiku | 巴利亞多利德 | 300 披索（含 buffet） | 這區最划算的選擇 |
 
 整趟猶加敦半島的路線看 [墨西哥猶加敦路線與預算](/posts/mexico-yucatan-route-budget/)，下一站看 [巴卡拉爾](/posts/bacalar-mexico-guide/)。
+
+延伸閱讀：[坎昆入境墨西哥經驗](/posts/cancun-immigration-mexico-entry/)。

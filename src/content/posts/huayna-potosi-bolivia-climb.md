@@ -67,3 +67,5 @@ faq:
 - **評估自己**：雖然這是玻利維亞最簡單的六千米，還是要謹慎評估體能和高山症經驗。
 
 在國外遇到高山症或生病怎麼辦，可以看 [在國外生病怎麼辦](/posts/sick-while-traveling-abroad/)；玻利維亞的換錢方法在 [玻利維亞換錢](/posts/bolivia-money-exchange-tips/)。
+
+延伸閱讀：[玻利維亞烏尤尼一日團](/posts/uyuni-one-day-tour/)。

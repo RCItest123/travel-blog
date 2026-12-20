@@ -78,3 +78,5 @@ faq:
 - <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>
 
 頸枕和薄包巾的用法看 [長途飛機必備四寶](/posts/long-haul-flight-essentials/)，便宜機票怎麼找看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)。
+
+延伸閱讀：[背包客冷門工具](/posts/backpacker-money-rideshare-apps/)。

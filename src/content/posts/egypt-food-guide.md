@@ -60,3 +60,5 @@ faq:
 - 我吃了很多路邊小店和攤販，都沒有拉肚子。
 
 埃及的整趟路線和花費看 [埃及 33 天路線與花費](/posts/egypt-33-days-itinerary-budget/)。
+
+延伸閱讀：[達哈卜紅海海釣](/posts/dahab-squid-fishing/)。

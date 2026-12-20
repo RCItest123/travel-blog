@@ -66,3 +66,5 @@ faq:
 我當時在土耳其玩到一半，一時興起衝巴爾幹，把大背包留在土耳其，只帶幾件衣服，輕裝玩 3 個國家。從土耳其搭廉航過來，單程只要台幣一千多，巴爾幹國家之間搭巴士就能輕鬆串連。
 
 三國的花費明細看 [巴爾幹三國 6 天一萬一](/posts/balkans-3-countries-budget/)，住宿看 [巴爾幹青旅開箱](/posts/balkan-hostels-review/)。
+
+延伸閱讀：[申根區入境新制 EES 要拍臉按指紋](/posts/schengen-ees-etias-guide/)。

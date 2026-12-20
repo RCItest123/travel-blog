@@ -67,3 +67,5 @@ faq:
 哥倫比亞有明顯的治安問題，但它是一個充滿色彩和能量的國家，有驚人的自然風景、熱情的人和深刻的歷史文化，讓我無法錯過。計畫要去的人一定要小心再小心。
 
 女生獨自旅行的安全心得，也可以參考 [旅行真正害怕的 4 個地方](/posts/four-scariest-places-travel/)。
+
+延伸閱讀：[麥德林必吃 Bandeja Paisa](/posts/bandeja-paisa-medellin/)。

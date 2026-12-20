@@ -52,3 +52,5 @@ faq:
 葡萄酒、橄欖油一定要**用衣服包好幾層，再用塑膠袋密封**，不然在行李箱裡破掉會瘋掉。
 
 前提是要直飛回台灣；如果還要轉去其他國家，我會讓背包保持極簡，看 [10 公斤背包清單](/posts/10kg-backpack-packing-list/)。葡萄牙物價看 [葡萄牙物價與淡季旅遊](/posts/portugal-cost-of-living-low-season/)。
+
+延伸閱讀：[在葡萄牙看醫生要多少錢](/posts/portugal-see-doctor-cost/)。

@@ -52,3 +52,5 @@ faq:
 <figure><img src="/images/posts/kosovo-via-ferrata.webp" srcset="/images/posts/kosovo-via-ferrata-800.webp 800w, /images/posts/kosovo-via-ferrata.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="鐵索攀岩路線上的鋼索和山壁" width="1200" height="1600" loading="lazy"><figcaption>科索沃的鐵索攀岩</figcaption></figure>
 
 巴爾幹怎麼玩看 [巴爾幹三國花費](/posts/balkans-3-countries-budget/) 和 [科索沃](/posts/kosovo-cheapest-country-europe/)，非洲各國簽證看 [非洲 9 國簽證整理](/posts/africa-visa-guide-9-countries/)。
+
+延伸閱讀：[申根區入境新制 EES 要拍臉按指紋](/posts/schengen-ees-etias-guide/)。

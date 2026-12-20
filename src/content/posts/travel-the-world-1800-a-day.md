@@ -65,3 +65,5 @@ Nomadic Matt 是英文圈最有名的窮遊部落客，2005 年去泰國旅行�
 一天兩千多也好、一千多也好，數字不是重點。重點是：**旅行真的沒有大家想的那麼貴**。
 
 想知道哪些國家最省，看 [台幣 3 萬住一個月的國家](/posts/cheapest-countries-live-a-month/) 和 [10 個高 CP 值國家](/posts/best-value-countries/)。
+
+延伸閱讀：[背包客冷門工具](/posts/backpacker-money-rideshare-apps/)。
