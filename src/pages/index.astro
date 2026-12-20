@@ -3,12 +3,16 @@ import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
 import { SITE, COUNTRIES, TOPICS, REGION_IMAGES, FEATURED } from '../site.config';
-import { livePosts, u, postUrl } from '../lib';
+import { livePosts, u, postUrl, countryIndex } from '../lib';
 const posts = await livePosts();
 const count = (k: string) => posts.filter((p) => p.data.country === k).length;
 const tcount = (k: string) => posts.filter((p) => p.data.topics.includes(k)).length;
 const regions = Object.entries(COUNTRIES).filter(([k]) => REGION_IMAGES[k] || count(k));
 const [first, ...rest] = posts;
+// 依國家：篇數多的排前面，只放有 2 篇以上的國家；照片用該國最新一篇的封面
+const places = countryIndex(posts).filter((c) => c.posts.length >= 2);
+const topPlaces = places.slice(0, 12).map((c) => { const p = c.posts.find((x) => !x.data.countryName?.includes('、')) ?? c.posts[0]; return { ...c, img: p.data.cover, alt: p.data.coverAlt ?? c.name }; });
+const morePlaces = places.slice(12);
 const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.slug) })).filter((f) => f.p);
 ---
 <Base title={`${SITE.name} ${SITE.nameEn}`} description={`${SITE.tagline}。${SITE.authorIntro}`} >
@@ -52,17 +56,17 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
     </ul>
   </div></section>
 
-  <section class="regions" aria-label="依地區瀏覽"><div class="wrap">
-    <div class="sec-h"><h2>從地圖找故事</h2></div>
+  <section class="regions" aria-label="依國家瀏覽"><div class="wrap">
+    <div class="sec-h"><h2>依國家找故事</h2></div>
     <div class="strip">
-      {regions.map(([k, name]) => (
-        <a class="reg" href={u(`/country/${k}/`)}>
-          {REGION_IMAGES[k] ? <img src={u(REGION_IMAGES[k].src.startsWith('/images/posts/') ? REGION_IMAGES[k].src.replace(/\.webp$/, '-800.webp') : REGION_IMAGES[k].src)} alt={REGION_IMAGES[k].alt} loading="lazy" width="400" height="530" /> : <span class="reg-blank" />}
-          <span class="reg-name"><b>{name}</b>{count(k)} 篇</span>
+      {topPlaces.map((c) => (
+        <a class="reg" href={u(`/place/${c.slug}/`)}>
+          <img src={u(c.img.replace(/\.webp$/, '-800.webp'))} alt={c.alt} loading="lazy" width="400" height="530" />
+          <span class="reg-name"><b>{c.name}</b>{c.posts.length} 篇</span>
         </a>
       ))}
     </div>
-    <p class="others">其他地區：{Object.entries(COUNTRIES).filter(([k]) => !regions.find(([r]) => r === k)).map(([k, v], i) => <>{i > 0 && '、'}<a href={u(`/country/${k}/`)}>{v}</a></>)}</p>
+    {morePlaces.length > 0 && <p class="others">其他國家：{morePlaces.map((c, i) => <>{i > 0 && '、'}<a href={u(`/place/${c.slug}/`)}>{c.name}</a></>)}</p>}
   </div></section>
 
   <section class="sec" id="latest"><div class="wrap main2">
@@ -97,17 +101,17 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
 @media(max-width:820px){.hero-in{grid-template-columns:minmax(0,1fr)}.polaroid{display:none}}
 
 
-.by-topic{margin-top:0;background:var(--lapis-deep);color:#fff;padding:56px 0 64px;background-image:radial-gradient(circle at 0 0,rgba(233,164,0,.14) 0 2px,transparent 3px),radial-gradient(circle at 12px 12px,rgba(255,255,255,.06) 0 2px,transparent 3px);background-size:24px 24px}
+.by-topic{margin-top:0;padding:56px 0 24px}
 .bt-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px}
-.bt-head h2{color:#fff;margin:0}
-.bt-head p{margin:0;color:#c9d3f2;font-size:15px}
+.bt-head h2{margin:0}
+.bt-head p{margin:0;color:var(--mute);font-size:15px}
 .topic-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.topic-grid a{position:relative;display:flex;flex-direction:column;gap:6px;height:100%;padding:22px 18px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
-.topic-grid a:hover,.topic-grid a:focus-visible{background:rgba(255,255,255,.12);border-color:var(--saffron);transform:translateY(-2px)}
-.topic-grid i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--saffron);color:#1b1404;margin-bottom:10px}
+.topic-grid a{position:relative;display:flex;flex-direction:column;gap:6px;height:100%;padding:22px 18px 18px;border-radius:14px;background:var(--card,transparent);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.topic-grid a:hover,.topic-grid a:focus-visible{border-color:var(--lapis);transform:translateY(-2px)}
+.topic-grid i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:color-mix(in srgb,var(--lapis) 10%,transparent);color:var(--lapis);margin-bottom:10px}
 .topic-grid b{font-family:var(--serif);font-size:20px;line-height:1.3}
-.topic-grid span{font-size:14px;line-height:1.55;color:#c9d3f2}
-.topic-grid em{margin-top:10px;align-self:flex-start;font-style:normal;font-size:12.5px;font-weight:700;color:#1b1404;background:#fff;border-radius:999px;padding:2px 10px}
+.topic-grid span{font-size:14px;line-height:1.55;color:var(--mute)}
+.topic-grid em{margin-top:10px;align-self:flex-start;font-style:normal;font-size:13px;color:var(--mute)}
 @media(prefers-reduced-motion:reduce){.topic-grid a{transition:none}.topic-grid a:hover{transform:none}}
 @media(max-width:1000px){.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 @media(max-width:600px){.by-topic{padding:40px 0 44px}.topic-grid{grid-template-columns:1fr;gap:8px}.topic-grid a{display:grid;grid-template-columns:40px 1fr auto;grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:12px 14px;border-radius:12px}.topic-grid i{width:40px;height:40px;margin:0;grid-row:1/3}.topic-grid i svg{width:22px;height:22px}.topic-grid b{font-size:17px;grid-column:2}.topic-grid span{font-size:13px;line-height:1.4;grid-column:2}.topic-grid em{grid-column:3;grid-row:1/3;margin:0;align-self:center;font-size:12px;padding:2px 9px}.topic-grid a:hover{transform:none}}
