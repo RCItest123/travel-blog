@@ -75,5 +75,6 @@ faq:
 - <a href="https://s.shopee.tw/BWE990slz" rel="sponsored noopener" target="_blank">萬用薄紗巾</a>
 - <a href="https://s.shopee.tw/7KzOgH9BS8" rel="sponsored noopener" target="_blank">超迷你轉接頭</a>
 - <a href="https://s.shopee.tw/AUwQSFAKrz" rel="sponsored noopener" target="_blank">eSIM 網卡</a>
+- <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>
 
 頸枕和薄包巾的用法看 [長途飛機必備四寶](/posts/long-haul-flight-essentials/)，便宜機票怎麼找看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)。

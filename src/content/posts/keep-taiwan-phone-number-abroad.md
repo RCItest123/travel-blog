@@ -2,6 +2,7 @@
 title: 長期出國怎麼低成本保留台灣門號？預付卡在國外能不能收簡訊
 description: 長期旅居、讀書或打工度假，台灣門號綁了網銀、信用卡簡訊和政府 App，不能停又不想一直繳月租。分享我三次長期出國保留門號的經驗，以及轉預付卡在國外收不到驗證簡訊的問題。
 date: 2026-06-17
+affiliate: true
 country: world
 countryName: 環遊世界
 countryEn: World
@@ -49,4 +50,4 @@ faq:
 
 ## 出國上網另外處理
 
-門號只負責收簡訊，上網用當地 SIM 卡或 eSIM 比較便宜。看 [出國網路怎麼買](/posts/travel-sim-esim-prices/) 和 [Visa 信用卡免費換全球 eSIM](/posts/visa-free-global-esim/)。長期旅行的保險看 [長期旅行保險怎麼保](/posts/long-term-travel-insurance-nomad/)。
+門號只負責收簡訊，上網用當地 SIM 卡或 eSIM 比較便宜，出發前可以先在 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a> 買好（分潤連結）。看 [出國網路怎麼買](/posts/travel-sim-esim-prices/) 和 [Visa 信用卡免費換全球 eSIM](/posts/visa-free-global-esim/)。長期旅行的保險看 [長期旅行保險怎麼保](/posts/long-term-travel-insurance-nomad/)。

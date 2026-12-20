@@ -2,6 +2,7 @@
 title: 機票一萬元以內可以飛哪裡？台灣出發廉航來回最低價整理
 description: 2026 年 11 月中我查的台灣出發廉航含稅來回最低價：香港約 4,200、沖繩約 4,300、馬尼拉約 4,500、釜山約 4,800、首爾約 5,600、曼谷約 5,900、峇里島約 7,500、札幌約 9,000，附三個但書。
 date: 2026-11-28
+affiliate: true
 country: world
 countryName: 環遊世界
 countryEn: World
@@ -61,7 +62,8 @@ faq:
 
 我之前飛印度，單程只花台幣 4,800（現在應該會貴一些）。想抓到這種價錢，我的習慣是：
 
-- **日期不要先定**，打開比價網看整個月哪天最便宜。
+- **日期不要先定**，打開比價網（我常用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>，分潤連結）看整個月哪天最便宜。
+- **去韓國想要含托運行李**的，可以看 <a href="https://www.kkday.com/zh-tw/product/138818?cid=23781" rel="sponsored noopener" target="_blank">KKday 韓國機票</a>：桃園、台中、高雄出發，含托運行李（分潤連結）。這種票通常不能退改，買之前看清楚條款。
 - **練到只帶手提行李**，廉航的便宜才是真的便宜。
 
 完整的找機票流程看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)，過年怎麼買看 [過年出國機票太貴怎麼辦](/posts/lunar-new-year-cheap-flights/)。

@@ -2,6 +2,7 @@
 title: 機票現在買還是再等等？免費票價預測工具 AirHint 和印度機票實例
 description: 買機票最糾結的就是要不要再等等。分享免費的機票價格預測工具 AirHint 怎麼用、有什麼限制，以及我出發前兩週買到台北飛印度 4800 元的方法：只是用比價平台挑最便宜的日期。
 date: 2026-02-17
+affiliate: true
 country: world
 countryName: 環遊世界
 countryEn: World
@@ -45,7 +46,7 @@ AirHint 是在歐美滿紅的 **免費機票價格預測平台**，用 AI 機器
 
 好多人問我飛印度的機票怎麼買到 4800 的。其實廉航飛印度一直都很便宜，我也沒用什麼特別方法，還是**出發前 2 週**才買的。
 
-我只有用比價平台看看，挑最便宜的日子。
+我只有用比價平台（我常用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>，分潤連結）看看，挑最便宜的日子。
 
 > 以下是 2026 年 2 月查的廉航單程價格。
 

@@ -2,6 +2,7 @@
 title: 阿拉木圖機場免費 SIM 卡怎麼領？1GB 上網卡、加值方案和 eSIM 比較
 description: 飛到哈薩克阿拉木圖，T1 行李轉盤旁的小櫃台可以免費領 1 天 1GB 的上網 SIM 卡，櫃台沒開可以去 T2 一樓警察局。整理加值方案、機場有通話的月租方案，以及山區訊號比較好的 eSIM 價格。
 date: 2025-10-31
+affiliate: true
 country: central-asia
 countryName: 哈薩克
 countryEn: Kazakhstan
@@ -52,7 +53,7 @@ faq:
 
 - 免費卡那家電信，我覺得郊區訊號普通
 - 聽說市區門市辦最便宜，但要特地跑一趟
-- 整趟下來，**網路買的 eSIM 山區訊號最好**
+- 整趟下來，**網路買的 eSIM 山區訊號最好**。出發前可以先在 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a> 比價（分潤連結）
 
 阿拉木圖可以直接用 inDrive 叫車，提前註冊好，我一路都沒受影響。
 

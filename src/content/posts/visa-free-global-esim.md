@@ -2,6 +2,7 @@
 title: Visa 信用卡免費換全球 eSIM：各卡別流量和最划算用法
 description: Visa 信用卡可以免費換一張全球 eSIM，175 個以上國家能用，連阿富汗、格陵蘭都有。整理各卡別送多少流量、一年只能換一次要挑哪張卡、什麼時候兌換，以及留到網路貴的國家再用最划算。
 date: 2026-12-14
+affiliate: true
 country: world
 countryName: 環遊世界
 countryEn: World
@@ -54,7 +55,7 @@ faq:
 
 ## 留到網路貴的國家再用
 
-日本、韓國、泰國的 eSIM 本來就很便宜，幾百塊台幣就有吃到飽，拿免費流量去用有點浪費。真正划算的是冷門國家：
+日本、韓國、泰國的 eSIM 本來就很便宜，幾百塊台幣就有吃到飽，拿免費流量去用有點浪費，直接買當地網卡就好，例如 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>（分潤連結）。真正划算的是冷門國家：
 
 - **阿富汗**：我買當地網路 3GB 花了 15 美金。照這價錢算，25GB 等於 125 美金
 - **格陵蘭**：1GB 要 30 美金，我之前完全不敢買網路
