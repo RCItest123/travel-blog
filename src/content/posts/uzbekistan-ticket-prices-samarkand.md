@@ -46,13 +46,13 @@ faq:
 
 而且很多當地人就這樣進進出出，有沒有買票也沒人知道。便宜很有吸引力，但不想為了那點錢擔驚受怕，我們還是老實買票。
 
-<figure><img src="/images/posts/registan-han.webp" alt="涵站在雷吉斯坦廣場的藍色神學院前" width="994" height="1326" loading="lazy"><figcaption>雷吉斯坦廣場</figcaption></figure>
+<figure><img src="/images/posts/registan-han.webp" srcset="/images/posts/registan-han-800.webp 800w, /images/posts/registan-han.webp 994w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在雷吉斯坦廣場的藍色神學院前" width="994" height="1326" loading="lazy"><figcaption>雷吉斯坦廣場</figcaption></figure>
 
 ## 公主服外拍一人 66 美金
 
 我們本來滿心期待要在雷吉斯坦廣場租豪華公主服外拍，到現場發現全部大漲價，而且只能綁定他們的攝影師加拍照場地費，**一個人 66 美金**（2025 年 11 月）。我們直接放棄，自己拍。
 
-<figure><img src="/images/posts/samarkand-princess-dress-photoshoot.webp" alt="穿著華麗公主服在神學院前拍照的遊客" width="1200" height="1600" loading="lazy"><figcaption>別人穿公主服拍照的樣子</figcaption></figure>
+<figure><img src="/images/posts/samarkand-princess-dress-photoshoot.webp" srcset="/images/posts/samarkand-princess-dress-photoshoot-800.webp 800w, /images/posts/samarkand-princess-dress-photoshoot.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="穿著華麗公主服在神學院前拍照的遊客" width="1200" height="1600" loading="lazy"><figcaption>別人穿公主服拍照的樣子</figcaption></figure>
 
 ## 門票漲幅
 

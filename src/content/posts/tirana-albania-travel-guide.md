@@ -47,9 +47,9 @@ faq:
 
 博物館還列出秘密警察和線民如何藏在民眾之中，監聽並回報。想像一下：你身邊的朋友、親戚都可能是間諜，隨時在聽你說的每一句話，活在隨時被抓走的恐懼裡，而這些就發生在 30 多年前。
 
-<figure><img src="/images/posts/bunkart-tirana-entrance.webp" alt="地拉那 Bunk’Art 2 博物館的圓頂碉堡入口" width="1200" height="1600" loading="lazy"><figcaption>Bunk’Art 2 的碉堡入口</figcaption></figure>
+<figure><img src="/images/posts/bunkart-tirana-entrance.webp" srcset="/images/posts/bunkart-tirana-entrance-800.webp 800w, /images/posts/bunkart-tirana-entrance.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="地拉那 Bunk’Art 2 博物館的圓頂碉堡入口" width="1200" height="1600" loading="lazy"><figcaption>Bunk’Art 2 的碉堡入口</figcaption></figure>
 
-<figure><img src="/images/posts/bunkart-sigurimi-exhibit.webp" alt="博物館裡介紹秘密警察的展板和照片" width="1200" height="1600" loading="lazy"><figcaption>博物館裡關於秘密警察的展覽</figcaption></figure>
+<figure><img src="/images/posts/bunkart-sigurimi-exhibit.webp" srcset="/images/posts/bunkart-sigurimi-exhibit-800.webp 800w, /images/posts/bunkart-sigurimi-exhibit.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="博物館裡介紹秘密警察的展板和照片" width="1200" height="1600" loading="lazy"><figcaption>博物館裡關於秘密警察的展覽</figcaption></figure>
 
 ## 台灣廣場
 

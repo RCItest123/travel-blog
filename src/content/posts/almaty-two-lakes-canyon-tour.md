@@ -57,17 +57,17 @@ faq:
 
 比較商業化，步道完善，湖邊有很多咖啡館。可以騎馬、划船，扮獵鷹人拍照只要 2000 堅戈（約台幣 120）。
 
-<figure><img src="/images/posts/kolsay-eagle-hunter-han.webp" alt="涵穿著獵鷹人服裝、手上站著一隻老鷹" width="1201" height="1600" loading="lazy"><figcaption>扮獵鷹人只要 2000 堅戈</figcaption></figure>
+<figure><img src="/images/posts/kolsay-eagle-hunter-han.webp" srcset="/images/posts/kolsay-eagle-hunter-han-800.webp 800w, /images/posts/kolsay-eagle-hunter-han.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著獵鷹人服裝、手上站著一隻老鷹" width="1201" height="1600" loading="lazy"><figcaption>扮獵鷹人只要 2000 堅戈</figcaption></figure>
 
-<figure><img src="/images/posts/kolsay-lake-view.webp" alt="森林環繞的科爾塞湖" width="1600" height="1200" loading="lazy"><figcaption>科爾塞湖</figcaption></figure>
+<figure><img src="/images/posts/kolsay-lake-view.webp" srcset="/images/posts/kolsay-lake-view-800.webp 800w, /images/posts/kolsay-lake-view.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="森林環繞的科爾塞湖" width="1600" height="1200" loading="lazy"><figcaption>科爾塞湖</figcaption></figure>
 
 ## 第三站：恰倫大峽谷 Charyn Canyon
 
 第二天整天是峽谷：先去 Black Canyon 和 Moon Canyon，最後到 Charyn Canyon。建議**先走上方步道拍最美的角度，再走谷底步道**。
 
-<figure><img src="/images/posts/charyn-canyon-han.webp" alt="涵坐在恰倫大峽谷的崖邊" width="1600" height="1600" loading="lazy"><figcaption>恰倫大峽谷</figcaption></figure>
+<figure><img src="/images/posts/charyn-canyon-han.webp" srcset="/images/posts/charyn-canyon-han-800.webp 800w, /images/posts/charyn-canyon-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵坐在恰倫大峽谷的崖邊" width="1600" height="1600" loading="lazy"><figcaption>恰倫大峽谷</figcaption></figure>
 
-<figure><img src="/images/posts/charyn-river.webp" alt="峽谷底部的河流和秋天的樹" width="1002" height="1002" loading="lazy"><figcaption>峽谷底的河</figcaption></figure>
+<figure><img src="/images/posts/charyn-river.webp" srcset="/images/posts/charyn-river-800.webp 800w, /images/posts/charyn-river.webp 1002w" sizes="(max-width: 820px) 100vw, 760px" alt="峽谷底部的河流和秋天的樹" width="1002" height="1002" loading="lazy"><figcaption>峽谷底的河</figcaption></figure>
 
 ## 建議
 

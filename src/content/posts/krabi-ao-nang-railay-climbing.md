@@ -29,7 +29,7 @@ faq:
 
 甲米（Krabi）淡季真的很可以。住宿便宜到誇張，台幣一千就能住到不錯的星級飯店，也有幾百塊的選擇；泰式或精油按摩都是一小時 250 泰銖，我每天都去按。相較於熱爆的曼谷，是淡季來泰國的口袋名單。
 
-<figure><img src="/images/posts/ao-nang-longtail-boats.webp" alt="奧南海灘岸邊停著一排長尾船" width="1200" height="1600" loading="lazy"><figcaption>奧南海灘的長尾船</figcaption></figure>
+<figure><img src="/images/posts/ao-nang-longtail-boats.webp" srcset="/images/posts/ao-nang-longtail-boats-800.webp 800w, /images/posts/ao-nang-longtail-boats.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="奧南海灘岸邊停著一排長尾船" width="1200" height="1600" loading="lazy"><figcaption>奧南海灘的長尾船</figcaption></figure>
 
 ## 奧南的觀光客變了
 
@@ -41,9 +41,9 @@ faq:
 
 不過我真的無法在這種天氣運動，上次來只爬一條就放棄。所以這次學乖了，直接報「攀岩＋拍照」半日行程：一樣攀岩（也只爬一條），接著去蝙蝠洞垂降、看風景，輕鬆很多。
 
-<figure><img src="/images/posts/railay-rock-climbing.webp" alt="涵戴著安全帽在萊利的石灰岩壁上攀岩" width="1202" height="1600" loading="lazy"><figcaption>萊利海灘攀岩</figcaption></figure>
+<figure><img src="/images/posts/railay-rock-climbing.webp" srcset="/images/posts/railay-rock-climbing-800.webp 800w, /images/posts/railay-rock-climbing.webp 1202w" sizes="(max-width: 820px) 100vw, 760px" alt="涵戴著安全帽在萊利的石灰岩壁上攀岩" width="1202" height="1600" loading="lazy"><figcaption>萊利海灘攀岩</figcaption></figure>
 
-<figure><img src="/images/posts/railay-viewpoint-han.webp" alt="涵在岩壁上張開手臂，背後是萊利海灣" width="1187" height="1600" loading="lazy"><figcaption>垂降點看出去的萊利海灣</figcaption></figure>
+<figure><img src="/images/posts/railay-viewpoint-han.webp" srcset="/images/posts/railay-viewpoint-han-800.webp 800w, /images/posts/railay-viewpoint-han.webp 1187w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在岩壁上張開手臂，背後是萊利海灣" width="1187" height="1600" loading="lazy"><figcaption>垂降點看出去的萊利海灣</figcaption></figure>
 
 ## 住奧南還是萊利？
 

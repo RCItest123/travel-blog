@@ -55,7 +55,7 @@ faq:
 
 因為國際制裁，伊朗的油價比水便宜。計程車司機加滿一整桶油，付了 100 萬里亞爾還有找，等於不到 1 美元。
 
-<figure><img src="/images/posts/pangong-lake-han.webp" alt="涵穿紗麗站在高山湖邊" width="864" height="1080" loading="lazy"><figcaption>印度拉達克的班公湖</figcaption></figure>
+<figure><img src="/images/posts/pangong-lake-han.webp" srcset="/images/posts/pangong-lake-han-800.webp 800w, /images/posts/pangong-lake-han.webp 864w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿紗麗站在高山湖邊" width="864" height="1080" loading="lazy"><figcaption>印度拉達克的班公湖</figcaption></figure>
 
 ## 殺價差不多就好
 

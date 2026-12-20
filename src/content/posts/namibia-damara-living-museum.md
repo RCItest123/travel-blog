@@ -32,7 +32,7 @@ faq:
 
 看過我之前文章的人就知道，我們進紅泥人部落時壓力非常大。他們看到觀光客會瘋狂喊天價門票，圍著你要各種物資，連我們車上的衣服、鞋子、食物和水都不放過。加上沒人會講英文，無法溝通，我們身上的東西快被扒光，最後是用逃的離開現場。
 
-<figure><img src="/images/posts/namibia-himba-kids.webp" alt="涵站在沙地上，身邊圍著幾個辛巴族的孩子" width="1108" height="1478" loading="lazy"><figcaption>辛巴族的孩子們</figcaption></figure>
+<figure><img src="/images/posts/namibia-himba-kids.webp" srcset="/images/posts/namibia-himba-kids-800.webp 800w, /images/posts/namibia-himba-kids.webp 1108w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在沙地上，身邊圍著幾個辛巴族的孩子" width="1108" height="1478" loading="lazy"><figcaption>辛巴族的孩子們</figcaption></figure>
 
 達瑪拉這裡完全不一樣。它是一個很有規劃的「真人博物館」，有專業的英文嚮導、完整的導覽路線，而且不推銷、不亂要小費，逛起來非常放鬆。
 

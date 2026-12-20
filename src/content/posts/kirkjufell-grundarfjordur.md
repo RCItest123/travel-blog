@@ -33,9 +33,9 @@ faq:
 2. **路邊摸到超乖的冰島馬**
 3. **沒有名字的瀑布步道健行**
 
-<figure><img src="/images/posts/kirkjufell-waterfall.webp" alt="霧中的教堂山和瀑布" width="1200" height="1600" loading="lazy"><figcaption>教堂山和 Kirkjufellsfoss</figcaption></figure>
+<figure><img src="/images/posts/kirkjufell-waterfall.webp" srcset="/images/posts/kirkjufell-waterfall-800.webp 800w, /images/posts/kirkjufell-waterfall.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="霧中的教堂山和瀑布" width="1200" height="1600" loading="lazy"><figcaption>教堂山和 Kirkjufellsfoss</figcaption></figure>
 
-<figure><img src="/images/posts/icelandic-horse-han.webp" alt="涵站在一匹冰島馬旁" width="1200" height="1600" loading="lazy"><figcaption>路邊的冰島馬</figcaption></figure>
+<figure><img src="/images/posts/icelandic-horse-han.webp" srcset="/images/posts/icelandic-horse-han-800.webp 800w, /images/posts/icelandic-horse-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在一匹冰島馬旁" width="1200" height="1600" loading="lazy"><figcaption>路邊的冰島馬</figcaption></figure>
 
 <figure><img src="/images/posts/grundarfjordur-waterfall.webp" alt="綠色山谷裡的瀑布" width="768" height="1024" loading="lazy"><figcaption>沒名字的瀑布步道</figcaption></figure>
 

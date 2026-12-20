@@ -58,7 +58,7 @@ faq:
 - **首都特里凡得琅**：一律建議用 Uber 叫嘟嘟車，比現場喊價至少便宜一半。
 - **小鎮**：只能路邊攔，但不太會漫天開價，這邊還挺實在的。一般照公里數算，一公里大約 30 盧比。
 
-<figure><img src="/images/posts/kerala-pink-mosque.webp" alt="藍天下的粉紅色清真寺，有尖塔和圓頂" width="1200" height="1600" loading="lazy"><figcaption>喀拉拉宗教多元，連清真寺都是粉紅色的</figcaption></figure>
+<figure><img src="/images/posts/kerala-pink-mosque.webp" srcset="/images/posts/kerala-pink-mosque-800.webp 800w, /images/posts/kerala-pink-mosque.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="藍天下的粉紅色清真寺，有尖塔和圓頂" width="1200" height="1600" loading="lazy"><figcaption>喀拉拉宗教多元，連清真寺都是粉紅色的</figcaption></figure>
 
 ## 喀拉拉乾淨住宿推薦
 
@@ -75,7 +75,7 @@ faq:
 | 海景背包床位 | 680～780 盧比（台幣 230～270） |
 | 海景雙人房 | 2500 盧比（台幣 870） |
 
-<figure><img src="/images/posts/kerala-breakfast.webp" alt="海邊餐桌上的早餐，有水果、麵包和飲料" width="1201" height="1600" loading="lazy"><figcaption>住宿附的早餐，配著海景吃</figcaption></figure>
+<figure><img src="/images/posts/kerala-breakfast.webp" srcset="/images/posts/kerala-breakfast-800.webp 800w, /images/posts/kerala-breakfast.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="海邊餐桌上的早餐，有水果、麵包和飲料" width="1201" height="1600" loading="lazy"><figcaption>住宿附的早餐，配著海景吃</figcaption></figure>
 
 ### 阿勒皮的重點：住船屋
 
@@ -83,6 +83,6 @@ faq:
 
 我一個人覺得太貴就沒住，但船主熱情邀請我上船參觀，船上非常乾淨高級，超適合一家人去度假。
 
-<figure><img src="/images/posts/kerala-beach-night-market.webp" alt="黃昏的沙灘上，遠方有摩天輪和熱鬧的夜市" width="1199" height="1600" loading="lazy"><figcaption>阿勒皮海灘旁的夜市</figcaption></figure>
+<figure><img src="/images/posts/kerala-beach-night-market.webp" srcset="/images/posts/kerala-beach-night-market-800.webp 800w, /images/posts/kerala-beach-night-market.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="黃昏的沙灘上，遠方有摩天輪和熱鬧的夜市" width="1199" height="1600" loading="lazy"><figcaption>阿勒皮海灘旁的夜市</figcaption></figure>
 
 女生一個人去印度要注意什麼，整理在[印度女生獨旅安全嗎](/posts/india-solo-female-travel-safety/)。

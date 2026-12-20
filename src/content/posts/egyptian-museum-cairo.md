@@ -33,7 +33,7 @@ faq:
 
 我運氣好，在舊館就看到黃金面具（不能拍照），之後搬到新館要付將近 3 倍的門票。
 
-<figure><img src="/images/posts/egyptian-museum-mummies.webp" alt="玻璃櫃裡排放的木乃伊" width="1200" height="1600" loading="lazy"><figcaption>館內有大量木乃伊</figcaption></figure>
+<figure><img src="/images/posts/egyptian-museum-mummies.webp" srcset="/images/posts/egyptian-museum-mummies-800.webp 800w, /images/posts/egyptian-museum-mummies.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="玻璃櫃裡排放的木乃伊" width="1200" height="1600" loading="lazy"><figcaption>館內有大量木乃伊</figcaption></figure>
 
 ## 舊館的狀況
 
@@ -41,9 +41,9 @@ faq:
 - **灰塵多、沒冷氣**：我進去沒多久就狂打噴嚏。我原本想去避暑，選了最熱的下午，瘋狂爆汗，還買了這趟最貴的瓶裝水。
 - 但親眼看到黃金面具和無數木乃伊，還是覺得值回票價。
 
-<figure><img src="/images/posts/egyptian-museum-canopic-jars.webp" alt="玻璃櫃裡的四個內臟罐" width="1600" height="1200" loading="lazy"><figcaption>內臟罐</figcaption></figure>
+<figure><img src="/images/posts/egyptian-museum-canopic-jars.webp" srcset="/images/posts/egyptian-museum-canopic-jars-800.webp 800w, /images/posts/egyptian-museum-canopic-jars.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="玻璃櫃裡的四個內臟罐" width="1600" height="1200" loading="lazy"><figcaption>內臟罐</figcaption></figure>
 
-<figure><img src="/images/posts/egyptian-museum-anubis.webp" alt="黑色胡狼頭的阿努比斯雕像" width="1200" height="1600" loading="lazy"><figcaption>阿努比斯</figcaption></figure>
+<figure><img src="/images/posts/egyptian-museum-anubis.webp" srcset="/images/posts/egyptian-museum-anubis-800.webp 800w, /images/posts/egyptian-museum-anubis.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="黑色胡狼頭的阿努比斯雕像" width="1200" height="1600" loading="lazy"><figcaption>阿努比斯</figcaption></figure>
 
 ## 建議
 

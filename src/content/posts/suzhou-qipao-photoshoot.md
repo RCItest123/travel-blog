@@ -40,7 +40,7 @@ faq:
 
 旗袍和飾品可以**借到隔天早上再還**，自己拍一整天也可以。
 
-<figure><img src="/images/posts/suzhou-qipao-han.webp" alt="涵穿著藍色旗袍站在老房子窗邊" width="1200" height="1600" loading="lazy"><figcaption>原圖直出沒修圖</figcaption></figure>
+<figure><img src="/images/posts/suzhou-qipao-han.webp" srcset="/images/posts/suzhou-qipao-han-800.webp 800w, /images/posts/suzhou-qipao-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著藍色旗袍站在老房子窗邊" width="1200" height="1600" loading="lazy"><figcaption>原圖直出沒修圖</figcaption></figure>
 
 ## 店家怎麼選
 

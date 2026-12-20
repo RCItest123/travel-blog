@@ -39,7 +39,7 @@ faq:
 
 大多是個人表演，部分只有舞者沒有樂隊，適合觀光客，但我覺得沒有感受到佛朗明哥的熱情魅力。
 
-<figure><img src="/images/posts/plaza-de-espana-flamenco.webp" alt="西班牙廣場的磁磚牆前，舞者穿紅裙跳佛朗明哥" width="908" height="1152" loading="lazy"><figcaption>西班牙廣場的街頭表演</figcaption></figure>
+<figure><img src="/images/posts/plaza-de-espana-flamenco.webp" srcset="/images/posts/plaza-de-espana-flamenco-800.webp 800w, /images/posts/plaza-de-espana-flamenco.webp 908w" sizes="(max-width: 820px) 100vw, 760px" alt="西班牙廣場的磁磚牆前，舞者穿紅裙跳佛朗明哥" width="908" height="1152" loading="lazy"><figcaption>西班牙廣場的街頭表演</figcaption></figure>
 
 ## 2. 佛朗明哥酒吧（點一杯飲料就好，不能拍照）
 
@@ -51,7 +51,7 @@ faq:
 
 其他有表演的酒吧還有 Casa la Anselma、Lo Nuestro 等，但評價褒貶不一，請謹慎選擇。
 
-<figure><img src="/images/posts/seville-flamenco-bar.webp" alt="燈光昏暗的酒吧裡擠滿觀眾" width="1200" height="1600" loading="lazy"><figcaption>塞維亞的佛朗明哥酒吧</figcaption></figure>
+<figure><img src="/images/posts/seville-flamenco-bar.webp" srcset="/images/posts/seville-flamenco-bar-800.webp 800w, /images/posts/seville-flamenco-bar.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="燈光昏暗的酒吧裡擠滿觀眾" width="1200" height="1600" loading="lazy"><figcaption>塞維亞的佛朗明哥酒吧</figcaption></figure>
 
 ## 3. 劇場表演（不能拍照）
 

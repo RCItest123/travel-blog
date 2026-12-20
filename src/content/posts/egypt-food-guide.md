@@ -32,7 +32,7 @@ faq:
 - **Kebab（阿拉伯烤肉）和 Kofta（香料肉丸）**是第一選擇，孜然烤羊排我也很愛。
 - **Hamam Mahshi（鴿子塞飯）**：我在路克索吃的，乳鴿外皮烤得金黃酥脆，肚子裡塞滿炒過的雞肝、洋蔥和白飯，價格超便宜。
 
-<figure><img src="/images/posts/egypt-hamam-mahshi.webp" alt="烤得金黃的鴿子塞飯配烤蔬菜" width="1200" height="1600" loading="lazy"><figcaption>鴿子塞飯</figcaption></figure>
+<figure><img src="/images/posts/egypt-hamam-mahshi.webp" srcset="/images/posts/egypt-hamam-mahshi-800.webp 800w, /images/posts/egypt-hamam-mahshi.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="烤得金黃的鴿子塞飯配烤蔬菜" width="1200" height="1600" loading="lazy"><figcaption>鴿子塞飯</figcaption></figure>
 
 ## 街頭小吃
 
@@ -40,15 +40,15 @@ faq:
 - **Ta'ameya（蠶豆炸丸子）**：早餐必吃，像中東的 Falafel，但用的是蠶豆不是鷹嘴豆，夾進口袋餅，抹上鷹嘴豆泥。我自己買一個 15 埃鎊（台幣 9 元），隔天當地人帶我去買，一個 10 埃鎊（台幣 6 元）。觀光客自己買，價格要看運氣。
 - **Koshary（庫莎麗）**：開羅街頭的國民料理，通心粉、米、小扁豆、鷹嘴豆混在一起，淋上番茄醬、蒜汁和酥脆的炸洋蔥，是超級澱粉炸彈，保證吃完想睡。一碗大約 40～60 埃鎊（台幣 25～35）。
 
-<figure><img src="/images/posts/egypt-koshary.webp" alt="一碗庫莎麗配番茄醬和炸洋蔥" width="1200" height="1600" loading="lazy"><figcaption>開羅的庫莎麗</figcaption></figure>
+<figure><img src="/images/posts/egypt-koshary.webp" srcset="/images/posts/egypt-koshary-800.webp 800w, /images/posts/egypt-koshary.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="一碗庫莎麗配番茄醬和炸洋蔥" width="1200" height="1600" loading="lazy"><figcaption>開羅的庫莎麗</figcaption></figure>
 
-<figure><img src="/images/posts/egypt-hawawshi.webp" alt="手上拿著一份夾滿肉餡的埃及口袋餅" width="1201" height="1600" loading="lazy"><figcaption>街頭的肉餡餅</figcaption></figure>
+<figure><img src="/images/posts/egypt-hawawshi.webp" srcset="/images/posts/egypt-hawawshi-800.webp 800w, /images/posts/egypt-hawawshi.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="手上拿著一份夾滿肉餡的埃及口袋餅" width="1201" height="1600" loading="lazy"><figcaption>街頭的肉餡餅</figcaption></figure>
 
 ## 我最常吃的：烤肉套餐
 
 超大盤的綜合烤肉套餐，附沙拉、扁豆湯和一整疊吃不完的烤餅，換算才台幣一百多，份量大到我每次都吃不完。
 
-<figure><img src="/images/posts/egypt-meal-spread.webp" alt="桌上擺滿烤肉、沙拉、湯和醬料" width="1600" height="1200" loading="lazy"><figcaption>綜合烤肉套餐</figcaption></figure>
+<figure><img src="/images/posts/egypt-meal-spread.webp" srcset="/images/posts/egypt-meal-spread-800.webp 800w, /images/posts/egypt-meal-spread.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="桌上擺滿烤肉、沙拉、湯和醬料" width="1600" height="1200" loading="lazy"><figcaption>綜合烤肉套餐</figcaption></figure>
 
 ## 現打果汁
 

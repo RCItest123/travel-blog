@@ -41,13 +41,13 @@ faq:
 
 小鎮中心就有河灘，當地人躺在草地上曬太陽、游泳，氣氛很輕鬆，但水超級冰。喜歡戶外的話，附近的 Castelo do Bode 湖可以划船、健行。
 
-<figure><img src="/images/posts/constancia-river-beach.webp" alt="綠色河水和小沙灘，有人在游泳" width="1000" height="1057" loading="lazy"><figcaption>鎮上的河灘</figcaption></figure>
+<figure><img src="/images/posts/constancia-river-beach.webp" srcset="/images/posts/constancia-river-beach-800.webp 800w, /images/posts/constancia-river-beach.webp 1000w" sizes="(max-width: 820px) 100vw, 760px" alt="綠色河水和小沙灘，有人在游泳" width="1000" height="1057" loading="lazy"><figcaption>鎮上的河灘</figcaption></figure>
 
 ## Almourol 城堡
 
 旁邊有一座建在河中央小島上的城堡，從河岸搭船來回才 4 歐元（2025 年 8 月）。
 
-<figure><img src="/images/posts/almourol-castle.webp" alt="河中小島上的中世紀城堡" width="1024" height="1110" loading="lazy"><figcaption>Almourol 城堡</figcaption></figure>
+<figure><img src="/images/posts/almourol-castle.webp" srcset="/images/posts/almourol-castle-800.webp 800w, /images/posts/almourol-castle.webp 1024w" sizes="(max-width: 820px) 100vw, 760px" alt="河中小島上的中世紀城堡" width="1024" height="1110" loading="lazy"><figcaption>Almourol 城堡</figcaption></figure>
 
 ## 甜點
 

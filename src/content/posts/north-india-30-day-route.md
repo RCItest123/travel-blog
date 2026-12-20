@@ -41,7 +41,7 @@ faq:
 
 拉達克的詳細攻略看 [拉達克旅遊攻略](/posts/ladakh-india-travel-guide/)。
 
-<figure><img src="/images/posts/ladakh-mani-stones.webp" alt="刻著藏文經文的瑪尼石堆" width="1200" height="1600" loading="lazy"><figcaption>路邊的瑪尼石</figcaption></figure>
+<figure><img src="/images/posts/ladakh-mani-stones.webp" srcset="/images/posts/ladakh-mani-stones-800.webp 800w, /images/posts/ladakh-mani-stones.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="刻著藏文經文的瑪尼石堆" width="1200" height="1600" loading="lazy"><figcaption>路邊的瑪尼石</figcaption></figure>
 
 ## 3. 列城 → 馬納利（Manali）→ 斯皮提山谷（Spiti Valley）
 
@@ -50,9 +50,9 @@ faq:
 - 在 Kaza 待 3 天：一天包車去較遠的景點，一天租車自己跑近郊。
 - 回程包車經過**月亮湖（Chandratal）**，在湖邊住一晚並健行，隔天回馬納利。
 
-<figure><img src="/images/posts/spiti-bus-han.webp" alt="涵站在斯皮提山谷的巴士旁，背後是山" width="1200" height="1600" loading="lazy"><figcaption>斯皮提山谷的長途巴士</figcaption></figure>
+<figure><img src="/images/posts/spiti-bus-han.webp" srcset="/images/posts/spiti-bus-han-800.webp 800w, /images/posts/spiti-bus-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在斯皮提山谷的巴士旁，背後是山" width="1200" height="1600" loading="lazy"><figcaption>斯皮提山谷的長途巴士</figcaption></figure>
 
-<figure><img src="/images/posts/spiti-sheep-han.webp" alt="涵站在山谷裡的一大群羊中間" width="1088" height="1448" loading="lazy"><figcaption>路上遇到的羊群</figcaption></figure>
+<figure><img src="/images/posts/spiti-sheep-han.webp" srcset="/images/posts/spiti-sheep-han-800.webp 800w, /images/posts/spiti-sheep-han.webp 1088w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在山谷裡的一大群羊中間" width="1088" height="1448" loading="lazy"><figcaption>路上遇到的羊群</figcaption></figure>
 
 ## 4. Vashisht 小鎮
 

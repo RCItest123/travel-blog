@@ -81,6 +81,6 @@ faq:
 9. 信用卡付款，我付了 **30.77 美元**
 10. 完成申請，核准後會 email 通知，也可以過幾天上網查
 
-<figure><img src="/images/posts/victoria-falls-han.webp" alt="涵站在觀景台前，背後是維多利亞瀑布" width="1200" height="1600" loading="lazy"><figcaption>辛巴威的維多利亞瀑布</figcaption></figure>
+<figure><img src="/images/posts/victoria-falls-han.webp" srcset="/images/posts/victoria-falls-han-800.webp 800w, /images/posts/victoria-falls-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在觀景台前，背後是維多利亞瀑布" width="1200" height="1600" loading="lazy"><figcaption>辛巴威的維多利亞瀑布</figcaption></figure>
 
 辛巴威的旅行故事看 [在辛巴威弄丟整袋電子產品](/posts/zimbabwe-victoria-falls-lost-bag/)；台灣免簽的非洲邦交國看 [史瓦帝尼自駕](/posts/eswatini-road-trip/)。

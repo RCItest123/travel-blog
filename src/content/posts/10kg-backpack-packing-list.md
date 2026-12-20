@@ -40,7 +40,7 @@ faq:
 
 小小作弊：北歐郵輪結束後，我請來找我玩的媽媽把中南美洲買的戰利品帶回台灣，背包才回到 10 公斤。
 
-<figure><img src="/images/posts/backpack-10kg-flatlay.webp" alt="地上攤開的背包和分類裝備" width="1600" height="1198" loading="lazy"><figcaption>長途旅行背包開箱</figcaption></figure>
+<figure><img src="/images/posts/backpack-10kg-flatlay.webp" srcset="/images/posts/backpack-10kg-flatlay-800.webp 800w, /images/posts/backpack-10kg-flatlay.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="地上攤開的背包和分類裝備" width="1600" height="1198" loading="lazy"><figcaption>長途旅行背包開箱</figcaption></figure>
 
 ## 我的必備清單
 

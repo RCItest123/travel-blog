@@ -8,7 +8,7 @@ const placeFull = d.countryEn ? `${place} ${d.countryEn}` : place;
 ---
 {feature ? (
   <a class="feature" href={postUrl(post)}>
-    {d.cover ? <img src={u(d.cover)} alt={d.coverAlt ?? d.title} width="800" height="600" /> : <div class="row th" style="aspect-ratio:4/3">{place}</div>}
+    {d.cover ? <img src={u(d.cover.replace(/\.webp$/, "-800.webp"))} alt={d.coverAlt ?? d.title} width="800" height="600" /> : <div class="row th" style="aspect-ratio:4/3">{place}</div>}
     <div>
       <span class="kicker">{placeFull}</span>
       <h3>{d.title}</h3>
@@ -18,7 +18,7 @@ const placeFull = d.countryEn ? `${place} ${d.countryEn}` : place;
   </a>
 ) : (
   <a class="row" href={postUrl(post)}>
-    <div class="th">{d.cover ? <img src={u(d.cover)} alt={d.coverAlt ?? d.title} loading="lazy" width="280" height="280" /> : place}</div>
+    <div class="th">{d.cover ? <img src={u(d.cover.replace(/\.webp$/, "-800.webp"))} alt={d.coverAlt ?? d.title} loading="lazy" width="280" height="280" /> : place}</div>
     <div>
       <span class="kicker">{placeFull}</span>
       <h3>{d.title}</h3>

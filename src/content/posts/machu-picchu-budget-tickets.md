@@ -49,7 +49,7 @@ faq:
 - **Day 2 清晨：排隊拿號碼牌**。早上 5 點前在文化部門口右側排隊，越旺季要越早，嚮導建議 4 點。我 4:50 開始排，6:30 拿到 143 號。如果當天要回庫斯科，只能買上午時段的票。
 - **Day 2 下午：依號碼購票**。號碼牌會寫下午的購票時段，準時回來等叫號（用西班牙文叫，先練習一下），叫到後再進場排一次，大約一小時才選好路線、時段並付款。刷卡加收 5%。
 
-<figure><img src="/images/posts/aguas-calientes-queue-night.webp" alt="天還沒亮，熱水鎮街上已經排了一長串人" width="1473" height="1600" loading="lazy"><figcaption>清晨 4:50，已經排了一堆人</figcaption></figure>
+<figure><img src="/images/posts/aguas-calientes-queue-night.webp" srcset="/images/posts/aguas-calientes-queue-night-800.webp 800w, /images/posts/aguas-calientes-queue-night.webp 1473w" sizes="(max-width: 820px) 100vw, 760px" alt="天還沒亮，熱水鎮街上已經排了一長串人" width="1473" height="1600" loading="lazy"><figcaption>清晨 4:50，已經排了一堆人</figcaption></figure>
 
 ## 庫斯科到熱水鎮的交通
 

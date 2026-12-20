@@ -47,7 +47,7 @@ faq:
 
 每個人在意的點不同，花錢前請先做功課。郵輪怎麼訂看 [郵輪怎麼訂比較便宜](/posts/how-to-book-cheap-cruise/)，實際花費看 [北歐郵輪 28 天花費](/posts/northern-europe-cruise-cost/)。
 
-<figure><img src="/images/posts/cruise-dining-fjord-han.webp" alt="涵在郵輪餐廳窗邊，窗外是峽灣" width="1281" height="1600" loading="lazy"><figcaption>郵輪上的日常</figcaption></figure>
+<figure><img src="/images/posts/cruise-dining-fjord-han.webp" srcset="/images/posts/cruise-dining-fjord-han-800.webp 800w, /images/posts/cruise-dining-fjord-han.webp 1281w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在郵輪餐廳窗邊，窗外是峽灣" width="1281" height="1600" loading="lazy"><figcaption>郵輪上的日常</figcaption></figure>
 
 ## 10 分鐘排好港口一日遊
 

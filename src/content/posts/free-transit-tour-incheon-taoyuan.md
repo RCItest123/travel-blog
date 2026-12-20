@@ -26,7 +26,7 @@ faq:
 
 轉機時間長，就好好規劃。尤其轉機國家剛好免簽，等於不用多花機票錢就多玩一國。
 
-<figure><img src="/images/posts/plane-window-transit.webp" alt="從飛機窗戶看出去的停機坪" width="1200" height="1600" loading="lazy"><figcaption>轉機的時間，也可以是旅行的一部分</figcaption></figure>
+<figure><img src="/images/posts/plane-window-transit.webp" srcset="/images/posts/plane-window-transit-800.webp 800w, /images/posts/plane-window-transit.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="從飛機窗戶看出去的停機坪" width="1200" height="1600" loading="lazy"><figcaption>轉機的時間，也可以是旅行的一部分</figcaption></figure>
 
 ## 仁川機場：免費過境觀光
 

@@ -36,7 +36,7 @@ faq:
 - **租車前要上課**：租車公司會放影片說明路況，說這裡的事故率是歐洲國家的 50 倍，最後還教你換胎。
 - **租金**：2025 年 2 月租車含全險一天約台幣 2000，偏貴。但**全險的錢千萬不能省**，因為九成的車會受損。我們換一顆輪胎就要台幣 4000，還好保險全賠。
 
-<figure><img src="/images/posts/namibia-oryx.webp" alt="納米比亞荒野上站著一隻劍羚" width="1200" height="1600" loading="lazy"><figcaption>路邊遇到的劍羚</figcaption></figure>
+<figure><img src="/images/posts/namibia-oryx.webp" srcset="/images/posts/namibia-oryx-800.webp 800w, /images/posts/namibia-oryx.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="納米比亞荒野上站著一隻劍羚" width="1200" height="1600" loading="lazy"><figcaption>路邊遇到的劍羚</figcaption></figure>
 
 ## 睡在車上，省下一晚破萬的住宿
 
@@ -44,13 +44,13 @@ faq:
 
 如果你也是戶外咖，一定不要錯過納米比亞野營：夏天晚上不到 20 度，滿天星空，偶爾還有小動物相伴。
 
-<figure><img src="/images/posts/namibia-giraffe.webp" alt="長頸鹿站在乾燥的灌木叢中" width="1200" height="1600" loading="lazy"><figcaption>開車時看到的長頸鹿</figcaption></figure>
+<figure><img src="/images/posts/namibia-giraffe.webp" srcset="/images/posts/namibia-giraffe-800.webp 800w, /images/posts/namibia-giraffe.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="長頸鹿站在乾燥的灌木叢中" width="1200" height="1600" loading="lazy"><figcaption>開車時看到的長頸鹿</figcaption></figure>
 
 ## 辛巴族村落：紅泥人
 
 連續開車 20 多小時後，我們在 Uis 小鎮附近的辛巴族（Himba）村落停下來。辛巴族是納米比亞北部的遊牧民族，婦女會在皮膚和頭髮塗抹紅土和油脂保養，所以被稱為「紅泥人」。他們住在泥巴屋，家裡只有少量的鍋碗瓢盆。
 
-<figure><img src="/images/posts/himba-woman-red-hair.webp" alt="辛巴族婦女用紅泥裹住的辮子，背影" width="1200" height="1600" loading="lazy"><figcaption>辛巴族婦女的紅泥髮辮</figcaption></figure>
+<figure><img src="/images/posts/himba-woman-red-hair.webp" srcset="/images/posts/himba-woman-red-hair-800.webp 800w, /images/posts/himba-woman-red-hair.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="辛巴族婦女用紅泥裹住的辮子，背影" width="1200" height="1600" loading="lazy"><figcaption>辛巴族婦女的紅泥髮辮</figcaption></figure>
 
 ### 觀光已經商業化
 

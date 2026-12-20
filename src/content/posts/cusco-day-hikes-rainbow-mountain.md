@@ -40,7 +40,7 @@ faq:
 
 到了彩虹山頂，嚮導問要不要加碼 Red Valley。原本很懶，但他強力推薦，結果完全沒後悔：一望無際的紅色山谷，美到懷疑人生。
 
-<figure><img src="/images/posts/red-valley-han.webp" alt="涵站在紅色山谷的步道上，遠處是層層紅色山丘" width="1600" height="1345" loading="lazy"><figcaption>Red Valley 紅色山谷</figcaption></figure>
+<figure><img src="/images/posts/red-valley-han.webp" srcset="/images/posts/red-valley-han-800.webp 800w, /images/posts/red-valley-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在紅色山谷的步道上，遠處是層層紅色山丘" width="1600" height="1345" loading="lazy"><figcaption>Red Valley 紅色山谷</figcaption></figure>
 
 ## 2. Humantay 湖
 
@@ -50,7 +50,7 @@ faq:
 
 我那天雲層很厚，只看到一點雪山，雲散開應該更美。
 
-<figure><img src="/images/posts/humantay-lake-han.webp" alt="涵坐在 Humantay 湖邊的石頭上，湖水是藍綠色，後面是雪山" width="1254" height="1600" loading="lazy"><figcaption>Humantay 湖</figcaption></figure>
+<figure><img src="/images/posts/humantay-lake-han.webp" srcset="/images/posts/humantay-lake-han-800.webp 800w, /images/posts/humantay-lake-han.webp 1254w" sizes="(max-width: 820px) 100vw, 760px" alt="涵坐在 Humantay 湖邊的石頭上，湖水是藍綠色，後面是雪山" width="1254" height="1600" loading="lazy"><figcaption>Humantay 湖</figcaption></figure>
 
 ## 3. Ausangate 七湖
 
@@ -60,7 +60,7 @@ faq:
 
 導遊一開始會一直說很陡、慫恿大家花 100 索爾騎馬，但其實有上有下，體力正常、沒有高山症的人不用騎。
 
-<figure><img src="/images/posts/ausangate-seven-lakes-han.webp" alt="涵站在七湖旁的石頭上，背後是雪山和湖" width="1200" height="1600" loading="lazy"><figcaption>Ausangate 七湖</figcaption></figure>
+<figure><img src="/images/posts/ausangate-seven-lakes-han.webp" srcset="/images/posts/ausangate-seven-lakes-han-800.webp 800w, /images/posts/ausangate-seven-lakes-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在七湖旁的石頭上，背後是雪山和湖" width="1200" height="1600" loading="lazy"><figcaption>Ausangate 七湖</figcaption></figure>
 
 ## 三條路線比較
 

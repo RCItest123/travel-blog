@@ -84,7 +84,7 @@ faq:
 
 我們 2025 年從肯亞搭巴士入境烏干達，在當地包船看野生鯨頭鸛，兩個人才 50 美金；跟團看銀背大猩猩一人約 1000 美金。治安相對不錯，觀光客少，也不太會被亂喊價。
 
-<figure><img src="/images/posts/uganda-shoebill-han.webp" alt="涵在沼澤邊，遠方有鯨頭鸛" width="1199" height="1600" loading="lazy"><figcaption>在烏干達包船看鯨頭鸛</figcaption></figure>
+<figure><img src="/images/posts/uganda-shoebill-han.webp" srcset="/images/posts/uganda-shoebill-han-800.webp 800w, /images/posts/uganda-shoebill-han.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在沼澤邊，遠方有鯨頭鸛" width="1199" height="1600" loading="lazy"><figcaption>在烏干達包船看鯨頭鸛</figcaption></figure>
 
 電子簽，必備離境機票、訂房證明、cover letter、黃熱病疫苗卡，約 3 個工作天，單次 50 美金。入境時會在護照上貼一張很大的紙本簽證，上面有大猩猩雷射標，很多人想收集。
 

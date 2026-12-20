@@ -44,7 +44,7 @@ faq:
 
 登山步道規劃得非常完善好走，平常有在運動的人都能輕鬆走完。體力一般的也別擔心，爬到一半就能看到最漂亮的**腎臟湖**（Kidney Lake），可以直接在那裡躺平。
 
-<figure><img src="/images/posts/rila-lakes-han.webp" alt="涵站在里拉山的步道上，身後是藍色的高山湖和山脈" width="1199" height="1600" loading="lazy"><figcaption>走在里拉七湖的步道上</figcaption></figure>
+<figure><img src="/images/posts/rila-lakes-han.webp" srcset="/images/posts/rila-lakes-han-800.webp 800w, /images/posts/rila-lakes-han.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在里拉山的步道上，身後是藍色的高山湖和山脈" width="1199" height="1600" loading="lazy"><figcaption>走在里拉七湖的步道上</figcaption></figure>
 
 **強烈建議自己爬。**路線很簡單，完全不需要請嚮導。自己下載好離線地圖，直接衝到大隊伍最前面，就能拍到完全沒人的湖景。
 
@@ -63,6 +63,6 @@ faq:
 3. **防風外套必備**：山上的風真的很大，保暖防風一定要做好。
 4. **看好天氣再出發**：接駁小巴很方便，前一天晚上看天氣預報，天氣好再訂隔天的位子都來得及。
 
-<figure><img src="/images/posts/rila-lakes-panorama.webp" alt="里拉山頂俯瞰的全景，好幾個藍色湖泊沿著山谷排列" width="960" height="720" loading="lazy"><figcaption>從山頂可以一次看到好幾個湖</figcaption></figure>
+<figure><img src="/images/posts/rila-lakes-panorama.webp" srcset="/images/posts/rila-lakes-panorama-800.webp 800w, /images/posts/rila-lakes-panorama.webp 960w" sizes="(max-width: 820px) 100vw, 760px" alt="里拉山頂俯瞰的全景，好幾個藍色湖泊沿著山谷排列" width="960" height="720" loading="lazy"><figcaption>從山頂可以一次看到好幾個湖</figcaption></figure>
 
 保加利亞附近的巴爾幹國家也很便宜，看[巴爾幹三國 6 天只花一萬一](/posts/balkans-3-countries-budget/)。喜歡高山湖健行的，也推薦哈薩克的[大阿拉木圖湖](/posts/big-almaty-lake-hike/)。

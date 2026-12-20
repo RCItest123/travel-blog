@@ -41,7 +41,7 @@ faq:
 - **菜埔澳地質公園**：我最想去的景點，可惜去的時候在施工維修。
 - **坤坵沙灘、蛇島（看燕鷗）、有容路綠色隧道、青帆村**，一路踩點。
 
-<figure><img src="/images/posts/xiju-caipu-geopark.webp" alt="西莒菜埔澳地質公園的石碑和海岸" width="1200" height="1600" loading="lazy"><figcaption>西莒菜埔澳地質公園</figcaption></figure>
+<figure><img src="/images/posts/xiju-caipu-geopark.webp" srcset="/images/posts/xiju-caipu-geopark-800.webp 800w, /images/posts/xiju-caipu-geopark.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="西莒菜埔澳地質公園的石碑和海岸" width="1200" height="1600" loading="lazy"><figcaption>西莒菜埔澳地質公園</figcaption></figure>
 
 原本預計停留 4 小時，結果兩個多小時就逛完。剛好遇到滿潮，沒看到傳說中的方塊海；**乾潮時間去的話，建議留久一點走步道去看**。
 
@@ -54,7 +54,7 @@ faq:
 
 因為太好吃，我們隔天一模一樣又吃了一輪。
 
-<figure><img src="/images/posts/dongju-chicken-cutlet.webp" alt="涵開心地拿著一盤炸雞排和蔥油餅" width="1200" height="1600" loading="lazy"><figcaption>華美美食的雞排</figcaption></figure>
+<figure><img src="/images/posts/dongju-chicken-cutlet.webp" srcset="/images/posts/dongju-chicken-cutlet-800.webp 800w, /images/posts/dongju-chicken-cutlet.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵開心地拿著一盤炸雞排和蔥油餅" width="1200" height="1600" loading="lazy"><figcaption>華美美食的雞排</figcaption></figure>
 
 ## 東莒景點
 
@@ -67,11 +67,11 @@ faq:
 - **東犬燈塔**：白天看海，晚上沒有光害，是看星空的好地方。
 - **其他**：神秘小海灣、大埔石刻、魚路古道、大砲連，還有一堆防空洞可以探險。
 
-<figure><img src="/images/posts/dongju-tank-han.webp" alt="涵坐在東莒海邊的退役戰車上" width="1200" height="1600" loading="lazy"><figcaption>東莒的戰車</figcaption></figure>
+<figure><img src="/images/posts/dongju-tank-han.webp" srcset="/images/posts/dongju-tank-han-800.webp 800w, /images/posts/dongju-tank-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵坐在東莒海邊的退役戰車上" width="1200" height="1600" loading="lazy"><figcaption>東莒的戰車</figcaption></figure>
 
-<figure><img src="/images/posts/dongju-goats-pavilion.webp" alt="東莒步道涼亭裡站著幾隻山羊" width="1200" height="1600" loading="lazy"><figcaption>東洋山步道上的山羊</figcaption></figure>
+<figure><img src="/images/posts/dongju-goats-pavilion.webp" srcset="/images/posts/dongju-goats-pavilion-800.webp 800w, /images/posts/dongju-goats-pavilion.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="東莒步道涼亭裡站著幾隻山羊" width="1200" height="1600" loading="lazy"><figcaption>東洋山步道上的山羊</figcaption></figure>
 
-<figure><img src="/images/posts/dongquan-lighthouse-night.webp" alt="東犬燈塔在夜空下打出光束" width="1200" height="1600" loading="lazy"><figcaption>東犬燈塔的夜晚</figcaption></figure>
+<figure><img src="/images/posts/dongquan-lighthouse-night.webp" srcset="/images/posts/dongquan-lighthouse-night-800.webp 800w, /images/posts/dongquan-lighthouse-night.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="東犬燈塔在夜空下打出光束" width="1200" height="1600" loading="lazy"><figcaption>東犬燈塔的夜晚</figcaption></figure>
 
 ## 要待多久
 

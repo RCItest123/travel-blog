@@ -64,7 +64,7 @@ faq:
 
 達蘭薩拉住宿選擇非常多、水準也差不多。我的建議是**只訂第一晚，到當地一家一家 walk-in 看**，通常能找到更便宜的價格。盡量選藏人開的民宿，衛生條件通常比較好。
 
-<figure><img src="/images/posts/dharamshala-room.webp" alt="達蘭薩拉民宿的雙人房，白色床單和大窗戶" width="900" height="1600" loading="lazy"><figcaption>一晚約台幣 180 的雙人房</figcaption></figure>
+<figure><img src="/images/posts/dharamshala-room.webp" srcset="/images/posts/dharamshala-room-800.webp 800w, /images/posts/dharamshala-room.webp 900w" sizes="(max-width: 820px) 100vw, 760px" alt="達蘭薩拉民宿的雙人房，白色床單和大窗戶" width="900" height="1600" loading="lazy"><figcaption>一晚約台幣 180 的雙人房</figcaption></figure>
 
 ## 我住過、聽過的住宿
 
@@ -88,6 +88,6 @@ faq:
 | 頌缽療癒 | 1000 盧比（台幣 370） |
 | 跟團露營健行 | 1000 盧比（台幣 370） |
 
-<figure><img src="/images/posts/dharamshala-singing-bowls.webp" alt="療癒室裡擺滿了彩色的頌缽" width="1200" height="1600" loading="lazy"><figcaption>達蘭薩拉的頌缽療癒</figcaption></figure>
+<figure><img src="/images/posts/dharamshala-singing-bowls.webp" srcset="/images/posts/dharamshala-singing-bowls-800.webp 800w, /images/posts/dharamshala-singing-bowls.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="療癒室裡擺滿了彩色的頌缽" width="1200" height="1600" loading="lazy"><figcaption>達蘭薩拉的頌缽療癒</figcaption></figure>
 
 遠距工作的人在這裡生活，應該很容易存到錢。想去更高海拔的藏人文化區，可以看[拉達克自助攻略](/posts/ladakh-india-travel-guide/)。

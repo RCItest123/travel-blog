@@ -39,7 +39,7 @@ faq:
 
 <figure><img src="/images/posts/algarve-apartment-pool.webp" alt="公寓式飯店的藍色泳池" width="768" height="1024" loading="lazy"><figcaption>住宿的泳池</figcaption></figure>
 
-<figure><img src="/images/posts/algarve-apartment-kitchen.webp" alt="家庭房的客廳和廚房" width="1200" height="1600" loading="lazy"><figcaption>家庭房附廚房</figcaption></figure>
+<figure><img src="/images/posts/algarve-apartment-kitchen.webp" srcset="/images/posts/algarve-apartment-kitchen-800.webp 800w, /images/posts/algarve-apartment-kitchen.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="家庭房的客廳和廚房" width="1200" height="1600" loading="lazy"><figcaption>家庭房附廚房</figcaption></figure>
 
 ## 十月是阿爾加維最好的季節
 
@@ -51,7 +51,7 @@ faq:
 - **10 月淡季**：房價直接打 2 折，很多四星飯店在 50 歐元以下。
 - **11 月**：還能看到 30 歐元左右的住宿，但就不能下海了，我不推。
 
-<figure><img src="/images/posts/algarve-beach-han.webp" alt="涵站在阿爾加維的海灘上，海浪拍岸" width="1600" height="1600" loading="lazy"><figcaption>阿爾加維的海灘</figcaption></figure>
+<figure><img src="/images/posts/algarve-beach-han.webp" srcset="/images/posts/algarve-beach-han-800.webp 800w, /images/posts/algarve-beach-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在阿爾加維的海灘上，海浪拍岸" width="1600" height="1600" loading="lazy"><figcaption>阿爾加維的海灘</figcaption></figure>
 
 ## 吃和交通怎麼省
 

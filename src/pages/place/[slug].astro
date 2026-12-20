@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 const { c } = Astro.props;
 const region = COUNTRIES[c.region];
 ---
-<Base title={`${c.name}（${c.en}）自助旅行攻略：路線、花費、簽證`} description={`流浪涵的${c.name}（${c.en}）自助旅行紀錄，共 ${c.posts.length} 篇：路線、交通、住宿、簽證與實際花費，全部是親自走過的第一手心得。`}>
+<Base title={`${c.name}（${c.en}）自助旅行攻略：路線、花費、簽證`} description={`流浪涵的${c.name}（${c.en}）自助旅行紀錄，共 ${c.posts.length} 篇：路線、交通、住宿、簽證與實際花費，全部是親自走過的第一手心得。`} noindex={c.posts.length < 2}>
 <main class="wrap sec">
   <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${c.region}/`)}>{region}</a> › {c.name}</nav>
   <div class="sec-h"><h1>{c.name}旅遊攻略 <span class="en">{c.en}</span></h1><span class="note">共 {c.posts.length} 篇</span></div>

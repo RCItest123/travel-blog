@@ -40,7 +40,7 @@ faq:
 
 這裡還有幾條鐵索攀岩（via ferrata）路線，從新手到進階都有，可以在 Norsk Tindesenter 租裝備、請導遊。這次帶媽媽同行沒時間，只好放進口袋名單。
 
-<figure><img src="/images/posts/andalsnes-fjord.webp" alt="Åndalsnes 的峽灣和山谷，雲霧繚繞" width="1347" height="1600" loading="lazy"><figcaption>Åndalsnes 的峽灣</figcaption></figure>
+<figure><img src="/images/posts/andalsnes-fjord.webp" srcset="/images/posts/andalsnes-fjord-800.webp 800w, /images/posts/andalsnes-fjord.webp 1347w" sizes="(max-width: 820px) 100vw, 760px" alt="Åndalsnes 的峽灣和山谷，雲霧繚繞" width="1347" height="1600" loading="lazy"><figcaption>Åndalsnes 的峽灣</figcaption></figure>
 
 ## Honningsvåg：旅行計畫大失誤
 
@@ -55,7 +55,7 @@ faq:
 
 兩條可以連著走，部分路段陡、路況不好，不太適合長輩。晚上郵輪繞行北角時，在甲板上遠遠拍到北角地球儀，沒多花一毛錢。
 
-<figure><img src="/images/posts/honningsvag-lake-han.webp" alt="涵站在 Honningsvåg 的山坡上，下方是藍色湖泊" width="1256" height="941" loading="lazy"><figcaption>Honningsvåg 的步道</figcaption></figure>
+<figure><img src="/images/posts/honningsvag-lake-han.webp" srcset="/images/posts/honningsvag-lake-han-800.webp 800w, /images/posts/honningsvag-lake-han.webp 1256w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在 Honningsvåg 的山坡上，下方是藍色湖泊" width="1256" height="941" loading="lazy"><figcaption>Honningsvåg 的步道</figcaption></figure>
 
 ## Alta：北極光之城，但週日全城休息
 
@@ -82,7 +82,7 @@ faq:
 
 回程走路回市區，結果就在馬路上遇到兩隻馴鹿在散步，完全不怕人，真的不是都市傳說。
 
-<figure><img src="/images/posts/hammerfest-reindeer-han.webp" alt="涵站在路邊，旁邊有一隻馴鹿" width="1184" height="1600" loading="lazy"><figcaption>Hammerfest 路邊的馴鹿</figcaption></figure>
+<figure><img src="/images/posts/hammerfest-reindeer-han.webp" srcset="/images/posts/hammerfest-reindeer-han-800.webp 800w, /images/posts/hammerfest-reindeer-han.webp 1184w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在路邊，旁邊有一隻馴鹿" width="1184" height="1600" loading="lazy"><figcaption>Hammerfest 路邊的馴鹿</figcaption></figure>
 
 ## 小提醒
 

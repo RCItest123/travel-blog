@@ -41,7 +41,7 @@ faq:
 
 唯一夜間開放的神廟，白天太熱，**強烈推薦晚上去**，打光後金黃閃耀，氣氛超夢幻。從這裡可以沿著近 3 公里的人面獅身大道走到卡納克神廟；不想走回頭路的話，可以先搭車去卡納克再走回來（白天保證熱死）。
 
-<figure><img src="/images/posts/luxor-temple-night.webp" alt="夜晚打光的盧克索神廟" width="1200" height="1600" loading="lazy"><figcaption>晚上的盧克索神廟</figcaption></figure>
+<figure><img src="/images/posts/luxor-temple-night.webp" srcset="/images/posts/luxor-temple-night-800.webp 800w, /images/posts/luxor-temple-night.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="夜晚打光的盧克索神廟" width="1200" height="1600" loading="lazy"><figcaption>晚上的盧克索神廟</figcaption></figure>
 
 ### 帝王谷 Valley of the Kings：750 埃鎊（含 3 個墓）
 
@@ -57,9 +57,9 @@ faq:
 
 帝王谷沒有遮蔭，一定要帶水、帽子、防曬。入口到墓區可以搭電動車，來回 20 埃鎊。
 
-<figure><img src="/images/posts/tomb-ceiling-paintings.webp" alt="帝王谷墓室天花板上色彩鮮豔的壁畫" width="1200" height="1600" loading="lazy"><figcaption>墓室天花板的壁畫</figcaption></figure>
+<figure><img src="/images/posts/tomb-ceiling-paintings.webp" srcset="/images/posts/tomb-ceiling-paintings-800.webp 800w, /images/posts/tomb-ceiling-paintings.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="帝王谷墓室天花板上色彩鮮豔的壁畫" width="1200" height="1600" loading="lazy"><figcaption>墓室天花板的壁畫</figcaption></figure>
 
-<figure><img src="/images/posts/valley-kings-tomb-corridor.webp" alt="帝王谷陵墓裡長長的彩繪走廊" width="1200" height="1600" loading="lazy"><figcaption>往墓室的走廊</figcaption></figure>
+<figure><img src="/images/posts/valley-kings-tomb-corridor.webp" srcset="/images/posts/valley-kings-tomb-corridor-800.webp 800w, /images/posts/valley-kings-tomb-corridor.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="帝王谷陵墓裡長長的彩繪走廊" width="1200" height="1600" loading="lazy"><figcaption>往墓室的走廊</figcaption></figure>
 
 ### 門農巨像 Colossi of Memnon：免費
 
@@ -86,7 +86,7 @@ faq:
 
 10 美金左右的住宿一定有缺點，有換床單就 80 分了。很怕踩雷就直接選貴一點的飯店。
 
-<figure><img src="/images/posts/luxor-balloons-rooftop-han.webp" alt="涵在旅館頂樓，背後天空飄著許多熱氣球" width="1386" height="1600" loading="lazy"><figcaption>頂樓看熱氣球升空</figcaption></figure>
+<figure><img src="/images/posts/luxor-balloons-rooftop-han.webp" srcset="/images/posts/luxor-balloons-rooftop-han-800.webp 800w, /images/posts/luxor-balloons-rooftop-han.webp 1386w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在旅館頂樓，背後天空飄著許多熱氣球" width="1386" height="1600" loading="lazy"><figcaption>頂樓看熱氣球升空</figcaption></figure>
 
 ## 市集買紀念品
 
@@ -97,7 +97,7 @@ faq:
 - **Bolilo**：市集中段，地圖沒標，要認門口。明碼標價、不推銷，價格和別家殺到底差不多。我買了 45 埃鎊（約台幣 28）的小金字塔，老闆還送小聖甲蟲。
 - **ATA Bazar**：市集外圍，全部商品都有標價。小東西超便宜，大東西比別家稍貴，老闆完全不推銷。
 
-<figure><img src="/images/posts/luxor-souvenir-scarabs.webp" alt="攤位上一排排的聖甲蟲紀念品" width="1200" height="1600" loading="lazy"><figcaption>小聖甲蟲紀念品</figcaption></figure>
+<figure><img src="/images/posts/luxor-souvenir-scarabs.webp" srcset="/images/posts/luxor-souvenir-scarabs-800.webp 800w, /images/posts/luxor-souvenir-scarabs.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="攤位上一排排的聖甲蟲紀念品" width="1200" height="1600" loading="lazy"><figcaption>小聖甲蟲紀念品</figcaption></figure>
 
 **殺價和避坑：**
 

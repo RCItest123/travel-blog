@@ -33,13 +33,13 @@ faq:
 
 小知識：Side 唸作「西代」，我跟巴士站的小姐說要去「塞」，她回「你是要去西代嗎？」應該十個外國人九個會唸錯。
 
-<figure><img src="/images/posts/side-ruins-sunset.webp" alt="Side 夕陽下的古城遺跡" width="1200" height="1600" loading="lazy"><figcaption>Side 的古城遺跡</figcaption></figure>
+<figure><img src="/images/posts/side-ruins-sunset.webp" srcset="/images/posts/side-ruins-sunset-800.webp 800w, /images/posts/side-ruins-sunset.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Side 夕陽下的古城遺跡" width="1200" height="1600" loading="lazy"><figcaption>Side 的古城遺跡</figcaption></figure>
 
 ## Alanya：白沙灘和城堡
 
 也是古城，但味道完全不同。白沙灘又寬又清，海灘邊有座保存很完整的城堡，爬上紅塔（Red Tower）或搭纜車到城堡高處，往下看是絕美的海景。海灘旁的住宿超便宜，每天走去海邊游泳、曬太陽，玩到不想走。
 
-<figure><img src="/images/posts/alanya-castle-han.webp" alt="涵坐在 Alanya 城堡的石牆上，背後是海" width="960" height="1280" loading="lazy"><figcaption>Alanya 城堡</figcaption></figure>
+<figure><img src="/images/posts/alanya-castle-han.webp" srcset="/images/posts/alanya-castle-han-800.webp 800w, /images/posts/alanya-castle-han.webp 960w" sizes="(max-width: 820px) 100vw, 760px" alt="涵坐在 Alanya 城堡的石牆上，背後是海" width="960" height="1280" loading="lazy"><figcaption>Alanya 城堡</figcaption></figure>
 
 ## 費特希耶和 Ölüdeniz
 

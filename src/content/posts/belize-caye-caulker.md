@@ -49,12 +49,12 @@ faq:
 
 跟中美洲其他國家比真的貴，但為了看護士鯊群，我還是咬牙付了。那幾天海況很差，浪大、流也強，但被魟魚和護士鯊包圍的體驗真的很值得，還幸運看到兩隻老鷹魟。
 
-<figure><img src="/images/posts/belize-eagle-ray.webp" alt="清澈海水中游過的一隻老鷹魟" width="1080" height="760" loading="lazy"><figcaption>浮潛看到的老鷹魟</figcaption></figure>
+<figure><img src="/images/posts/belize-eagle-ray.webp" srcset="/images/posts/belize-eagle-ray-800.webp 800w, /images/posts/belize-eagle-ray.webp 1080w" sizes="(max-width: 820px) 100vw, 760px" alt="清澈海水中游過的一隻老鷹魟" width="1080" height="760" loading="lazy"><figcaption>浮潛看到的老鷹魟</figcaption></figure>
 
 ## 不出海也能玩
 
 岸邊就有魟魚游回來跟你玩，港口還能看到很大的魚和海馬。看膩海洋生物，也可以騎腳踏車去賞鳥。
 
-<figure><img src="/images/posts/caye-caulker-stingray.webp" alt="淺水裡的一隻魟魚" width="1200" height="1600" loading="lazy"><figcaption>岸邊的魟魚</figcaption></figure>
+<figure><img src="/images/posts/caye-caulker-stingray.webp" srcset="/images/posts/caye-caulker-stingray-800.webp 800w, /images/posts/caye-caulker-stingray.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="淺水裡的一隻魟魚" width="1200" height="1600" loading="lazy"><figcaption>岸邊的魟魚</figcaption></figure>
 
 很推薦來玩個 2～3 天。墨西哥那段看 [巴卡拉爾](/posts/bacalar-mexico-guide/)，接下來的瓜地馬拉看 [在瓜地馬拉看醫生](/posts/guatemala-parasite-dengue-hospital/)。

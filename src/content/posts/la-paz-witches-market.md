@@ -40,11 +40,11 @@ faq:
 
 通通攤在路邊賣，太神秘了。聽說當地人蓋房子前，會買羊駝乾當獻祭品，這樣房子才會有靈魂保佑。
 
-<figure><img src="/images/posts/witches-market-shop.webp" alt="攤位上掛滿羊駝乾、護身符和紀念品" width="1200" height="1600" loading="lazy"><figcaption>攤位掛滿了羊駝乾</figcaption></figure>
+<figure><img src="/images/posts/witches-market-shop.webp" srcset="/images/posts/witches-market-shop-800.webp 800w, /images/posts/witches-market-shop.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="攤位上掛滿羊駝乾、護身符和紀念品" width="1200" height="1600" loading="lazy"><figcaption>攤位掛滿了羊駝乾</figcaption></figure>
 
-<figure><img src="/images/posts/witches-market-dona-rosa.webp" alt="Doña Rosa 攤位的貨架" width="1085" height="1600" loading="lazy"><figcaption>每一攤都塞得滿滿的</figcaption></figure>
+<figure><img src="/images/posts/witches-market-dona-rosa.webp" srcset="/images/posts/witches-market-dona-rosa-800.webp 800w, /images/posts/witches-market-dona-rosa.webp 1085w" sizes="(max-width: 820px) 100vw, 760px" alt="Doña Rosa 攤位的貨架" width="1085" height="1600" loading="lazy"><figcaption>每一攤都塞得滿滿的</figcaption></figure>
 
-<figure><img src="/images/posts/witches-market-llama-fetus.webp" alt="攤位上掛著的羊駝乾" width="1200" height="1600" loading="lazy"><figcaption>羊駝乾近看</figcaption></figure>
+<figure><img src="/images/posts/witches-market-llama-fetus.webp" srcset="/images/posts/witches-market-llama-fetus-800.webp 800w, /images/posts/witches-market-llama-fetus.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="攤位上掛著的羊駝乾" width="1200" height="1600" loading="lazy"><figcaption>羊駝乾近看</figcaption></figure>
 
 可惜我不會西班牙文，超想每攤都問，只能用眼睛狂掃。
 
@@ -57,9 +57,9 @@ faq:
 
 我只覺得白色黑色動物都好衰，怎樣都要被燒……
 
-<figure><img src="/images/posts/la-paz-miners-cemetery.webp" alt="高原上的墓地，遠處是雪山" width="1200" height="1600" loading="lazy"><figcaption>礦工墓地，背後是雪山</figcaption></figure>
+<figure><img src="/images/posts/la-paz-miners-cemetery.webp" srcset="/images/posts/la-paz-miners-cemetery-800.webp 800w, /images/posts/la-paz-miners-cemetery.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="高原上的墓地，遠處是雪山" width="1200" height="1600" loading="lazy"><figcaption>礦工墓地，背後是雪山</figcaption></figure>
 
-<figure><img src="/images/posts/la-paz-cursed-tomb.webp" alt="墓地上有燒焦痕跡的小墓" width="1200" height="1600" loading="lazy"><figcaption>墳上的燒焦痕跡</figcaption></figure>
+<figure><img src="/images/posts/la-paz-cursed-tomb.webp" srcset="/images/posts/la-paz-cursed-tomb-800.webp 800w, /images/posts/la-paz-cursed-tomb.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="墓地上有燒焦痕跡的小墓" width="1200" height="1600" loading="lazy"><figcaption>墳上的燒焦痕跡</figcaption></figure>
 
 ## 延伸閱讀
 

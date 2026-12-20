@@ -35,7 +35,7 @@ faq:
 - **價格**：約 150 埃鎊／人，我參加的還含烤雞。
 - **氣氛**：建議揪幾個旅伴一起去。大家圍著營火看星星，司機放利比亞音樂，他八九歲的弟弟帶頭跳舞，全場超 high。
 
-<figure><img src="/images/posts/siwa-campfire-dinner.webp" alt="沙漠營火旁大家圍坐吃烤雞" width="1200" height="1600" loading="lazy"><figcaption>錫瓦營火晚會的晚餐</figcaption></figure>
+<figure><img src="/images/posts/siwa-campfire-dinner.webp" srcset="/images/posts/siwa-campfire-dinner-800.webp 800w, /images/posts/siwa-campfire-dinner.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="沙漠營火旁大家圍坐吃烤雞" width="1200" height="1600" loading="lazy"><figcaption>錫瓦營火晚會的晚餐</figcaption></figure>
 
 錫瓦怎麼玩看 [錫瓦綠洲一日團](/posts/siwa-oasis-day-tour/)。
 
@@ -45,7 +45,7 @@ faq:
 - **價格**：200 埃鎊／人。
 - **氣氛**：比較商業化，也有很多埃及本地人參加，每場上百人。沙漠山谷裡搭了超大場地，可以容納幾百人唱歌跳舞，像沙漠夜店（但沒有酒）。旁邊有小山丘可以爬上去看星星，零光害、超浪漫。一定會有貝都因甜茶，甜到我喝不下。
 
-<figure><img src="/images/posts/dahab-bedouin-night-party.webp" alt="沙漠山谷裡上百人圍著營火" width="1200" height="1600" loading="lazy"><figcaption>達哈卜的沙漠派對</figcaption></figure>
+<figure><img src="/images/posts/dahab-bedouin-night-party.webp" srcset="/images/posts/dahab-bedouin-night-party-800.webp 800w, /images/posts/dahab-bedouin-night-party.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="沙漠山谷裡上百人圍著營火" width="1200" height="1600" loading="lazy"><figcaption>達哈卜的沙漠派對</figcaption></figure>
 
 ## 小提醒
 

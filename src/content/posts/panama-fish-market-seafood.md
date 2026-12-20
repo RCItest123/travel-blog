@@ -26,7 +26,7 @@ faq:
 
 巴拿馬市的海鮮市場不大，但種類很多，普遍是在台灣不便宜的海鮮，價格滿甜的。
 
-<figure><img src="/images/posts/panama-fish-market-lobsters.webp" alt="海鮮市場攤位上的龍蝦" width="1200" height="1600" loading="lazy"><figcaption>市場裡的龍蝦</figcaption></figure>
+<figure><img src="/images/posts/panama-fish-market-lobsters.webp" srcset="/images/posts/panama-fish-market-lobsters-800.webp 800w, /images/posts/panama-fish-market-lobsters.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="海鮮市場攤位上的龍蝦" width="1200" height="1600" loading="lazy"><figcaption>市場裡的龍蝦</figcaption></figure>
 
 ## 我買了什麼
 
@@ -38,9 +38,9 @@ faq:
 | 鱸魚（sea bass） | 4 美金 |
 | 章魚 | 6 美金（我覺得有被坑） |
 
-<figure><img src="/images/posts/panama-fish-market-prices.webp" alt="海鮮市場貝類和價格牌" width="1200" height="1600" loading="lazy"><figcaption>貝類也有標價</figcaption></figure>
+<figure><img src="/images/posts/panama-fish-market-prices.webp" srcset="/images/posts/panama-fish-market-prices-800.webp 800w, /images/posts/panama-fish-market-prices.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="海鮮市場貝類和價格牌" width="1200" height="1600" loading="lazy"><figcaption>貝類也有標價</figcaption></figure>
 
-<figure><img src="/images/posts/panama-seafood-haul.webp" alt="買回來的龍蝦、章魚和魚" width="1200" height="1600" loading="lazy"><figcaption>買回家的戰利品</figcaption></figure>
+<figure><img src="/images/posts/panama-seafood-haul.webp" srcset="/images/posts/panama-seafood-haul-800.webp 800w, /images/posts/panama-seafood-haul.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="買回來的龍蝦、章魚和魚" width="1200" height="1600" loading="lazy"><figcaption>買回家的戰利品</figcaption></figure>
 
 ## 自己煮 vs 餐廳
 
@@ -54,13 +54,13 @@ faq:
 
 順便秀一下廚藝，吃過的都說讚～
 
-<figure><img src="/images/posts/panama-lobster-dinner.webp" alt="煮好的龍蝦和海鮮飯" width="1600" height="1589" loading="lazy"><figcaption>龍蝦大餐</figcaption></figure>
+<figure><img src="/images/posts/panama-lobster-dinner.webp" srcset="/images/posts/panama-lobster-dinner-800.webp 800w, /images/posts/panama-lobster-dinner.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="煮好的龍蝦和海鮮飯" width="1600" height="1589" loading="lazy"><figcaption>龍蝦大餐</figcaption></figure>
 
-<figure><img src="/images/posts/panama-sea-bass.webp" alt="煎鱸魚配洋蔥番茄和烤麵包" width="1200" height="1600" loading="lazy"><figcaption>鱸魚</figcaption></figure>
+<figure><img src="/images/posts/panama-sea-bass.webp" srcset="/images/posts/panama-sea-bass-800.webp 800w, /images/posts/panama-sea-bass.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="煎鱸魚配洋蔥番茄和烤麵包" width="1200" height="1600" loading="lazy"><figcaption>鱸魚</figcaption></figure>
 
-<figure><img src="/images/posts/panama-octopus-rice.webp" alt="章魚海鮮燉飯" width="1308" height="1600" loading="lazy"><figcaption>章魚飯</figcaption></figure>
+<figure><img src="/images/posts/panama-octopus-rice.webp" srcset="/images/posts/panama-octopus-rice-800.webp 800w, /images/posts/panama-octopus-rice.webp 1308w" sizes="(max-width: 820px) 100vw, 760px" alt="章魚海鮮燉飯" width="1308" height="1600" loading="lazy"><figcaption>章魚飯</figcaption></figure>
 
-<figure><img src="/images/posts/panama-lobster-breakfast.webp" alt="炒蛋、麵包和龍蝦的早餐" width="1412" height="1600" loading="lazy"><figcaption>隔天早餐也是龍蝦</figcaption></figure>
+<figure><img src="/images/posts/panama-lobster-breakfast.webp" srcset="/images/posts/panama-lobster-breakfast-800.webp 800w, /images/posts/panama-lobster-breakfast.webp 1412w" sizes="(max-width: 820px) 100vw, 760px" alt="炒蛋、麵包和龍蝦的早餐" width="1412" height="1600" loading="lazy"><figcaption>隔天早餐也是龍蝦</figcaption></figure>
 
 沒廚房也別擔心，市場附近有很多海鮮餐廳可以 **代煮**，現場吃一樣鮮美。
 

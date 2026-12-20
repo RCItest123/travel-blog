@@ -39,7 +39,7 @@ faq:
 
 > 以上是 2026 年 1 月外國人在私立醫院全額自付的價格。有接觸史又出現症狀，請盡快就醫。
 
-<figure><img src="/images/posts/portugal-cliff-sunset.webp" alt="葡萄牙海邊懸崖和夕陽" width="1200" height="1600" loading="lazy"><figcaption>葡萄牙的海岸</figcaption></figure>
+<figure><img src="/images/posts/portugal-cliff-sunset.webp" srcset="/images/posts/portugal-cliff-sunset-800.webp 800w, /images/posts/portugal-cliff-sunset.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="葡萄牙海邊懸崖和夕陽" width="1200" height="1600" loading="lazy"><figcaption>葡萄牙的海岸</figcaption></figure>
 
 ## 公立醫療免費，但要有時間
 

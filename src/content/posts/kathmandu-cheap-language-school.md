@@ -27,7 +27,7 @@ faq:
 
 我在加德滿都的 Thamel 晃的時候，看到一整排中文招牌寫著「英文課程」。中國室友說，他朋友正在這裡上雅思課，因為很便宜，不少人乾脆長住幾個月慢慢學。
 
-<figure><img src="/images/posts/kathmandu-english-school-sign.webp" alt="牆上寫著學英語的綠色中文招牌" width="1178" height="1600" loading="lazy"><figcaption>Thamel 的中文招牌</figcaption></figure>
+<figure><img src="/images/posts/kathmandu-english-school-sign.webp" srcset="/images/posts/kathmandu-english-school-sign-800.webp 800w, /images/posts/kathmandu-english-school-sign.webp 1178w" sizes="(max-width: 820px) 100vw, 760px" alt="牆上寫著學英語的綠色中文招牌" width="1178" height="1600" loading="lazy"><figcaption>Thamel 的中文招牌</figcaption></figure>
 
 ## 聽到的價格
 

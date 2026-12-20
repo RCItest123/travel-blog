@@ -39,7 +39,7 @@ faq:
 
 照片都是我用手機拍的，真的很近。
 
-<figure><img src="/images/posts/bolivia-amazon-animals.webp" alt="雨林中的樹懶、大嘴鳥、卡皮巴拉和猴子" width="1201" height="1600" loading="lazy"><figcaption>我在雨林裡用手機拍到的動物</figcaption></figure>
+<figure><img src="/images/posts/bolivia-amazon-animals.webp" srcset="/images/posts/bolivia-amazon-animals-800.webp 800w, /images/posts/bolivia-amazon-animals.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="雨林中的樹懶、大嘴鳥、卡皮巴拉和猴子" width="1201" height="1600" loading="lazy"><figcaption>我在雨林裡用手機拍到的動物</figcaption></figure>
 
 ## 在哪裡報名
 

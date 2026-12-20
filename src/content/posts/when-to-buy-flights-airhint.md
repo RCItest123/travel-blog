@@ -26,7 +26,7 @@ faq:
 
 常買機票的人對價格比較有感覺，大概知道什麼價位「可以買了」。最氣人的是猶豫一下，回頭價格直接往上飛，然後開始恨自己 😂
 
-<figure><img src="/images/posts/frozen-lake-han.webp" alt="涵在結冰的湖面上張開雙手" width="1068" height="1600" loading="lazy"><figcaption>買到便宜機票的心情</figcaption></figure>
+<figure><img src="/images/posts/frozen-lake-han.webp" srcset="/images/posts/frozen-lake-han-800.webp 800w, /images/posts/frozen-lake-han.webp 1068w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在結冰的湖面上張開雙手" width="1068" height="1600" loading="lazy"><figcaption>買到便宜機票的心情</figcaption></figure>
 
 ## 免費工具：AirHint
 

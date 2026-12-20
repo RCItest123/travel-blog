@@ -42,7 +42,7 @@ faq:
 
 我在伊朗的清真寺、聖陵免費借穿的，像俄羅斯娃娃那種。一般不固定，只用手或下巴輕壓，所以借給外國人的都加了拉鍊和鬆緊帶，以免一直穿幫。即使在聖城庫姆，街上也有人穿 Chador、有人只戴頭巾。
 
-<figure><img src="/images/posts/tehran-shrine-han.webp" alt="涵穿著借來的花色罩袍站在聖陵前" width="1137" height="1600" loading="lazy"><figcaption>在伊朗聖陵借穿的 Chador</figcaption></figure>
+<figure><img src="/images/posts/tehran-shrine-han.webp" srcset="/images/posts/tehran-shrine-han-800.webp 800w, /images/posts/tehran-shrine-han.webp 1137w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著借來的花色罩袍站在聖陵前" width="1137" height="1600" loading="lazy"><figcaption>在伊朗聖陵借穿的 Chador</figcaption></figure>
 
 ### Niqab
 

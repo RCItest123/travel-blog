@@ -50,7 +50,7 @@ faq:
 
 《權力遊戲》的取景地，摩爾式拱門和庭院很美。
 
-<figure><img src="/images/posts/seville-alcazar-courtyard.webp" alt="皇宮庭院的長水池和拱廊" width="1200" height="1600" loading="lazy"><figcaption>塞維亞皇宮庭院</figcaption></figure>
+<figure><img src="/images/posts/seville-alcazar-courtyard.webp" srcset="/images/posts/seville-alcazar-courtyard-800.webp 800w, /images/posts/seville-alcazar-courtyard.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="皇宮庭院的長水池和拱廊" width="1200" height="1600" loading="lazy"><figcaption>塞維亞皇宮庭院</figcaption></figure>
 
 ### 3. 塞維亞主教堂和希拉達塔
 

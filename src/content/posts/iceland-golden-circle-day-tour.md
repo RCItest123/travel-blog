@@ -54,11 +54,11 @@ faq:
 3. **黃金瀑布 Gullfoss**：壯觀的雙層瀑布，冰島最具代表性的景觀之一。
 4. **辛格韋德利國家公園（Þingvellir）**：世界遺產，冰島議會的發源地，也是歐亞板塊和北美板塊的交界。
 
-<figure><img src="/images/posts/iceland-kerid-crater.webp" alt="冰島 Kerið 火口湖，紅土火山口中間是一池湖水" width="1200" height="1600" loading="lazy"><figcaption>Kerið 火口湖</figcaption></figure>
+<figure><img src="/images/posts/iceland-kerid-crater.webp" srcset="/images/posts/iceland-kerid-crater-800.webp 800w, /images/posts/iceland-kerid-crater.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="冰島 Kerið 火口湖，紅土火山口中間是一池湖水" width="1200" height="1600" loading="lazy"><figcaption>Kerið 火口湖</figcaption></figure>
 
-<figure><img src="/images/posts/iceland-strokkur-geyser.webp" alt="Strokkur 間歇泉噴出高高的水柱" width="1080" height="1440" loading="lazy"><figcaption>Strokkur 間歇泉噴發</figcaption></figure>
+<figure><img src="/images/posts/iceland-strokkur-geyser.webp" srcset="/images/posts/iceland-strokkur-geyser-800.webp 800w, /images/posts/iceland-strokkur-geyser.webp 1080w" sizes="(max-width: 820px) 100vw, 760px" alt="Strokkur 間歇泉噴出高高的水柱" width="1080" height="1440" loading="lazy"><figcaption>Strokkur 間歇泉噴發</figcaption></figure>
 
-<figure><img src="/images/posts/iceland-geysir-pool.webp" alt="Geysir 地熱區冒著熱氣的藍色泉池" width="1199" height="1600" loading="lazy"><figcaption>Geysir 地熱區的泉池</figcaption></figure>
+<figure><img src="/images/posts/iceland-geysir-pool.webp" srcset="/images/posts/iceland-geysir-pool-800.webp 800w, /images/posts/iceland-geysir-pool.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="Geysir 地熱區冒著熱氣的藍色泉池" width="1199" height="1600" loading="lazy"><figcaption>Geysir 地熱區的泉池</figcaption></figure>
 
 話說這 74 歐元，在玻利維亞可以吃住玩一整週。被玻利維亞寵壞了，來到北歐還是得慢慢習慣這邊的物價。
 

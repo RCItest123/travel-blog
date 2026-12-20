@@ -31,7 +31,7 @@ faq:
 
 離開熱鬧的皮皮島和奧南後，我決定去蘭塔島待幾天。問了幾個泰國人，大家都超推薦這裡，因為它最大的特色就是：**人少，加上無窮無盡的白沙灘**。你永遠都能找到一片沒人的海灘，躺著發呆、看夕陽、散步。
 
-<figure><img src="/images/posts/koh-lanta-empty-beach.webp" alt="蘭塔島幾乎沒有人的白沙灘，樹上掛著燈籠" width="1199" height="1600" loading="lazy"><figcaption>蘭塔島的無人海灘</figcaption></figure>
+<figure><img src="/images/posts/koh-lanta-empty-beach.webp" srcset="/images/posts/koh-lanta-empty-beach-800.webp 800w, /images/posts/koh-lanta-empty-beach.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="蘭塔島幾乎沒有人的白沙灘，樹上掛著燈籠" width="1199" height="1600" loading="lazy"><figcaption>蘭塔島的無人海灘</figcaption></figure>
 
 ## 為什麼華語旅客比較少
 
@@ -50,7 +50,7 @@ faq:
 
 一定要**租機車**，沿著海岸一路亂晃，探索各種無人沙灘。路上車很少，騎起來很舒服。
 
-<figure><img src="/images/posts/koh-lanta-old-town.webp" alt="蘭塔島老街，街上掛著紅燈籠" width="1200" height="1600" loading="lazy"><figcaption>蘭塔島的老街</figcaption></figure>
+<figure><img src="/images/posts/koh-lanta-old-town.webp" srcset="/images/posts/koh-lanta-old-town-800.webp 800w, /images/posts/koh-lanta-old-town.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="蘭塔島老街，街上掛著紅燈籠" width="1200" height="1600" loading="lazy"><figcaption>蘭塔島的老街</figcaption></figure>
 
 ## 叢林泰拳：自虐但很好玩
 
@@ -63,7 +63,7 @@ faq:
 
 團體課一堂 **350 泰銖**，一個主教練加兩個助教，我這堂只有 4 個學生，一刻都不讓你休息，練的時候還有猴子在旁邊爬。不拘小節、耐髒的人很推薦；愛乾淨的話，大街上有很多高級泰拳館可以選。
 
-<figure><img src="/images/posts/jungle-muay-thai-han.webp" alt="涵在叢林泰拳館的竹棚下戴著拳套" width="1200" height="1600" loading="lazy"><figcaption>叢林泰拳館</figcaption></figure>
+<figure><img src="/images/posts/jungle-muay-thai-han.webp" srcset="/images/posts/jungle-muay-thai-han-800.webp 800w, /images/posts/jungle-muay-thai-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在叢林泰拳館的竹棚下戴著拳套" width="1200" height="1600" loading="lazy"><figcaption>叢林泰拳館</figcaption></figure>
 
 ## 淡季住宿超便宜
 

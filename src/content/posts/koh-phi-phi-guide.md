@@ -35,13 +35,13 @@ faq:
 
 有半天和全天的團，**半日團才四五百塊**，會去 Maya Bay、Pileh Lagoon 等景點。沙灘隨便拍都像明信片。水下珊瑚普普，但水色真的超美，也會看到黑鰭鯊寶寶。
 
-<figure><img src="/images/posts/phi-phi-beach-boat.webp" alt="皮皮島沙灘上停著長尾船，背後是綠色山壁" width="1200" height="1600" loading="lazy"><figcaption>皮皮島的沙灘和長尾船</figcaption></figure>
+<figure><img src="/images/posts/phi-phi-beach-boat.webp" srcset="/images/posts/phi-phi-beach-boat-800.webp 800w, /images/posts/phi-phi-beach-boat.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="皮皮島沙灘上停著長尾船，背後是綠色山壁" width="1200" height="1600" loading="lazy"><figcaption>皮皮島的沙灘和長尾船</figcaption></figure>
 
 ## 2. 島上浮潛看魚
 
 皮皮島大多是享受沙灘，水下比較有看頭的是 **Shark Point**，有機會看到黑鰭鯊寶寶。水性不好的人建議包一艘長尾船過去，幾百元而已。
 
-<figure><img src="/images/posts/phi-phi-shark-point.webp" alt="清澈的海水裡游著小鯊魚" width="1198" height="1600" loading="lazy"><figcaption>Shark Point 的黑鰭鯊寶寶</figcaption></figure>
+<figure><img src="/images/posts/phi-phi-shark-point.webp" srcset="/images/posts/phi-phi-shark-point-800.webp 800w, /images/posts/phi-phi-shark-point.webp 1198w" sizes="(max-width: 820px) 100vw, 760px" alt="清澈的海水裡游著小鯊魚" width="1198" height="1600" loading="lazy"><figcaption>Shark Point 的黑鰭鯊寶寶</figcaption></figure>
 
 ## 3. 觀景台看日落（必去）
 

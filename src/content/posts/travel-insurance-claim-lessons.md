@@ -33,7 +33,7 @@ faq:
 
 結果收到**拒賠通知**。其實我在同一間保險公司申請過兩次食物中毒理賠，前一次成功，這次失敗，差別在**這次回國才就醫**。診斷證明只寫「急性腸胃炎」，無法證明是海外發生的（雖然醫生有寫症狀是在國外開始）。
 
-<figure><img src="/images/posts/thai-street-food-beach.webp" alt="海邊餐桌上的泰式湯品和果汁" width="1201" height="1600" loading="lazy"><figcaption>就是這種路邊攤</figcaption></figure>
+<figure><img src="/images/posts/thai-street-food-beach.webp" srcset="/images/posts/thai-street-food-beach-800.webp 800w, /images/posts/thai-street-food-beach.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="海邊餐桌上的泰式湯品和果汁" width="1201" height="1600" loading="lazy"><figcaption>就是這種路邊攤</figcaption></figure>
 
 ### 理賠專員說的條件
 
@@ -51,7 +51,7 @@ faq:
 
 結果她回台灣用這張報案單，只申請到 **3000 元**。因為她沒看清楚條款：她的保費是我們的 5 倍，但不便險單次最高理賠只有 3000 元。早知道就不浪費一天、犧牲好幾個景點了。
 
-<figure><img src="/images/posts/mongolia-eagle-market-han.webp" alt="涵在蒙古金鷹節市集" width="1200" height="1600" loading="lazy"><figcaption>被扒那趟是去蒙古金鷹節</figcaption></figure>
+<figure><img src="/images/posts/mongolia-eagle-market-han.webp" srcset="/images/posts/mongolia-eagle-market-han-800.webp 800w, /images/posts/mongolia-eagle-market-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在蒙古金鷹節市集" width="1200" height="1600" loading="lazy"><figcaption>被扒那趟是去蒙古金鷹節</figcaption></figure>
 
 ## 我的做法
 

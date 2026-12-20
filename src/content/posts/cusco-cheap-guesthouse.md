@@ -24,7 +24,7 @@ faq:
 
 大家竟然對我 10 美金的平價住宿這麼有興趣？我以為你們都只住飯店欸！
 
-<figure><img src="/images/posts/cusco-inca-ruins.webp" alt="庫斯科近郊的印加石牆遺跡" width="1200" height="1600" loading="lazy"><figcaption>庫斯科，印加帝國的首都</figcaption></figure>
+<figure><img src="/images/posts/cusco-inca-ruins.webp" srcset="/images/posts/cusco-inca-ruins-800.webp 800w, /images/posts/cusco-inca-ruins.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="庫斯科近郊的印加石牆遺跡" width="1200" height="1600" loading="lazy"><figcaption>庫斯科，印加帝國的首都</figcaption></figure>
 
 ## 一晚 10 美金有什麼
 

@@ -45,6 +45,6 @@ ATM Fee Saver 可以：
 
 **搭之前**：先看司機評價，把行程和司機資訊分享給家人朋友。
 
-<figure><img src="/images/posts/la-paz-snowboard-han.webp" alt="涵在玻利維亞的雪地上" width="1200" height="1600" loading="lazy"><figcaption>南美長途移動時省下的錢，拿去玩雪板</figcaption></figure>
+<figure><img src="/images/posts/la-paz-snowboard-han.webp" srcset="/images/posts/la-paz-snowboard-han-800.webp 800w, /images/posts/la-paz-snowboard-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在玻利維亞的雪地上" width="1200" height="1600" loading="lazy"><figcaption>南美長途移動時省下的錢，拿去玩雪板</figcaption></figure>
 
 更多當地交通的準備看 [開發中國家當地交通怎麼安排](/posts/local-transport-developing-countries/)，打包清單看 [10 公斤背包清單](/posts/10kg-backpack-packing-list/)。

@@ -43,7 +43,7 @@ faq:
 
 我說：「我真的沒錢，抱歉，掰掰！」趕快開溜。
 
-<figure><img src="/images/posts/petra-cave-window.webp" alt="從岩洞往外看的佩特拉紅色砂岩" width="1200" height="1600" loading="lazy"><figcaption>那個洞穴真的很美</figcaption></figure>
+<figure><img src="/images/posts/petra-cave-window.webp" srcset="/images/posts/petra-cave-window-800.webp 800w, /images/posts/petra-cave-window.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="從岩洞往外看的佩特拉紅色砂岩" width="1200" height="1600" loading="lazy"><figcaption>那個洞穴真的很美</figcaption></figure>
 
 ## 常見劇本
 

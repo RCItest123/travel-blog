@@ -26,7 +26,7 @@ faq:
 
 現在太多東西綁手機號碼：網銀轉帳、信用卡刷卡簡訊、政府 App 雙重驗證……不可能完全停掉。但人在國外完全用不到，每個月一直繳月租又覺得很浪費。
 
-<figure><img src="/images/posts/mountain-lake-backpack-han.webp" alt="涵背著背包站在山中湖泊旁" width="1024" height="1024" loading="lazy"><figcaption>長期在外面跑，門號也要顧</figcaption></figure>
+<figure><img src="/images/posts/mountain-lake-backpack-han.webp" srcset="/images/posts/mountain-lake-backpack-han-800.webp 800w, /images/posts/mountain-lake-backpack-han.webp 1024w" sizes="(max-width: 820px) 100vw, 760px" alt="涵背著背包站在山中湖泊旁" width="1024" height="1024" loading="lazy"><figcaption>長期在外面跑，門號也要顧</figcaption></figure>
 
 ## 我的三次經驗
 

@@ -46,7 +46,7 @@ faq:
 - **以月計費**，可以隨時隨地線上投保。
 - ❗ **旅程結束要提前幾天申請取消**，不然會直接被扣下一整個月。
 
-<figure><img src="/images/posts/st-petersburg-han.webp" alt="涵戴毛帽站在聖彼得堡滴血教堂前" width="1600" height="1600" loading="lazy"><figcaption>長途旅行一年多，保險要接得上</figcaption></figure>
+<figure><img src="/images/posts/st-petersburg-han.webp" srcset="/images/posts/st-petersburg-han-800.webp 800w, /images/posts/st-petersburg-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵戴毛帽站在聖彼得堡滴血教堂前" width="1600" height="1600" loading="lazy"><figcaption>長途旅行一年多，保險要接得上</figcaption></figure>
 
 ## 兩家台灣產險的理賠經驗
 

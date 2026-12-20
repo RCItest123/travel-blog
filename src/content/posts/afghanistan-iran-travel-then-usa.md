@@ -41,7 +41,7 @@ faq:
 
 同樣去過阿富汗、同樣拿美國觀光簽，一個被遣返，一個什麼都沒被問。所以我覺得比較像個案，看當下遇到哪個海關。但也不能說完全沒事，機率不是零。
 
-<figure><img src="/images/posts/band-e-amir-han2.webp" alt="涵站在阿富汗阿米爾湖旁" width="1200" height="1600" loading="lazy"><figcaption>阿富汗的阿米爾湖</figcaption></figure>
+<figure><img src="/images/posts/band-e-amir-han2.webp" srcset="/images/posts/band-e-amir-han2-800.webp 800w, /images/posts/band-e-amir-han2.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在阿富汗阿米爾湖旁" width="1200" height="1600" loading="lazy"><figcaption>阿富汗的阿米爾湖</figcaption></figure>
 
 ## 去過阿富汗或伊朗，要去美國要注意
 

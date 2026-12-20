@@ -43,7 +43,7 @@ CP 值高又有彈性的做法，是**直接到當地找包車**。一下巴士�
 - **沙利舊城堡**（Shali Fortress）：建築很有特色，有「刺客教條」的場景感。它就在市中心，走路就到。正中午超熱，夕陽時更美，我覺得比綠洲的夕陽更值得看。
 - **其他**：亡靈山、阿蒙神殿需要門票，但不貴。
 
-<figure><img src="/images/posts/siwa-shali-fortress.webp" alt="涵坐在錫瓦沙利古堡的土牆遺跡上，背景是夕陽下的古城" width="1200" height="1600" loading="lazy"><figcaption>夕陽時的沙利古堡</figcaption></figure>
+<figure><img src="/images/posts/siwa-shali-fortress.webp" srcset="/images/posts/siwa-shali-fortress-800.webp 800w, /images/posts/siwa-shali-fortress.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵坐在錫瓦沙利古堡的土牆遺跡上，背景是夕陽下的古城" width="1200" height="1600" loading="lazy"><figcaption>夕陽時的沙利古堡</figcaption></figure>
 
 上午行程結束後，因為是最熱的時段，司機通常會載大家回飯店休息，避免中暑。可以趁機吃午餐、梳洗一下，準備晚上的活動。
 
@@ -53,7 +53,7 @@ CP 值高又有彈性的做法，是**直接到當地找包車**。一下巴士�
 - **沙漠星空派對**：由司機安排，有茶點和水果，也可以另外付費加烤雞。吃吃喝喝、營火、跳舞、看星星，一路玩到半夜。
 - **隱藏體驗**：停留時間長的話，可以考慮沙漠過夜看耳廓狐，一人約 20 美金，但看動物不保證一定看得到。
 
-<figure><img src="/images/posts/siwa-palm-oasis.webp" alt="錫瓦綠洲的椰棗樹林和土黃色的山丘" width="1200" height="1600" loading="lazy"><figcaption>錫瓦的椰棗樹林</figcaption></figure>
+<figure><img src="/images/posts/siwa-palm-oasis.webp" srcset="/images/posts/siwa-palm-oasis-800.webp 800w, /images/posts/siwa-palm-oasis.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="錫瓦綠洲的椰棗樹林和土黃色的山丘" width="1200" height="1600" loading="lazy"><figcaption>錫瓦的椰棗樹林</figcaption></figure>
 
 ## 小提醒
 

@@ -35,11 +35,11 @@ faq:
 | Day 1 | 喀布爾市區：國旗山（Wazir Akbar Khan Hill）、電視山（TV Hill） → 出發前往巴米揚 → 紅城（Red City / Shahr-e Zohak） |
 | Day 2 | 班達米爾湖（Band-e Amir National Park） → 龍谷（Dragon Valley / Dara-e Ajdahar） → 巴米揚大佛遺跡（Bamyan Buddhas） → 回喀布爾 |
 
-<figure><img src="/images/posts/bamyan-buddha-niche.webp" alt="涵站在巴米揚大佛遺跡前，身後是巨大的空佛龕和山壁上的洞窟" width="1194" height="1600" loading="lazy"><figcaption>巴米揚大佛遺跡，大佛已經不在了，只留下空的佛龕</figcaption></figure>
+<figure><img src="/images/posts/bamyan-buddha-niche.webp" srcset="/images/posts/bamyan-buddha-niche-800.webp 800w, /images/posts/bamyan-buddha-niche.webp 1194w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在巴米揚大佛遺跡前，身後是巨大的空佛龕和山壁上的洞窟" width="1194" height="1600" loading="lazy"><figcaption>巴米揚大佛遺跡，大佛已經不在了，只留下空的佛龕</figcaption></figure>
 
 最重要的就是世界遺產巴米揚大佛遺跡。班達米爾湖的湖水是很深的藍色，在一整片黃土山之間非常不真實。
 
-<figure><img src="/images/posts/bamyan-valley.webp" alt="巴米揚的山谷，黃土山壁和藍天，遠方有人在步行" width="1600" height="1200" loading="lazy"><figcaption>巴米揚的山谷景色</figcaption></figure>
+<figure><img src="/images/posts/bamyan-valley.webp" srcset="/images/posts/bamyan-valley-800.webp 800w, /images/posts/bamyan-valley.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="巴米揚的山谷，黃土山壁和藍天，遠方有人在步行" width="1600" height="1200" loading="lazy"><figcaption>巴米揚的山谷景色</figcaption></figure>
 
 ## 通行證一定要合法旅行社擔保
 

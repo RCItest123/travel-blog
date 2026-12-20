@@ -34,7 +34,7 @@ faq:
 - 有些國家生產的我也不太敢用，像印度的我確實會猶豫
 - 一個人在外好幾個月，不可能背一大堆衛生棉飛來飛去，我這種極輕量背包客，背包裡根本沒空間
 
-<figure><img src="/images/posts/backpack-10kg-flatlay.webp" alt="攤開的 10 公斤背包行李" width="1600" height="1198" loading="lazy"><figcaption>10 公斤的背包，沒有多餘的空間</figcaption></figure>
+<figure><img src="/images/posts/backpack-10kg-flatlay.webp" srcset="/images/posts/backpack-10kg-flatlay-800.webp 800w, /images/posts/backpack-10kg-flatlay.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="攤開的 10 公斤背包行李" width="1600" height="1198" loading="lazy"><figcaption>10 公斤的背包，沒有多餘的空間</figcaption></figure>
 
 ## 改用月亮碟片
 

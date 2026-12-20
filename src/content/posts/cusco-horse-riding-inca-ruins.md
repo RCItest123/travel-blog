@@ -40,7 +40,7 @@ faq:
 
 跟健行行程有人牽著馬不一樣，這是讓你自己騎的。不過我的馬超乖，自己知道路，我都不用控制方向。有騎馬經驗的話，可以在月亮神殿那邊要求小跑一下。
 
-<figure><img src="/images/posts/cusco-inca-ruins.webp" alt="庫斯科郊外草原上的印加遺跡石牆" width="1200" height="1600" loading="lazy"><figcaption>騎馬路上的印加遺跡</figcaption></figure>
+<figure><img src="/images/posts/cusco-inca-ruins.webp" srcset="/images/posts/cusco-inca-ruins-800.webp 800w, /images/posts/cusco-inca-ruins.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="庫斯科郊外草原上的印加遺跡石牆" width="1200" height="1600" loading="lazy"><figcaption>騎馬路上的印加遺跡</figcaption></figure>
 
 ## 更省錢的方式
 
@@ -65,7 +65,7 @@ faq:
 - Q'enqo Chico、Qochapata
 - 尤加利樹林（Bosque de Eucaliptos）
 
-<figure><img src="/images/posts/saqsaywaman-walls.webp" alt="Saqsaywaman 巨大石塊堆成的印加石牆" width="1200" height="1600" loading="lazy"><figcaption>Saqsaywaman 的印加石牆</figcaption></figure>
+<figure><img src="/images/posts/saqsaywaman-walls.webp" srcset="/images/posts/saqsaywaman-walls-800.webp 800w, /images/posts/saqsaywaman-walls.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Saqsaywaman 巨大石塊堆成的印加石牆" width="1200" height="1600" loading="lazy"><figcaption>Saqsaywaman 的印加石牆</figcaption></figure>
 
 <figure><img src="/images/posts/cusco-city-view.webp" alt="從山上俯瞰紅屋頂的庫斯科市區" width="768" height="1024" loading="lazy"><figcaption>從山上看庫斯科市區</figcaption></figure>
 

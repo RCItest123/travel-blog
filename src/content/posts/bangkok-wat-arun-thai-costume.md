@@ -49,7 +49,7 @@ faq:
 
 我知道濃妝上鏡比較好看，但我只是要用手機拍。最後誤打誤撞走進一間看起來生意比較不好的，有冷氣、不擁擠，**化妝加 300 泰銖**，覺得超值：依膚色調粉底、遮黑眼圈、修容，妝感自然不厚重，畫了 20 幾分鐘；盤髮加定型也花了 20 分鐘。逛完鄭王廟，我頂著這個妝去逛夜市也不尷尬。
 
-<figure><img src="/images/posts/wat-arun-thai-costume-han.webp" alt="涵穿著泰服站在鄭王廟的佛塔前" width="1201" height="1600" loading="lazy"><figcaption>化妝 +300 泰銖的成果</figcaption></figure>
+<figure><img src="/images/posts/wat-arun-thai-costume-han.webp" srcset="/images/posts/wat-arun-thai-costume-han-800.webp 800w, /images/posts/wat-arun-thai-costume-han.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著泰服站在鄭王廟的佛塔前" width="1201" height="1600" loading="lazy"><figcaption>化妝 +300 泰銖的成果</figcaption></figure>
 
 ## 小提醒
 

@@ -28,7 +28,7 @@ Chandratal 的意思是 **「月神之湖」**。
 
 海拔約 4250 公尺，在荒涼的石頭山谷裡健行，突然出現一個藍到不真實的湖。晴天是藍綠色，陰天偏灰藍，日落時變深藍，同一個湖，一天看起來像三個地方。印度神話裡，這裡是月神降臨的地方。
 
-<figure><img src="/images/posts/chandratal-lake-han.webp" alt="涵披著披肩站在藍色的月亮湖邊" width="1200" height="1600" loading="lazy"><figcaption>月亮湖，海拔約 4250 公尺</figcaption></figure>
+<figure><img src="/images/posts/chandratal-lake-han.webp" srcset="/images/posts/chandratal-lake-han-800.webp 800w, /images/posts/chandratal-lake-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵披著披肩站在藍色的月亮湖邊" width="1200" height="1600" loading="lazy"><figcaption>月亮湖，海拔約 4250 公尺</figcaption></figure>
 
 ## 怎麼去
 

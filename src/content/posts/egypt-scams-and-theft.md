@@ -38,7 +38,7 @@ faq:
 
 我最後塞了 200 埃鎊（約台幣 125）脫身。出來後發現他指的路根本是錯的，是往他店的方向。走到尼羅河上的 Qasr al-Nil 橋，又遇到好幾個拿相機的人，衝過來拍你再要小費。
 
-<figure><img src="/images/posts/cairo-papyrus-scam.webp" alt="被塞的莎草紙畫" width="1200" height="1600" loading="lazy"><figcaption>被坑了 200 埃鎊的莎草紙</figcaption></figure>
+<figure><img src="/images/posts/cairo-papyrus-scam.webp" srcset="/images/posts/cairo-papyrus-scam-800.webp 800w, /images/posts/cairo-papyrus-scam.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="被塞的莎草紙畫" width="1200" height="1600" loading="lazy"><figcaption>被坑了 200 埃鎊的莎草紙</figcaption></figure>
 
 ## 盧克索：「惡人谷」
 
@@ -51,7 +51,7 @@ faq:
 
 東岸觀光區是這樣，西岸完全不同，難怪歐美遊客都選住西岸。盧克索怎麼玩看 [盧克索神廟與帝王谷](/posts/luxor-temples-tombs-guide/)。
 
-<figure><img src="/images/posts/karnak-columns-sky.webp" alt="從下往上看卡納克神廟的巨大石柱" width="1200" height="1600" loading="lazy"><figcaption>卡納克神廟</figcaption></figure>
+<figure><img src="/images/posts/karnak-columns-sky.webp" srcset="/images/posts/karnak-columns-sky-800.webp 800w, /images/posts/karnak-columns-sky.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="從下往上看卡納克神廟的巨大石柱" width="1200" height="1600" loading="lazy"><figcaption>卡納克神廟</figcaption></figure>
 
 ## 旅伴一週內遇到的偷竊
 

@@ -30,7 +30,7 @@ faq:
 
 剛好我一直想體驗 **日式網咖包廂**，乾脆把計程車錢省下來，在台北車站附近睡一晚。
 
-<figure><img src="/images/posts/taipei-manga-cafe-booth.webp" alt="網咖的獨立包廂，有床墊、電腦和電視" width="1200" height="1600" loading="lazy"><figcaption>獨立包廂，躺平腳可以伸直</figcaption></figure>
+<figure><img src="/images/posts/taipei-manga-cafe-booth.webp" srcset="/images/posts/taipei-manga-cafe-booth-800.webp 800w, /images/posts/taipei-manga-cafe-booth.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="網咖的獨立包廂，有床墊、電腦和電視" width="1200" height="1600" loading="lazy"><figcaption>獨立包廂，躺平腳可以伸直</figcaption></figure>
 
 ## 價格和設施
 
@@ -44,9 +44,9 @@ faq:
 
 這是我第一次睡網咖，無從比較，但老實說滿好的：免費飲料選擇很多、晚上很安靜，床墊長度剛好，我躺平腳可以完全伸直。原本還想睡前看漫畫，結果一躺下去就直接睡到天亮 😂
 
-<figure><img src="/images/posts/taipei-manga-cafe-drinks.webp" alt="網咖的免費飲料吧和冰淇淋機" width="1200" height="1600" loading="lazy"><figcaption>免費飲料和冰淇淋</figcaption></figure>
+<figure><img src="/images/posts/taipei-manga-cafe-drinks.webp" srcset="/images/posts/taipei-manga-cafe-drinks-800.webp 800w, /images/posts/taipei-manga-cafe-drinks.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="網咖的免費飲料吧和冰淇淋機" width="1200" height="1600" loading="lazy"><figcaption>免費飲料和冰淇淋</figcaption></figure>
 
-<figure><img src="/images/posts/taipei-manga-cafe-shelves.webp" alt="網咖走道兩旁的漫畫書架" width="1200" height="1600" loading="lazy"><figcaption>漫畫和雜誌</figcaption></figure>
+<figure><img src="/images/posts/taipei-manga-cafe-shelves.webp" srcset="/images/posts/taipei-manga-cafe-shelves-800.webp 800w, /images/posts/taipei-manga-cafe-shelves.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="網咖走道兩旁的漫畫書架" width="1200" height="1600" loading="lazy"><figcaption>漫畫和雜誌</figcaption></figure>
 
 ## 缺點
 

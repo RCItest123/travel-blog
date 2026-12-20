@@ -59,11 +59,11 @@ faq:
 
 ## 花最多錢的地方：北歐郵輪和非洲
 
-<figure><img src="/images/posts/budget-africa-elephants.webp" alt="非洲草原上，大象帶著小象在樹叢旁吃草" width="1477" height="1108" loading="lazy"><figcaption>非洲 8 國約 1.5 個月，花了約 10 萬台幣</figcaption></figure>
+<figure><img src="/images/posts/budget-africa-elephants.webp" srcset="/images/posts/budget-africa-elephants-800.webp 800w, /images/posts/budget-africa-elephants.webp 1477w" sizes="(max-width: 820px) 100vw, 760px" alt="非洲草原上，大象帶著小象在樹叢旁吃草" width="1477" height="1108" loading="lazy"><figcaption>非洲 8 國約 1.5 個月，花了約 10 萬台幣</figcaption></figure>
 
 整趟旅程最燒錢的兩段，是 **北歐郵輪**（1 個月約 11.7 萬台幣）和 **非洲**（8 個國家、約 1.5 個月，約 10 萬台幣）。這兩段加起來就佔了總花費約三成。
 
-<figure><img src="/images/posts/budget-iran-pink-mosque.webp" alt="涵站在清真寺裡，彩色玻璃的光灑在紅色地毯上" width="900" height="1200" loading="lazy"><figcaption>伊朗一週只花了約 1 萬台幣</figcaption></figure>
+<figure><img src="/images/posts/budget-iran-pink-mosque.webp" srcset="/images/posts/budget-iran-pink-mosque-800.webp 800w, /images/posts/budget-iran-pink-mosque.webp 900w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在清真寺裡，彩色玻璃的光灑在紅色地毯上" width="900" height="1200" loading="lazy"><figcaption>伊朗一週只花了約 1 萬台幣</figcaption></figure>
 
 相反地，南美洲的秘魯（2 週約 1.1 萬）、玻利維亞（1 個月約 2 萬，還包含機票），以及伊朗（1 週約 1 萬），都是 CP 值很高的地方。
 

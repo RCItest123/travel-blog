@@ -38,7 +38,7 @@ faq:
 - 路線沒有秘魯那麼商業化，沒有馬可以騎，全程靠雙腳。
 - 單程健行約 45 分鐘，難度不高，但海拔從 4700 多上到 5000 公尺。同團有人高山症，45 分鐘的路走了快 1.5 小時，**建議先吃預防高山症的藥**。
 
-<figure><img src="/images/posts/huayna-potosi-lake-view.webp" alt="高原上的湖泊，遠方是雪山 Huayna Potosí" width="1200" height="1600" loading="lazy"><figcaption>可以遠眺 Huayna Potosí 的拍照點</figcaption></figure>
+<figure><img src="/images/posts/huayna-potosi-lake-view.webp" srcset="/images/posts/huayna-potosi-lake-view-800.webp 800w, /images/posts/huayna-potosi-lake-view.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="高原上的湖泊，遠方是雪山 Huayna Potosí" width="1200" height="1600" loading="lazy"><figcaption>可以遠眺 Huayna Potosí 的拍照點</figcaption></figure>
 
 因為健行時間不長，行程還加了幾個點：遠眺 Huayna Potosí 的拍照點、寧靜的 Laguna Milluni、一處礦工歷史墓地，以及一個意外好買的手工羊毛小站。我買了一雙手工編織的厚羊毛襪，只要台幣 80。
 
@@ -48,7 +48,7 @@ faq:
 
 一下車海拔 4970 公尺，沒有纜車，要自己背著雪板陡上 150 公尺。我才走 10 公尺就喘到不行，全團（都是拉巴斯當地人）等我一個人。不要期待規劃好的雪場，就是找一片雪坡練習，坡度偏陡，不太適合初學者。報名時旅行社保證教練會英文，結果一句都不會，全靠比手畫腳。但大家都很友善，風景也美，抱著便宜體驗的心情還行。
 
-<figure><img src="/images/posts/la-paz-snowboard-han.webp" alt="涵抱著雪板站在高原雪地上" width="1200" height="1600" loading="lazy"><figcaption>5000 公尺的雪板課</figcaption></figure>
+<figure><img src="/images/posts/la-paz-snowboard-han.webp" srcset="/images/posts/la-paz-snowboard-han-800.webp 800w, /images/posts/la-paz-snowboard-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵抱著雪板站在高原雪地上" width="1200" height="1600" loading="lazy"><figcaption>5000 公尺的雪板課</figcaption></figure>
 
 ## 唯一不推：死亡公路（Death Road）騎車
 
@@ -61,7 +61,7 @@ faq:
 
 整團男生看起來很享受，女生臉都很臭。追求極限刺激、不怕摔的人可能會喜歡；手痛又怕摔的我真的不適合。**報名前一定先看幾支實騎影片**。
 
-<figure><img src="/images/posts/death-road-bikes.webp" alt="一群人騎登山車在山谷間的碎石路上" width="1200" height="1600" loading="lazy"><figcaption>死亡公路的石頭路</figcaption></figure>
+<figure><img src="/images/posts/death-road-bikes.webp" srcset="/images/posts/death-road-bikes-800.webp 800w, /images/posts/death-road-bikes.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="一群人騎登山車在山谷間的碎石路上" width="1200" height="1600" loading="lazy"><figcaption>死亡公路的石頭路</figcaption></figure>
 
 ## 其他冷門戶外活動價格（2025 年 6 月）
 

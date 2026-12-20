@@ -35,7 +35,7 @@ faq:
 
 首都除了傳統蒙古菜，還有很多肉量超澎湃的韓國料理。
 
-<figure><img src="/images/posts/mongolia-tsuivan.webp" alt="一大盤蒙古炒麵，粗麵條配肉絲和蔬菜" width="1600" height="1600" loading="lazy"><figcaption>蒙古炒麵</figcaption></figure>
+<figure><img src="/images/posts/mongolia-tsuivan.webp" srcset="/images/posts/mongolia-tsuivan-800.webp 800w, /images/posts/mongolia-tsuivan.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="一大盤蒙古炒麵，粗麵條配肉絲和蔬菜" width="1600" height="1600" loading="lazy"><figcaption>蒙古炒麵</figcaption></figure>
 
 ## 西部烏列蓋：哈薩克族的味道
 
@@ -47,12 +47,12 @@ faq:
 - **Boortsog（炸麵包）**：每次一進蒙古包，主人一定會端出剛炸好的 Boortsog，外酥內軟像空心小麵包。
 - **Shay（哈薩克奶茶）**：不加鹽，挖一大勺奶油進去融化，配上硬派又夠味的乾奶酪和酥油，這就是遊牧民族的待客之道。
 
-<figure><img src="/images/posts/mongolia-boortsog-table.webp" alt="桌上擺滿炸麵包、奶酪和奶茶" width="1600" height="1600" loading="lazy"><figcaption>蒙古包裡的待客點心</figcaption></figure>
+<figure><img src="/images/posts/mongolia-boortsog-table.webp" srcset="/images/posts/mongolia-boortsog-table-800.webp 800w, /images/posts/mongolia-boortsog-table.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="桌上擺滿炸麵包、奶酪和奶茶" width="1600" height="1600" loading="lazy"><figcaption>蒙古包裡的待客點心</figcaption></figure>
 
 ## 價格：真正的肉食自由
 
 蒙古餐廳的價格真的很誇張，超大盤的烤羊肉飯才台幣兩三百，份量大到我跟我妹幾乎每一餐都吃不完。
 
-<figure><img src="/images/posts/mongolia-grilled-lamb-plate.webp" alt="一大盤烤羊肉串配飯和沙拉" width="1600" height="1600" loading="lazy"><figcaption>大盤烤肉飯</figcaption></figure>
+<figure><img src="/images/posts/mongolia-grilled-lamb-plate.webp" srcset="/images/posts/mongolia-grilled-lamb-plate-800.webp 800w, /images/posts/mongolia-grilled-lamb-plate.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="一大盤烤羊肉串配飯和沙拉" width="1600" height="1600" loading="lazy"><figcaption>大盤烤肉飯</figcaption></figure>
 
 如果你也是無肉不歡的吃貨，蒙古絕對值得列入人生必去清單。西部金鷹節的行程和花費，看 [蒙古金鷹節與西部預算](/posts/mongolia-west-golden-eagle-festival-cost/)。

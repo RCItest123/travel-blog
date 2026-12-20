@@ -35,7 +35,7 @@ faq:
 
 經濟不好的時候，對外國遊客來說物價比東南亞還便宜。我去爬高山、看鹽湖、學西文、吃美食，還去亞馬遜看卡皮巴拉和樹懶。看 [亞馬遜雨林三日遊](/posts/bolivia-amazon-rurrenabaque-tour/)。
 
-<figure><img src="/images/posts/uyuni-salt-flat-han.webp" alt="涵在烏尤尼鹽湖上和巨大的啤酒罐拍趣味照" width="1600" height="1600" loading="lazy"><figcaption>玻利維亞烏尤尼鹽湖</figcaption></figure>
+<figure><img src="/images/posts/uyuni-salt-flat-han.webp" srcset="/images/posts/uyuni-salt-flat-han-800.webp 800w, /images/posts/uyuni-salt-flat-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在烏尤尼鹽湖上和巨大的啤酒罐拍趣味照" width="1600" height="1600" loading="lazy"><figcaption>玻利維亞烏尤尼鹽湖</figcaption></figure>
 
 ## 3. 伊朗：波斯文化的極致美（目前不建議前往）
 

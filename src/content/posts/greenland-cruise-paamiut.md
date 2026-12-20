@@ -50,7 +50,7 @@ Paamiut 是只有約 1000 人的小漁村，船公司登陸前還辦了說明會
 - **蚊子**：以為這麼冷不會有蚊子，錯了，多到走路會吃到。船上的阿公阿嬤都自備防蚊網。
 - **冰**：這裡緯度比冰島還低，港口一塊冰都沒有。
 
-<figure><img src="/images/posts/paamiut-church-han.webp" alt="涵站在紅色木造教堂前" width="1085" height="1600" loading="lazy"><figcaption>1909 年的木造教堂</figcaption></figure>
+<figure><img src="/images/posts/paamiut-church-han.webp" srcset="/images/posts/paamiut-church-han-800.webp 800w, /images/posts/paamiut-church-han.webp 1085w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在紅色木造教堂前" width="1085" height="1600" loading="lazy"><figcaption>1909 年的木造教堂</figcaption></figure>
 
 ### 景點
 
@@ -64,7 +64,7 @@ Paamiut 是只有約 1000 人的小漁村，船公司登陸前還辦了說明會
 
 不知道要逛什麼，就去超市看物價。裡面擠滿郵輪的旅客，看來大家都不知道去哪。物價沒有想像中貴，還有辛拉麵（貨幣是丹麥克朗，1 克朗約台幣 4.6 元）。
 
-<figure><img src="/images/posts/paamiut-supermarket-ramen.webp" alt="超市架上一整排泡麵" width="1200" height="1600" loading="lazy"><figcaption>格陵蘭超市也有辛拉麵</figcaption></figure>
+<figure><img src="/images/posts/paamiut-supermarket-ramen.webp" srcset="/images/posts/paamiut-supermarket-ramen-800.webp 800w, /images/posts/paamiut-supermarket-ramen.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="超市架上一整排泡麵" width="1200" height="1600" loading="lazy"><figcaption>格陵蘭超市也有辛拉麵</figcaption></figure>
 
 **最後提醒**：這是連續三天海上日後的第一站，我拼命找 WiFi，結果整個小鎮連咖啡店都沒開。不期不待，不受傷害。
 

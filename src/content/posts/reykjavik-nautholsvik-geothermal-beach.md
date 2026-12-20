@@ -34,7 +34,7 @@ faq:
 - 970 冰島克朗（約台幣 220）
 - **67 歲以上長者免費**，所以我媽免錢
 
-<figure><img src="/images/posts/nautholsvik-geothermal-beach.webp" alt="海邊的地熱溫泉池和沙灘" width="1200" height="1600" loading="lazy"><figcaption>Nauthólsvík 地熱海灘</figcaption></figure>
+<figure><img src="/images/posts/nautholsvik-geothermal-beach.webp" srcset="/images/posts/nautholsvik-geothermal-beach-800.webp 800w, /images/posts/nautholsvik-geothermal-beach.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="海邊的地熱溫泉池和沙灘" width="1200" height="1600" loading="lazy"><figcaption>Nauthólsvík 地熱海灘</figcaption></figure>
 
 ## 有什麼
 

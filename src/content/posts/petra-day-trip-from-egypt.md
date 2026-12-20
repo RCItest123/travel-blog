@@ -46,7 +46,7 @@ faq:
 
 整車超安靜，因為大家都在睡。我一路睡得很飽，一點都不累，但不好睡的人應該會崩潰。
 
-<figure><img src="/images/posts/petra-siq-han.webp" alt="涵坐在佩特拉峽谷的岩石上，遠方是卡茲尼神殿" width="1199" height="1600" loading="lazy"><figcaption>穿過峽谷後看到的卡茲尼神殿</figcaption></figure>
+<figure><img src="/images/posts/petra-siq-han.webp" srcset="/images/posts/petra-siq-han-800.webp 800w, /images/posts/petra-siq-han.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="涵坐在佩特拉峽谷的岩石上，遠方是卡茲尼神殿" width="1199" height="1600" loading="lazy"><figcaption>穿過峽谷後看到的卡茲尼神殿</figcaption></figure>
 
 ## 費用：比自己去還划算
 
@@ -62,7 +62,7 @@ faq:
 
 如果你想認真玩約旦，我不推薦這種行程。但我這次只想看佩特拉，也不想多花錢，一日遊非常符合我的需求，大家自行斟酌。
 
-<figure><img src="/images/posts/petra-rock-arch.webp" alt="從粉紅色岩石的天然拱門望出去的佩特拉山谷" width="1200" height="1600" loading="lazy"><figcaption>佩特拉的粉紅色砂岩</figcaption></figure>
+<figure><img src="/images/posts/petra-rock-arch.webp" srcset="/images/posts/petra-rock-arch-800.webp 800w, /images/posts/petra-rock-arch.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="從粉紅色岩石的天然拱門望出去的佩特拉山谷" width="1200" height="1600" loading="lazy"><figcaption>佩特拉的粉紅色砂岩</figcaption></figure>
 
 ## 報名提醒
 

@@ -47,7 +47,7 @@ faq:
 
 居民很歡迎郵輪停靠，建了完善的碼頭，還安排志工和免費表演。
 
-<figure><img src="/images/posts/runavik-dock-performers.webp" alt="碼頭上穿傳統服裝的表演者" width="900" height="1600" loading="lazy"><figcaption>碼頭的歡迎表演</figcaption></figure>
+<figure><img src="/images/posts/runavik-dock-performers.webp" srcset="/images/posts/runavik-dock-performers-800.webp 800w, /images/posts/runavik-dock-performers.webp 900w" sizes="(max-width: 820px) 100vw, 760px" alt="碼頭上穿傳統服裝的表演者" width="900" height="1600" loading="lazy"><figcaption>碼頭的歡迎表演</figcaption></figure>
 
 ## 郵輪玩法的好壞
 

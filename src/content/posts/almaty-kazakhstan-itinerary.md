@@ -54,7 +54,7 @@ faq:
 
 上午搭公車再轉拼車，前往**大阿拉木圖湖**（Big Almaty Lake）。這座被高山包圍的冰川湖，湖水是不可思議的蒂芬妮藍。
 
-<figure><img src="/images/posts/almaty-turquoise-lake.webp" alt="涵背著背包站在大阿拉木圖湖邊，身後是雪山和藍綠色的湖水" width="1536" height="1546" loading="lazy"><figcaption>大阿拉木圖湖，湖水藍得不像真的</figcaption></figure>
+<figure><img src="/images/posts/almaty-turquoise-lake.webp" srcset="/images/posts/almaty-turquoise-lake-800.webp 800w, /images/posts/almaty-turquoise-lake.webp 1536w" sizes="(max-width: 820px) 100vw, 760px" alt="涵背著背包站在大阿拉木圖湖邊，身後是雪山和藍綠色的湖水" width="1536" height="1546" loading="lazy"><figcaption>大阿拉木圖湖，湖水藍得不像真的</figcaption></figure>
 
 下午下山後，順路去 **Alma-Arasan Sanatoriy** 小小健行，可以看瀑布、泡溫泉消除疲勞，沿路景色也超美。健行路線和交通的細節，整理在[大阿拉木圖湖健行懶人包](/posts/big-almaty-lake-hike/)。
 

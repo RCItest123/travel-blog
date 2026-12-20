@@ -39,7 +39,7 @@ faq:
 
 下水才知道，這些海豹像很皮的小狗，衝來衝去撞你。我的蛙鞋是淺色的，一直被啃，不是用力咬，是小狗想試味道那種。我在水下想指東西給我妹看都只能指一下，手指一伸出來，小海豹就衝過來。
 
-<figure><img src="/images/posts/plettenberg-seal-underwater.webp" alt="水下一隻海豹朝鏡頭游過來" width="1080" height="1080" loading="lazy"><figcaption>和海豹一起游泳</figcaption></figure>
+<figure><img src="/images/posts/plettenberg-seal-underwater.webp" srcset="/images/posts/plettenberg-seal-underwater-800.webp 800w, /images/posts/plettenberg-seal-underwater.webp 1080w" sizes="(max-width: 820px) 100vw, 760px" alt="水下一隻海豹朝鏡頭游過來" width="1080" height="1080" loading="lazy"><figcaption>和海豹一起游泳</figcaption></figure>
 
 - **價格**：台幣一千多。
 - **缺點**：整個行程很短，水下不到 30 分鐘；浪高約 2 公尺、水很濁，幾千隻海豹住的地方到處是排泄物。我們都不會暈浪，游半小時後還是想吐，沒有自潛經驗的人可能會吐得一塌糊塗。
@@ -50,7 +50,7 @@ faq:
 
 沿路的景色真的很美，峽灣配上特殊的平頂山地形，很值得走一趟，尤其是日落時分。
 
-<figure><img src="/images/posts/cape-peninsula-view.webp" alt="開普半島的海灣和山" width="1200" height="1600" loading="lazy"><figcaption>開普半島的海景</figcaption></figure>
+<figure><img src="/images/posts/cape-peninsula-view.webp" srcset="/images/posts/cape-peninsula-view-800.webp 800w, /images/posts/cape-peninsula-view.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="開普半島的海灣和山" width="1200" height="1600" loading="lazy"><figcaption>開普半島的海景</figcaption></figure>
 
 ## 開普敦：一天看企鵝、鴕鳥和海豹
 
@@ -59,9 +59,9 @@ faq:
 3. **Hout Bay 海豹灣**：當地人會用魚引誘海豹表演，給 20 蘭特小費就能近距離看。比起和海豹游泳的大亂鬥，這裡反而看得更清楚。
 4. **桌山**：我們在 32 度的高溫下爬，爬半小時就受不了撤退。
 
-<figure><img src="/images/posts/hout-bay-seal-han.webp" alt="涵蹲在 Hout Bay 碼頭邊，旁邊是一隻海豹" width="1200" height="1600" loading="lazy"><figcaption>Hout Bay 的海豹</figcaption></figure>
+<figure><img src="/images/posts/hout-bay-seal-han.webp" srcset="/images/posts/hout-bay-seal-han-800.webp 800w, /images/posts/hout-bay-seal-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵蹲在 Hout Bay 碼頭邊，旁邊是一隻海豹" width="1200" height="1600" loading="lazy"><figcaption>Hout Bay 的海豹</figcaption></figure>
 
-<figure><img src="/images/posts/cape-ostrich-farm.webp" alt="開普敦鴕鳥農場圍欄裡的鴕鳥" width="1200" height="1600" loading="lazy"><figcaption>好望角附近的鴕鳥農場</figcaption></figure>
+<figure><img src="/images/posts/cape-ostrich-farm.webp" srcset="/images/posts/cape-ostrich-farm-800.webp 800w, /images/posts/cape-ostrich-farm.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="開普敦鴕鳥農場圍欄裡的鴕鳥" width="1200" height="1600" loading="lazy"><figcaption>好望角附近的鴕鳥農場</figcaption></figure>
 
 開普敦景點很多，餐廳便宜好吃，除了治安要特別注意，很適合停留幾天慢慢玩。
 

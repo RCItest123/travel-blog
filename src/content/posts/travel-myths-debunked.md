@@ -49,7 +49,7 @@ faq:
 
 離開阿富汗那天，我在飛機上把頭巾拿下來，那種感覺到現在都忘不了。
 
-<figure><img src="/images/posts/iran-kashan-house-han.webp" alt="涵披著頭巾坐在伊朗傳統宅邸裡" width="1280" height="1600" loading="lazy"><figcaption>在伊朗，外國女生也要戴頭巾</figcaption></figure>
+<figure><img src="/images/posts/iran-kashan-house-han.webp" srcset="/images/posts/iran-kashan-house-han-800.webp 800w, /images/posts/iran-kashan-house-han.webp 1280w" sizes="(max-width: 820px) 100vw, 760px" alt="涵披著頭巾坐在伊朗傳統宅邸裡" width="1280" height="1600" loading="lazy"><figcaption>在伊朗，外國女生也要戴頭巾</figcaption></figure>
 
 ## 迷思五：英文不好，就不能自助旅行
 

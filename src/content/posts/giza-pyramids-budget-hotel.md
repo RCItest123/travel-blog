@@ -45,7 +45,7 @@ faq:
 
 **提醒**：埃及飯店的照片和評論常常造假，一定要細看評價；非旺季先訂一晚，滿意再續。
 
-<figure><img src="/images/posts/giza-hotel-rooftop-pyramids.webp" alt="飯店頂樓露台，遠方是金字塔" width="1200" height="1600" loading="lazy"><figcaption>飯店頂樓的金字塔景觀</figcaption></figure>
+<figure><img src="/images/posts/giza-hotel-rooftop-pyramids.webp" srcset="/images/posts/giza-hotel-rooftop-pyramids-800.webp 800w, /images/posts/giza-hotel-rooftop-pyramids.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="飯店頂樓露台，遠方是金字塔" width="1200" height="1600" loading="lazy"><figcaption>飯店頂樓的金字塔景觀</figcaption></figure>
 
 ## 我住的飯店（2025 年 9 月）
 
@@ -57,8 +57,8 @@ faq:
 - 還有高樓層、按摩浴缸、金字塔全景的房型，約台幣 1000 多，我沒住
 - CP 值高，水壓穩、冷氣冷。但旁邊是馬和駱駝的停車場，房間最好不要開窗
 
-<figure><img src="/images/posts/giza-hotel-room.webp" alt="乾淨的飯店雙人房" width="1200" height="1600" loading="lazy"><figcaption>房間</figcaption></figure>
+<figure><img src="/images/posts/giza-hotel-room.webp" srcset="/images/posts/giza-hotel-room-800.webp 800w, /images/posts/giza-hotel-room.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="乾淨的飯店雙人房" width="1200" height="1600" loading="lazy"><figcaption>房間</figcaption></figure>
 
-<figure><img src="/images/posts/giza-great-pyramid.webp" alt="從飯店看出去的大金字塔" width="1200" height="1600" loading="lazy"><figcaption>走路就到金字塔</figcaption></figure>
+<figure><img src="/images/posts/giza-great-pyramid.webp" srcset="/images/posts/giza-great-pyramid-800.webp 800w, /images/posts/giza-great-pyramid.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="從飯店看出去的大金字塔" width="1200" height="1600" loading="lazy"><figcaption>走路就到金字塔</figcaption></figure>
 
 每個人接受度不同，多看評論再訂。埃及便宜住宿的衛生看 [埃及便宜住宿的衛生](/posts/egypt-budget-hostel-hygiene/)，門票看 [開羅落地懶人包](/posts/cairo-arrival-guide-ticket-prices/)。

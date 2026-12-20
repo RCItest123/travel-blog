@@ -40,7 +40,7 @@ faq:
 
 奧南海灘的飯店選擇超多，我特別挑了三星級飯店，只要千元出頭，卻自帶一個超大、超好拍的網美泳池。走路就能到海灘和夜市，是小資首選。
 
-<figure><img src="/images/posts/thailand-ao-nang-pool-bar.webp" alt="奧南飯店泳池裡的吧台座椅" width="1198" height="1600" loading="lazy"><figcaption>奧南飯店的網美泳池</figcaption></figure>
+<figure><img src="/images/posts/thailand-ao-nang-pool-bar.webp" srcset="/images/posts/thailand-ao-nang-pool-bar-800.webp 800w, /images/posts/thailand-ao-nang-pool-bar.webp 1198w" sizes="(max-width: 820px) 100vw, 760px" alt="奧南飯店泳池裡的吧台座椅" width="1198" height="1600" loading="lazy"><figcaption>奧南飯店的網美泳池</figcaption></figure>
 
 ## 2. 皮皮島：HUG PHI PHI
 
@@ -48,7 +48,7 @@ faq:
 
 皮皮島旺季常常貴到下不了手，淡季居然千元有找！一出飯店就是沙灘，又完美避開了夜店區的噪音。房間極度乾淨，服務也很好。
 
-<figure><img src="/images/posts/phi-phi-longtail-boats.webp" alt="皮皮島碧綠海灣裡停著長尾船" width="1200" height="1600" loading="lazy"><figcaption>皮皮島的海灣和長尾船</figcaption></figure>
+<figure><img src="/images/posts/phi-phi-longtail-boats.webp" srcset="/images/posts/phi-phi-longtail-boats-800.webp 800w, /images/posts/phi-phi-longtail-boats.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="皮皮島碧綠海灣裡停著長尾船" width="1200" height="1600" loading="lazy"><figcaption>皮皮島的海灣和長尾船</figcaption></figure>
 
 ## 3. 蘭塔島：Lanta Lapaya Resort
 
@@ -56,7 +56,7 @@ faq:
 
 這間全是 Villa 房型，一晚竟然不到台幣 800！房間裝潢不是走奢華路線，但房間和泳池都超大。蘭塔島淡季空房多，價格直接殺到見骨，我們住的那幾天整間飯店只有我們一組客人。
 
-<figure><img src="/images/posts/thailand-lanta-villa-pool.webp" alt="蘭塔島度假村的泳池和紅屋頂 Villa" width="1199" height="1600" loading="lazy"><figcaption>蘭塔島的 Villa 和泳池</figcaption></figure>
+<figure><img src="/images/posts/thailand-lanta-villa-pool.webp" srcset="/images/posts/thailand-lanta-villa-pool-800.webp 800w, /images/posts/thailand-lanta-villa-pool.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="蘭塔島度假村的泳池和紅屋頂 Villa" width="1199" height="1600" loading="lazy"><figcaption>蘭塔島的 Villa 和泳池</figcaption></figure>
 
 ## 4. 曼谷機場附近：Na Siri Lakeview
 

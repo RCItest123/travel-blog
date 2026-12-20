@@ -28,22 +28,22 @@ faq:
 
 我在土耳其和巴爾幹看了太多古羅馬遺跡，原本也想直接跳過，好險最後改變心意。
 
-<figure><img src="/images/posts/italica-amphitheatre.webp" alt="Itálica 圓形競技場遺跡" width="1201" height="1600" loading="lazy"><figcaption>圓形競技場</figcaption></figure>
+<figure><img src="/images/posts/italica-amphitheatre.webp" srcset="/images/posts/italica-amphitheatre-800.webp 800w, /images/posts/italica-amphitheatre.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="Itálica 圓形競技場遺跡" width="1201" height="1600" loading="lazy"><figcaption>圓形競技場</figcaption></figure>
 
 ## 看什麼
 
 - **古羅馬圓形競技場**：很壯觀，可以走進地下通道
 - **馬賽克地磚**：是我看過保存最完整的，每個房間都有馬賽克畫，各有不同寓意。連糞坑裡的馬賽克裝飾都讓人驚艷，是要邊拉屎邊欣賞嗎
 
-<figure><img src="/images/posts/italica-arena-pit.webp" alt="競技場中央的地下通道" width="1200" height="1600" loading="lazy"><figcaption>競技場中央</figcaption></figure>
+<figure><img src="/images/posts/italica-arena-pit.webp" srcset="/images/posts/italica-arena-pit-800.webp 800w, /images/posts/italica-arena-pit.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="競技場中央的地下通道" width="1200" height="1600" loading="lazy"><figcaption>競技場中央</figcaption></figure>
 
-<figure><img src="/images/posts/italica-corridor.webp" alt="競技場的石造拱廊通道" width="1200" height="1600" loading="lazy"><figcaption>競技場的通道</figcaption></figure>
+<figure><img src="/images/posts/italica-corridor.webp" srcset="/images/posts/italica-corridor-800.webp 800w, /images/posts/italica-corridor.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="競技場的石造拱廊通道" width="1200" height="1600" loading="lazy"><figcaption>競技場的通道</figcaption></figure>
 
-<figure><img src="/images/posts/italica-mosaic-floor.webp" alt="大片幾何圖案的馬賽克地磚" width="1200" height="1600" loading="lazy"><figcaption>整片的馬賽克地磚</figcaption></figure>
+<figure><img src="/images/posts/italica-mosaic-floor.webp" srcset="/images/posts/italica-mosaic-floor-800.webp 800w, /images/posts/italica-mosaic-floor.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="大片幾何圖案的馬賽克地磚" width="1200" height="1600" loading="lazy"><figcaption>整片的馬賽克地磚</figcaption></figure>
 
-<figure><img src="/images/posts/italica-bird-mosaic.webp" alt="馬賽克地磚上的鳥圖案" width="1200" height="1600" loading="lazy"><figcaption>鳥的圖案</figcaption></figure>
+<figure><img src="/images/posts/italica-bird-mosaic.webp" srcset="/images/posts/italica-bird-mosaic-800.webp 800w, /images/posts/italica-bird-mosaic.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="馬賽克地磚上的鳥圖案" width="1200" height="1600" loading="lazy"><figcaption>鳥的圖案</figcaption></figure>
 
-<figure><img src="/images/posts/italica-ruins-columns.webp" alt="古羅馬城市的柱子和排水道遺跡" width="1080" height="1440" loading="lazy"><figcaption>古城的柱子和排水道</figcaption></figure>
+<figure><img src="/images/posts/italica-ruins-columns.webp" srcset="/images/posts/italica-ruins-columns-800.webp 800w, /images/posts/italica-ruins-columns.webp 1080w" sizes="(max-width: 820px) 100vw, 760px" alt="古羅馬城市的柱子和排水道遺跡" width="1080" height="1440" loading="lazy"><figcaption>古城的柱子和排水道</figcaption></figure>
 
 ## 門票超佛心
 

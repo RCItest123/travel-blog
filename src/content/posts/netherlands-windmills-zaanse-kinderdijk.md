@@ -52,7 +52,7 @@ faq:
 1. 阿姆斯特丹中央車站搭火車到鹿特丹，約 1 小時。
 2. 鹿特丹車站搭公車到小孩堤防，約 40 分鐘；夏天可以搭**水上巴士**，邊吹風邊看景，來回 9.5 歐元。
 
-<figure><img src="/images/posts/kinderdijk-windmills.webp" alt="運河邊一整排風車" width="1600" height="1539" loading="lazy"><figcaption>小孩堤防</figcaption></figure>
+<figure><img src="/images/posts/kinderdijk-windmills.webp" srcset="/images/posts/kinderdijk-windmills-800.webp 800w, /images/posts/kinderdijk-windmills.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="運河邊一整排風車" width="1600" height="1539" loading="lazy"><figcaption>小孩堤防</figcaption></figure>
 
 ## 怎麼選？
 
@@ -71,6 +71,6 @@ faq:
 - **超市**：機場外就有 Albert Heijn 超市，2 歐元就能買到好吃的微波義大利麵，是背包客的救星。
 - **住宿**：原本想在機場過夜，但禁區外太吵，最後訂了 18 歐元的青旅床位。
 
-<figure><img src="/images/posts/amsterdam-canal-houses.webp" alt="阿姆斯特丹運河和兩側的老房子" width="1200" height="1600" loading="lazy"><figcaption>阿姆斯特丹運河</figcaption></figure>
+<figure><img src="/images/posts/amsterdam-canal-houses.webp" srcset="/images/posts/amsterdam-canal-houses-800.webp 800w, /images/posts/amsterdam-canal-houses.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="阿姆斯特丹運河和兩側的老房子" width="1200" height="1600" loading="lazy"><figcaption>阿姆斯特丹運河</figcaption></figure>
 
 郵輪之後的港口看 [挪威郵輪靠港](/posts/norway-cruise-ports-guide/) 和 [北歐郵輪 28 天花費](/posts/northern-europe-cruise-cost/)。

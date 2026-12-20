@@ -28,7 +28,7 @@ faq:
 
 ## 在女性隔間裡遇見她
 
-<figure><img src="/images/posts/afghanistan-dinner-with-women.webp" alt="涵戴著頭巾，和當地女生圍坐在餐桌旁吃飯" width="1478" height="1108" loading="lazy"><figcaption>旅途中和當地女生同桌吃飯</figcaption></figure>
+<figure><img src="/images/posts/afghanistan-dinner-with-women.webp" srcset="/images/posts/afghanistan-dinner-with-women-800.webp 800w, /images/posts/afghanistan-dinner-with-women.webp 1478w" sizes="(max-width: 820px) 100vw, 760px" alt="涵戴著頭巾，和當地女生圍坐在餐桌旁吃飯" width="1478" height="1108" loading="lazy"><figcaption>旅途中和當地女生同桌吃飯</figcaption></figure>
 
 在阿富汗，女性進餐廳時會被帶進單獨的女性隔間用餐。每次我們一踏進隔間，就會成為所有人目光的焦點。
 
@@ -70,7 +70,7 @@ faq:
 
 ## 我的自由，是很多人一生都碰不到的奢侈
 
-<figure><img src="/images/posts/afghanistan-kabul-hillside.webp" alt="從山上俯瞰依山而建、密密麻麻的房子" width="1600" height="1600" loading="lazy"><figcaption>從山上俯瞰整片山城</figcaption></figure>
+<figure><img src="/images/posts/afghanistan-kabul-hillside.webp" srcset="/images/posts/afghanistan-kabul-hillside-800.webp 800w, /images/posts/afghanistan-kabul-hillside.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="從山上俯瞰依山而建、密密麻麻的房子" width="1600" height="1600" loading="lazy"><figcaption>從山上俯瞰整片山城</figcaption></figure>
 
 那天之後，我更確定自己有多幸運。因為我的自由，是很多人一生都碰不到的奢侈。
 

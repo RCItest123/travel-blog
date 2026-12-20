@@ -52,7 +52,7 @@ faq:
 
 在印度真的會忍不住一直買。純棉上衣、長褲 100～500 盧比（約台幣 35～180），我這趟買了 6 件，還把舊衣服丟在那邊。
 
-<figure><img src="/images/posts/india-clothes-shopping-han.webp" alt="涵在印度服飾店試穿衣服" width="1118" height="1600" loading="lazy"><figcaption>到處亂買衣服的我</figcaption></figure>
+<figure><img src="/images/posts/india-clothes-shopping-han.webp" srcset="/images/posts/india-clothes-shopping-han-800.webp 800w, /images/posts/india-clothes-shopping-han.webp 1118w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在印度服飾店試穿衣服" width="1118" height="1600" loading="lazy"><figcaption>到處亂買衣服的我</figcaption></figure>
 
 ## 行
 

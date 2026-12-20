@@ -41,7 +41,7 @@ faq:
 | 手工藝品 | 超便宜，小木雕 1 美金 |
 | 維多利亞瀑布國家公園門票 | 50 美金（外國人） |
 
-<figure><img src="/images/posts/zimbabwe-crafts-banknotes.webp" alt="手拿辛巴威舊鈔，下面是手工藝品" width="1412" height="1600" loading="lazy"><figcaption>這堆花不到 10 美金，在超市連一根櫛瓜都買不起</figcaption></figure>
+<figure><img src="/images/posts/zimbabwe-crafts-banknotes.webp" srcset="/images/posts/zimbabwe-crafts-banknotes-800.webp 800w, /images/posts/zimbabwe-crafts-banknotes.webp 1412w" sizes="(max-width: 820px) 100vw, 760px" alt="手拿辛巴威舊鈔，下面是手工藝品" width="1412" height="1600" loading="lazy"><figcaption>這堆花不到 10 美金，在超市連一根櫛瓜都買不起</figcaption></figure>
 
 ## 和司機的聊天
 

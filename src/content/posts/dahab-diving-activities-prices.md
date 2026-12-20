@@ -42,9 +42,9 @@ faq:
 - 潛藍洞要另付國家公園門票約 10 美金，AOW 以上才能下藍洞和 Canyon。
 - 埃及的潛水教練英文都很好。
 
-<figure><img src="/images/posts/dahab-scuba-han.webp" alt="涵在清澈海水中水肺潛水" width="1600" height="1200" loading="lazy"><figcaption>達哈卜的水肺潛水</figcaption></figure>
+<figure><img src="/images/posts/dahab-scuba-han.webp" srcset="/images/posts/dahab-scuba-han-800.webp 800w, /images/posts/dahab-scuba-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在清澈海水中水肺潛水" width="1600" height="1200" loading="lazy"><figcaption>達哈卜的水肺潛水</figcaption></figure>
 
-<figure><img src="/images/posts/dahab-coral-fish.webp" alt="珊瑚礁和成群的橘色小魚" width="1200" height="1600" loading="lazy"><figcaption>達哈卜的珊瑚</figcaption></figure>
+<figure><img src="/images/posts/dahab-coral-fish.webp" srcset="/images/posts/dahab-coral-fish-800.webp 800w, /images/posts/dahab-coral-fish.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="珊瑚礁和成群的橘色小魚" width="1200" height="1600" loading="lazy"><figcaption>達哈卜的珊瑚</figcaption></figure>
 
 ## 水上活動
 
@@ -57,7 +57,7 @@ faq:
 | 風帆體驗 | 80 歐元／2 小時 |
 | 出海釣魚 | 150 美金／船 |
 
-<figure><img src="/images/posts/dahab-fishing-boat-han.webp" alt="涵在小船上舉起釣到的魚，背後是夕陽" width="1200" height="1600" loading="lazy"><figcaption>出海釣魚</figcaption></figure>
+<figure><img src="/images/posts/dahab-fishing-boat-han.webp" srcset="/images/posts/dahab-fishing-boat-han-800.webp 800w, /images/posts/dahab-fishing-boat-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在小船上舉起釣到的魚，背後是夕陽" width="1200" height="1600" loading="lazy"><figcaption>出海釣魚</figcaption></figure>
 
 ## 陸地活動
 
@@ -82,7 +82,7 @@ faq:
 - 價格：約 **15 美金／小時**，含市區接送和手機拍照；四人同行一人免費，或個人付四小時送一小時。
 - ⚠️ **安全提醒**：不推薦沒基礎的人直接狂奔。有點基礎、不怕刺激、而且有保高額旅平險的再考慮；純體驗海邊散步就很推薦。
 
-<figure><img src="/images/posts/dahab-sunset-horses.webp" alt="夕陽下有人在海邊騎馬" width="1200" height="1600" loading="lazy"><figcaption>Lagona 海灘的日落騎馬</figcaption></figure>
+<figure><img src="/images/posts/dahab-sunset-horses.webp" srcset="/images/posts/dahab-sunset-horses-800.webp 800w, /images/posts/dahab-sunset-horses.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="夕陽下有人在海邊騎馬" width="1200" height="1600" loading="lazy"><figcaption>Lagona 海灘的日落騎馬</figcaption></figure>
 
 ## 免費的活動
 

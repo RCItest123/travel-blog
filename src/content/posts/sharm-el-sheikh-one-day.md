@@ -39,9 +39,9 @@ faq:
 
 潛點老實說挺擠，一小塊礁岩停了十幾艘船、上百人一起下水，珊瑚不如達哈卜漂亮，但魚的種類不少。船員服務比赫爾格達好很多，飯量偏少，建議帶零食。
 
-<figure><img src="/images/posts/ras-mohammed-snorkel-boats.webp" alt="許多遊船停在藍色海面，很多人在浮潛" width="1020" height="765" loading="lazy"><figcaption>一小塊礁岩停了十幾艘船</figcaption></figure>
+<figure><img src="/images/posts/ras-mohammed-snorkel-boats.webp" srcset="/images/posts/ras-mohammed-snorkel-boats-800.webp 800w, /images/posts/ras-mohammed-snorkel-boats.webp 1020w" sizes="(max-width: 820px) 100vw, 760px" alt="許多遊船停在藍色海面，很多人在浮潛" width="1020" height="765" loading="lazy"><figcaption>一小塊礁岩停了十幾艘船</figcaption></figure>
 
-<figure><img src="/images/posts/ras-mohammed-reef.webp" alt="清澈海水中的珊瑚礁和魚群" width="960" height="540" loading="lazy"><figcaption>穆罕默德角的珊瑚礁</figcaption></figure>
+<figure><img src="/images/posts/ras-mohammed-reef.webp" srcset="/images/posts/ras-mohammed-reef-800.webp 800w, /images/posts/ras-mohammed-reef.webp 960w" sizes="(max-width: 820px) 100vw, 760px" alt="清澈海水中的珊瑚礁和魚群" width="960" height="540" loading="lazy"><figcaption>穆罕默德角的珊瑚礁</figcaption></figure>
 
 ## 下午：懸崖咖啡館等日落
 
@@ -54,9 +54,9 @@ faq:
 
 找間海鮮餐廳好好吃一頓，紅海海鮮很讚。吃飽去舊市集（Old Market）逛，看像城堡一樣的**沙哈巴清真寺**。紀念品磁鐵兩個 1 美金，我覺得磁鐵是小垃圾，但這價錢還是買了。
 
-<figure><img src="/images/posts/sharm-old-market-night.webp" alt="夜晚燈火通明的沙姆舊市集" width="1400" height="1600" loading="lazy"><figcaption>舊市集的夜晚</figcaption></figure>
+<figure><img src="/images/posts/sharm-old-market-night.webp" srcset="/images/posts/sharm-old-market-night-800.webp 800w, /images/posts/sharm-old-market-night.webp 1400w" sizes="(max-width: 820px) 100vw, 760px" alt="夜晚燈火通明的沙姆舊市集" width="1400" height="1600" loading="lazy"><figcaption>舊市集的夜晚</figcaption></figure>
 
-<figure><img src="/images/posts/sharm-magnets-1-dollar.webp" alt="攤位上掛滿紀念品磁鐵，標示兩個 1 美金" width="1200" height="1600" loading="lazy"><figcaption>磁鐵兩個 1 美金</figcaption></figure>
+<figure><img src="/images/posts/sharm-magnets-1-dollar.webp" srcset="/images/posts/sharm-magnets-1-dollar-800.webp 800w, /images/posts/sharm-magnets-1-dollar.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="攤位上掛滿紀念品磁鐵，標示兩個 1 美金" width="1200" height="1600" loading="lazy"><figcaption>磁鐵兩個 1 美金</figcaption></figure>
 
 ## ⚠️ 舊市集果汁店的套路
 
@@ -68,7 +68,7 @@ faq:
 
 **套路就是先讓你喝一口，讓你不得不付。** 隔不遠就有旅遊警察局。
 
-<figure><img src="/images/posts/sharm-juice-shop.webp" alt="沙姆舊市集裡燈光明亮的果汁店" width="1251" height="1600" loading="lazy"><figcaption>先讓你喝一口的果汁店</figcaption></figure>
+<figure><img src="/images/posts/sharm-juice-shop.webp" srcset="/images/posts/sharm-juice-shop-800.webp 800w, /images/posts/sharm-juice-shop.webp 1251w" sizes="(max-width: 820px) 100vw, 760px" alt="沙姆舊市集裡燈光明亮的果汁店" width="1251" height="1600" loading="lazy"><figcaption>先讓你喝一口的果汁店</figcaption></figure>
 
 **另外**：飯店退房後寄放行李，晚上去拿時背包拉鍊大開。還好我裡面沒放錢。寄放行李別放貴重物品。
 

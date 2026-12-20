@@ -26,7 +26,7 @@ faq:
 
 台灣問了一輪，大概都要 **3500 元上下**。原本打算去哥倫比亞或秘魯再打免費的，剛好人在泰國順便查了一下，沒想到只要台灣半價。
 
-<figure><img src="/images/posts/wat-arun-thai-costume-han.webp" alt="涵穿著泰服在曼谷鄭王廟前" width="1201" height="1600" loading="lazy"><figcaption>泰國的國際醫療又便宜品質又好</figcaption></figure>
+<figure><img src="/images/posts/wat-arun-thai-costume-han.webp" srcset="/images/posts/wat-arun-thai-costume-han-800.webp 800w, /images/posts/wat-arun-thai-costume-han.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著泰服在曼谷鄭王廟前" width="1201" height="1600" loading="lazy"><figcaption>泰國的國際醫療又便宜品質又好</figcaption></figure>
 
 ## 費用明細
 

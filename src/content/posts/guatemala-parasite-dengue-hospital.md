@@ -58,7 +58,7 @@ faq:
 
 登革熱沒有特效藥，完全靠自己的免疫力。醫生叫我觀察兩天有沒有出血或嘔吐，48 小時後回去抽血看指數。醫生也提醒，**第二次感染登革熱，重症機率很高**。
 
-<figure><img src="/images/posts/antigua-hospital-selfie.webp" alt="涵在醫院診間裡，後面是醫療儀器" width="1200" height="1600" loading="lazy"><figcaption>安地瓜的私人醫院</figcaption></figure>
+<figure><img src="/images/posts/antigua-hospital-selfie.webp" srcset="/images/posts/antigua-hospital-selfie-800.webp 800w, /images/posts/antigua-hospital-selfie.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在醫院診間裡，後面是醫療儀器" width="1200" height="1600" loading="lazy"><figcaption>安地瓜的私人醫院</figcaption></figure>
 
 ### 費用和旅平險
 

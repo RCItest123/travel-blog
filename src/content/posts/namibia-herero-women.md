@@ -27,7 +27,7 @@ faq:
 
 想像一下：40 度的非洲艷陽，四周黃沙滾滾，眼前的婦女卻穿著層層疊疊、重達幾公斤的 19 世紀歐洲維多利亞風大蓬裙，頭上戴著巨大的牛角狀頭飾。
 
-<figure><img src="/images/posts/herero-women-roadside.webp" alt="幾位穿著鮮豔大蓬裙的赫雷羅婦女站在荒漠路邊" width="1143" height="1600" loading="lazy"><figcaption>路邊的赫雷羅婦女</figcaption></figure>
+<figure><img src="/images/posts/herero-women-roadside.webp" srcset="/images/posts/herero-women-roadside-800.webp 800w, /images/posts/herero-women-roadside.webp 1143w" sizes="(max-width: 820px) 100vw, 760px" alt="幾位穿著鮮豔大蓬裙的赫雷羅婦女站在荒漠路邊" width="1143" height="1600" loading="lazy"><figcaption>路邊的赫雷羅婦女</figcaption></figure>
 
 ## 這身衣服背後的殖民歷史
 

@@ -26,7 +26,7 @@ faq:
 
 以前去墾丁都自己開車，春節塞在國道上根本是惡夢 😥 這次改搭大眾運輸，也超省。
 
-<figure><img src="/images/posts/kenting-backpack-han.webp" alt="涵背著大背包在墾丁海邊" width="1200" height="1600" loading="lazy"><figcaption>背包裡裝了露營和潛水裝備</figcaption></figure>
+<figure><img src="/images/posts/kenting-backpack-han.webp" srcset="/images/posts/kenting-backpack-han-800.webp 800w, /images/posts/kenting-backpack-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵背著大背包在墾丁海邊" width="1200" height="1600" loading="lazy"><figcaption>背包裡裝了露營和潛水裝備</figcaption></figure>
 
 ## 交通
 

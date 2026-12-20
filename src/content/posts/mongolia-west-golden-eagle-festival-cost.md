@@ -36,7 +36,7 @@ faq:
 
 一到現場真的被帥瘋。幾十個帶著老鷹的獵人騎馬一字排開，根本是幾十個郭靖同時從大漠走出來。最扯的是，現場還有六、七歲的小弟弟，騎馬奔馳的速度跟飛一樣，那個眼神和架勢帥爆了。
 
-<figure><img src="/images/posts/mongolia-eagle-closeup.webp" alt="戴著紫色毛帽、穿著毛皮大衣的老鷹獵人，手臂上停著一隻老鷹" width="1109" height="1479" loading="lazy"><figcaption>帶著老鷹的哈薩克獵人</figcaption></figure>
+<figure><img src="/images/posts/mongolia-eagle-closeup.webp" srcset="/images/posts/mongolia-eagle-closeup-800.webp 800w, /images/posts/mongolia-eagle-closeup.webp 1109w" sizes="(max-width: 820px) 100vw, 760px" alt="戴著紫色毛帽、穿著毛皮大衣的老鷹獵人，手臂上停著一隻老鷹" width="1109" height="1479" loading="lazy"><figcaption>帶著老鷹的哈薩克獵人</figcaption></figure>
 
 但這個比賽也「鬧」到不行：
 
@@ -46,7 +46,7 @@ faq:
 
 完全沒有劇本，野性到不行，但這就是最真實的荒野。一生必看一次。
 
-<figure><img src="/images/posts/mongolia-eagle-hunter.webp" alt="涵和穿著毛皮大衣的老鷹獵人合照，老鷹展翅停在獵人手上" width="1109" height="1479" loading="lazy"><figcaption>和老鷹獵人合照，那隻老鷹比想像中大很多</figcaption></figure>
+<figure><img src="/images/posts/mongolia-eagle-hunter.webp" srcset="/images/posts/mongolia-eagle-hunter-800.webp 800w, /images/posts/mongolia-eagle-hunter.webp 1109w" sizes="(max-width: 820px) 100vw, 760px" alt="涵和穿著毛皮大衣的老鷹獵人合照，老鷹展翅停在獵人手上" width="1109" height="1479" loading="lazy"><figcaption>和老鷹獵人合照，那隻老鷹比想像中大很多</figcaption></figure>
 
 ## 為什麼要找當地旅行社
 
@@ -82,7 +82,7 @@ faq:
 
 離開烏列蓋市區後，基本上就是零柏油路，迎接你的是無數條荒原和沙地上的車轍。每天拉車基本 4～6 小時起跳，要深入阿爾泰國家公園的話，單日拉車 8～10 小時是常態。車子會一直搖晃，會暈車的人不適合。
 
-<figure><img src="/images/posts/mongolia-snow-horses.webp" alt="兩個人騎著馬走在白雪覆蓋的草原上" width="1108" height="1478" loading="lazy"><figcaption>在雪地裡騎馬</figcaption></figure>
+<figure><img src="/images/posts/mongolia-snow-horses.webp" srcset="/images/posts/mongolia-snow-horses-800.webp 800w, /images/posts/mongolia-snow-horses.webp 1108w" sizes="(max-width: 820px) 100vw, 760px" alt="兩個人騎著馬走在白雪覆蓋的草原上" width="1108" height="1478" loading="lazy"><figcaption>在雪地裡騎馬</figcaption></figure>
 
 ## 生活條件：遠離文明的野生體驗
 
@@ -92,6 +92,6 @@ faq:
 - **訊號與電力**：離開城鎮後手機直接顯示無服務。牧民家通常只有微弱的太陽能板供照明，低溫下手機掉電極快，一定要多帶幾個大容量行動電源，並且貼身保暖。
 - **飲食**：天天大口吃肉、大口喝酒，以羊肉、牛肉和奶製品為主。我們有隨團廚娘，每天都吃超爽，但素食者大概要自備泡麵。
 
-<figure><img src="/images/posts/mongolia-ger-inside.webp" alt="蒙古包內部，中間是火爐，四周鋪著彩色毯子" width="1200" height="1600" loading="lazy"><figcaption>蒙古包裡，火爐就是全部的暖氣</figcaption></figure>
+<figure><img src="/images/posts/mongolia-ger-inside.webp" srcset="/images/posts/mongolia-ger-inside-800.webp 800w, /images/posts/mongolia-ger-inside.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="蒙古包內部，中間是火爐，四周鋪著彩色毯子" width="1200" height="1600" loading="lazy"><figcaption>蒙古包裡，火爐就是全部的暖氣</figcaption></figure>
 
 整體來說，去一趟蒙古大西部很花錢也很花心力，裝備和心態都要準備好，做好功課再出發，才能好好享受與世隔絕的野性體驗。去這種偏遠地區，旅平險記得挑有搜救的方案，可以參考[旅平險 SOS 救援和急難救助怎麼挑](/posts/travel-insurance-sos-coverage/)。

@@ -33,7 +33,7 @@ faq:
 
 背包客網站估一天大約 33 美元，換算台幣一千出頭，但我實際花得更少。我在達蘭薩拉住的雙人房一晚才台幣 180；南印度喀拉拉的海邊、椰林，一晚大概台幣 400，生活費低到很適合旅居。吃當地餐廳一餐幾十塊，交通更便宜。我玩一個月大概一萬多。
 
-<figure><img src="/images/posts/kerala-backwater-han.webp" alt="涵站在喀拉拉的水道邊，背後是船屋和椰子樹" width="1200" height="1600" loading="lazy"><figcaption>南印度喀拉拉</figcaption></figure>
+<figure><img src="/images/posts/kerala-backwater-han.webp" srcset="/images/posts/kerala-backwater-han-800.webp 800w, /images/posts/kerala-backwater-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在喀拉拉的水道邊，背後是船屋和椰子樹" width="1200" height="1600" loading="lazy"><figcaption>南印度喀拉拉</figcaption></figure>
 
 ## 尼泊爾
 

@@ -26,7 +26,7 @@ faq:
 
 買機票、查資料、用 ChatGPT……幾乎所有日常都離不開它，超級重要。
 
-<figure><img src="/images/posts/free-vpn-apps.webp" alt="手機上的 VPN App，上排三個被打叉" width="1260" height="1260" loading="lazy"><figcaption>上排是在伊朗不能用的，下排是能用的</figcaption></figure>
+<figure><img src="/images/posts/free-vpn-apps.webp" srcset="/images/posts/free-vpn-apps-800.webp 800w, /images/posts/free-vpn-apps.webp 1260w" sizes="(max-width: 820px) 100vw, 760px" alt="手機上的 VPN App，上排三個被打叉" width="1260" height="1260" loading="lazy"><figcaption>上排是在伊朗不能用的，下排是能用的</figcaption></figure>
 
 ## 實測可用的免費 VPN
 

@@ -38,9 +38,9 @@ faq:
 
 時間多的話，還可以加日內瓦植物園，或參觀聯合國（需預約，23 瑞郎）。
 
-<figure><img src="/images/posts/geneva-reformation-flowers.webp" alt="日內瓦公園裡盛開的花和歐式建築" width="1200" height="1600" loading="lazy"><figcaption>城市公園旁的不倫瑞克公爵墓</figcaption></figure>
+<figure><img src="/images/posts/geneva-reformation-flowers.webp" srcset="/images/posts/geneva-reformation-flowers-800.webp 800w, /images/posts/geneva-reformation-flowers.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="日內瓦公園裡盛開的花和歐式建築" width="1200" height="1600" loading="lazy"><figcaption>城市公園旁的不倫瑞克公爵墓</figcaption></figure>
 
-<figure><img src="/images/posts/geneva-cathedral.webp" alt="日內瓦老城的教堂尖塔" width="1323" height="1600" loading="lazy"><figcaption>聖彼得大教堂一帶</figcaption></figure>
+<figure><img src="/images/posts/geneva-cathedral.webp" srcset="/images/posts/geneva-cathedral-800.webp 800w, /images/posts/geneva-cathedral.webp 1323w" sizes="(max-width: 820px) 100vw, 760px" alt="日內瓦老城的教堂尖塔" width="1323" height="1600" loading="lazy"><figcaption>聖彼得大教堂一帶</figcaption></figure>
 
 ## 湖水美到炸
 

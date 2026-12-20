@@ -35,7 +35,7 @@ faq:
 
 10 小時的行程有 6 小時在坐船，下船就是走走、拍照、上廁所，再上船，整個節奏超慢。
 
-<figure><img src="/images/posts/titicaca-floating-island.webp" alt="的的喀喀湖上用蘆葦搭成的漂浮小島" width="1200" height="1600" loading="lazy"><figcaption>的的喀喀湖上的蘆葦浮島</figcaption></figure>
+<figure><img src="/images/posts/titicaca-floating-island.webp" srcset="/images/posts/titicaca-floating-island-800.webp 800w, /images/posts/titicaca-floating-island.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="的的喀喀湖上用蘆葦搭成的漂浮小島" width="1200" height="1600" loading="lazy"><figcaption>的的喀喀湖上的蘆葦浮島</figcaption></figure>
 
 ## 第一站：蘆葦浮島 Islas de Los Uros
 

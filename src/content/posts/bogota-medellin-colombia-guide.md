@@ -32,7 +32,7 @@ faq:
 
 第一站沒做功課就飛來波哥大（Bogotá），隨便選了個離景點最近的飯店。結果每天經過廣場都是大麻味，每天都看到警察攔人搜身，像 Netflix 實境現場。黃金博物館前的廣場、Hippie Park 根本是公開交易熱點，想看的話白天去散步就好。
 
-<figure><img src="/images/posts/bogota-police-search.webp" alt="波哥大街頭警察正在搜查路人" width="1153" height="1600" loading="lazy"><figcaption>波哥大市中心的日常</figcaption></figure>
+<figure><img src="/images/posts/bogota-police-search.webp" srcset="/images/posts/bogota-police-search-800.webp 800w, /images/posts/bogota-police-search.webp 1153w" sizes="(max-width: 820px) 100vw, 760px" alt="波哥大街頭警察正在搜查路人" width="1153" height="1600" loading="lazy"><figcaption>波哥大市中心的日常</figcaption></figure>
 
 飯店附近的攤販好多都帶著電擊棒和球棒。說真的，白天沒那麼恐怖：比起南非約堡、納米比亞溫荷克，這裡白天在觀光區走還行，沒人突然衝過來乞討。但快天黑就要趕快回去，飯店人員也叫我晚上不要出門。
 
@@ -46,7 +46,7 @@ faq:
 - **吃飯便宜又多元**：當地人去的小餐廳，大份套餐台幣 90～120；高級餐廳 CP 值也高。難怪這裡很多數位遊牧，即使治安不好大家還是來。
 - **波特羅博物館**和附近幾間免費博物館，以及門票便宜的**黃金博物館**。
 
-<figure><img src="/images/posts/bogota-street-art.webp" alt="波哥大石板巷弄兩側的彩色塗鴉" width="1200" height="1600" loading="lazy"><figcaption>波哥大老城區的巷弄</figcaption></figure>
+<figure><img src="/images/posts/bogota-street-art.webp" srcset="/images/posts/bogota-street-art-800.webp 800w, /images/posts/bogota-street-art.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="波哥大石板巷弄兩側的彩色塗鴉" width="1200" height="1600" loading="lazy"><figcaption>波哥大老城區的巷弄</figcaption></figure>
 
 ## 麥德林：第一天就參加 walking tour
 
@@ -66,7 +66,7 @@ Comuna 13 在麥德林的山腰上，90 年代幾乎是無政府狀態，毒梟�
 
 現在每面牆都是彩繪，街頭舞者跳 breakdance、嘻哈歌手唱著對家鄉的愛和傷痕。彩繪牆說的是歷史、疼痛和希望。
 
-<figure><img src="/images/posts/comuna-13-hillside.webp" alt="Comuna 13 山坡上密密麻麻的房子和彩繪" width="1200" height="1600" loading="lazy"><figcaption>Comuna 13 的山坡</figcaption></figure>
+<figure><img src="/images/posts/comuna-13-hillside.webp" srcset="/images/posts/comuna-13-hillside-800.webp 800w, /images/posts/comuna-13-hillside.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Comuna 13 山坡上密密麻麻的房子和彩繪" width="1200" height="1600" loading="lazy"><figcaption>Comuna 13 的山坡</figcaption></figure>
 
 **一定要跟 walking tour**：自己走進去，可能只看到畫很美、舞跳得很猛；跟在地導覽才會知道哪幅塗鴉是紀念被錯殺的孩子、哪條巷子曾是狙擊手埋伏點。
 

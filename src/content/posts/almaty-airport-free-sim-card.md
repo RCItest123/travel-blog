@@ -28,7 +28,7 @@ faq:
 
 飛機抵達阿拉木圖後，**先別急著離開**。
 
-<figure><img src="/images/posts/almaty-airport-free-sim.webp" alt="手上拿著一疊免費 SIM 卡" width="1234" height="1600" loading="lazy"><figcaption>警察叔叔給了我一大疊</figcaption></figure>
+<figure><img src="/images/posts/almaty-airport-free-sim.webp" srcset="/images/posts/almaty-airport-free-sim-800.webp 800w, /images/posts/almaty-airport-free-sim.webp 1234w" sizes="(max-width: 820px) 100vw, 760px" alt="手上拿著一疊免費 SIM 卡" width="1234" height="1600" loading="lazy"><figcaption>警察叔叔給了我一大疊</figcaption></figure>
 
 ## 免費 SIM 卡怎麼領
 

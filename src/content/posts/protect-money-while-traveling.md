@@ -48,7 +48,7 @@ faq:
 
 在埃及錫瓦，我們去鹽湖玩，把東西留在三輪車上，包車司機在旁邊等。我泡在水裡，一直覺得他鬼鬼祟祟、眼睛往我們這邊飄，趕快叫旅伴過去看，剛好抓個正著。
 
-<figure><img src="/images/posts/siwa-desert-pool.webp" alt="錫瓦沙漠中一池綠色的泉水，有人在裡面游泳" width="1200" height="1600" loading="lazy"><figcaption>錫瓦的沙漠泉池</figcaption></figure>
+<figure><img src="/images/posts/siwa-desert-pool.webp" srcset="/images/posts/siwa-desert-pool-800.webp 800w, /images/posts/siwa-desert-pool.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="錫瓦沙漠中一池綠色的泉水，有人在裡面游泳" width="1200" height="1600" loading="lazy"><figcaption>錫瓦的沙漠泉池</figcaption></figure>
 
 老實說，千防萬防，人一下水就很難防。說好旅伴輪流顧，一玩嗨就忘得一乾二淨。所以我的做法不是藏得多好，而是一開始就不帶太多：
 

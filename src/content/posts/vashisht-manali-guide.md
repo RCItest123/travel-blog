@@ -36,7 +36,7 @@ faq:
 
 Vashisht 的天然溫泉，當地人相信有治病的功效。免費的大眾池是裸湯，也是很好的社交場所，我每次去泡都會認識新朋友。溫泉池旁就是寺廟，信仰和自然療癒交織在一起，形成一種很難形容的療癒氛圍。
 
-<figure><img src="/images/posts/vashisht-temple.webp" alt="Vashisht 的木造印度教寺廟" width="1201" height="1600" loading="lazy"><figcaption>Vashisht 的寺廟</figcaption></figure>
+<figure><img src="/images/posts/vashisht-temple.webp" srcset="/images/posts/vashisht-temple-800.webp 800w, /images/posts/vashisht-temple.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="Vashisht 的木造印度教寺廟" width="1201" height="1600" loading="lazy"><figcaption>Vashisht 的寺廟</figcaption></figure>
 
 ## 小鎮能做什麼
 
@@ -44,9 +44,9 @@ Vashisht 的天然溫泉，當地人相信有治病的功效。免費的大眾�
 
 住宿很乾淨（以印度的標準），食物也合外國人口味，有藏族料理，也有很多外國人開的西式餐廳。因為歐美遊客多，各種戶外活動都很便宜：溪降、攀岩、健行，冬天還有雪地健行和滑雪。
 
-<figure><img src="/images/posts/vashisht-canyoning.webp" alt="兩個人在山谷溪流的岩石間溪降" width="1200" height="1600" loading="lazy"><figcaption>Vashisht 附近的溪降</figcaption></figure>
+<figure><img src="/images/posts/vashisht-canyoning.webp" srcset="/images/posts/vashisht-canyoning-800.webp 800w, /images/posts/vashisht-canyoning.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="兩個人在山谷溪流的岩石間溪降" width="1200" height="1600" loading="lazy"><figcaption>Vashisht 附近的溪降</figcaption></figure>
 
-<figure><img src="/images/posts/vashisht-forest-trail.webp" alt="Vashisht 附近高大松林間的步道" width="1200" height="1600" loading="lazy"><figcaption>山徑步道</figcaption></figure>
+<figure><img src="/images/posts/vashisht-forest-trail.webp" srcset="/images/posts/vashisht-forest-trail-800.webp 800w, /images/posts/vashisht-forest-trail.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Vashisht 附近高大松林間的步道" width="1200" height="1600" loading="lazy"><figcaption>山徑步道</figcaption></figure>
 
 ## 為什麼愛上這裡
 

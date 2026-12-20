@@ -31,7 +31,7 @@ faq:
 
 ## 埃及 33 天路線總覽
 
-<figure><img src="/images/posts/egypt-33-days-route-map.webp" alt="埃及地圖上標示的 33 天路線，從開羅、錫瓦、盧克索到紅海和約旦" width="1600" height="1164" loading="lazy"><figcaption>我的埃及 33 天路線</figcaption></figure>
+<figure><img src="/images/posts/egypt-33-days-route-map.webp" srcset="/images/posts/egypt-33-days-route-map-800.webp 800w, /images/posts/egypt-33-days-route-map.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="埃及地圖上標示的 33 天路線，從開羅、錫瓦、盧克索到紅海和約旦" width="1600" height="1164" loading="lazy"><figcaption>我的埃及 33 天路線</figcaption></figure>
 
 | 城市 | 天數 | 下一站交通 |
 |---|---|---|

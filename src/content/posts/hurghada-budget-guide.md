@@ -42,7 +42,7 @@ faq:
 
 同組的波蘭潛伴每年都來，5 天各 2 潛付了 250 美金，比我貴一倍，因為他透過渡假村代訂。**要去請直接跟潛店談**。
 
-<figure><img src="/images/posts/hurghada-diving.webp" alt="紅海裡的珊瑚礁和魚群" width="1600" height="1200" loading="lazy"><figcaption>9～12 公尺的珊瑚礁</figcaption></figure>
+<figure><img src="/images/posts/hurghada-diving.webp" srcset="/images/posts/hurghada-diving-800.webp 800w, /images/posts/hurghada-diving.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="紅海裡的珊瑚礁和魚群" width="1600" height="1200" loading="lazy"><figcaption>9～12 公尺的珊瑚礁</figcaption></figure>
 
 ## 拖曳傘：單人 600 埃鎊（約台幣 370）
 
@@ -52,7 +52,7 @@ faq:
 
 **建議**：自己帶 GoPro 或手機防水袋，或找同伴互拍（不要坐雙人座）。
 
-<figure><img src="/images/posts/hurghada-parasailing.webp" alt="拖曳傘在紅海上空，下方是快艇" width="1600" height="1600" loading="lazy"><figcaption>世界最便宜的拖曳傘</figcaption></figure>
+<figure><img src="/images/posts/hurghada-parasailing.webp" srcset="/images/posts/hurghada-parasailing-800.webp 800w, /images/posts/hurghada-parasailing.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="拖曳傘在紅海上空，下方是快艇" width="1600" height="1600" loading="lazy"><figcaption>世界最便宜的拖曳傘</figcaption></figure>
 
 ## 海邊騎馬：750 埃鎊（約台幣 470）
 
@@ -64,7 +64,7 @@ faq:
 
 我會游泳又有 GoPro，完全沒差；但船上十幾個不會游泳的遊客只能乾瞪眼。**想跟海豚共游，Marsa Alam 包船的成功率高很多。**
 
-<figure><img src="/images/posts/hurghada-dolphins.webp" alt="海面上露出背鰭的海豚" width="920" height="1228" loading="lazy"><figcaption>遠遠看到的海豚</figcaption></figure>
+<figure><img src="/images/posts/hurghada-dolphins.webp" srcset="/images/posts/hurghada-dolphins-800.webp 800w, /images/posts/hurghada-dolphins.webp 920w" sizes="(max-width: 820px) 100vw, 760px" alt="海面上露出背鰭的海豚" width="920" height="1228" loading="lazy"><figcaption>遠遠看到的海豚</figcaption></figure>
 
 ## 安全建議
 

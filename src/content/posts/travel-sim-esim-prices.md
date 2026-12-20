@@ -26,7 +26,7 @@ faq:
 
 每次經過桃園機場的電信櫃檯，看到排隊買 SIM 卡的人，我都想跟他們說：「eSIM 比較便宜！」
 
-<figure><img src="/images/posts/taoyuan-airport-sim-prices.webp" alt="桃園機場電信櫃檯的價目表" width="1177" height="1600" loading="lazy"><figcaption>桃園機場的 SIM 卡價格</figcaption></figure>
+<figure><img src="/images/posts/taoyuan-airport-sim-prices.webp" srcset="/images/posts/taoyuan-airport-sim-prices-800.webp 800w, /images/posts/taoyuan-airport-sim-prices.webp 1177w" sizes="(max-width: 820px) 100vw, 760px" alt="桃園機場電信櫃檯的價目表" width="1177" height="1600" loading="lazy"><figcaption>桃園機場的 SIM 卡價格</figcaption></figure>
 
 ## 台灣機場的價格
 

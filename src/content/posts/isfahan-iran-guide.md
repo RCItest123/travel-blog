@@ -37,7 +37,7 @@ faq:
 - **Mollabashi Historical House**：古蹟宅邸，最有名的是一整大片彩色玻璃，很適合打卡拍照。
 - **Museum of Islamic heritage**：也是有彩色玻璃的老宅。工作人員熱情到誇張，一直堅持要當我們的攝影師，幫我們拍各種網美照。樓下還有一間很美的咖啡廳。
 
-<figure><img src="/images/posts/isfahan-historic-house.webp" alt="伊斯法罕老宅的中庭，四周是彩色玻璃窗和雕花木門" width="1198" height="1600" loading="lazy"><figcaption>伊斯法罕的彩色玻璃老宅</figcaption></figure>
+<figure><img src="/images/posts/isfahan-historic-house.webp" srcset="/images/posts/isfahan-historic-house-800.webp 800w, /images/posts/isfahan-historic-house.webp 1198w" sizes="(max-width: 820px) 100vw, 760px" alt="伊斯法罕老宅的中庭，四周是彩色玻璃窗和雕花木門" width="1198" height="1600" loading="lazy"><figcaption>伊斯法罕的彩色玻璃老宅</figcaption></figure>
 
 伊朗最有名的彩色玻璃在設拉子，可以看[粉紅清真寺拍照攻略](/posts/iran-pink-mosque-shiraz/)。
 

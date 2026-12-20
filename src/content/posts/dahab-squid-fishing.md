@@ -39,9 +39,9 @@ faq:
 
 前一小時他們陸續釣到梭子魚，我拿的魷魚竿一直沒動靜。直到日落，竿子有反應了，我根本拉不動，最後釣起來的是 **3.4 公斤的魷魚**（他們說這隻算小的），之後又陸續釣了幾隻。
 
-<figure><img src="/images/posts/dahab-barracuda-sunset-han.webp" alt="涵在船上舉起一條梭子魚，背後是夕陽" width="1200" height="1600" loading="lazy"><figcaption>日落前釣到的梭子魚</figcaption></figure>
+<figure><img src="/images/posts/dahab-barracuda-sunset-han.webp" srcset="/images/posts/dahab-barracuda-sunset-han-800.webp 800w, /images/posts/dahab-barracuda-sunset-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在船上舉起一條梭子魚，背後是夕陽" width="1200" height="1600" loading="lazy"><figcaption>日落前釣到的梭子魚</figcaption></figure>
 
-<figure><img src="/images/posts/red-sea-squid.webp" alt="船板上一隻紅色大魷魚" width="1200" height="1600" loading="lazy"><figcaption>3.4 公斤的魷魚</figcaption></figure>
+<figure><img src="/images/posts/red-sea-squid.webp" srcset="/images/posts/red-sea-squid-800.webp 800w, /images/posts/red-sea-squid.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="船板上一隻紅色大魷魚" width="1200" height="1600" loading="lazy"><figcaption>3.4 公斤的魷魚</figcaption></figure>
 
 我們一路釣到晚上十點起風才收竿，總共約 40 公斤漁獲。
 

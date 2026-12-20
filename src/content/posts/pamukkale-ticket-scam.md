@@ -33,7 +33,7 @@ faq:
 
 我堅持只要門票，她說「沒有單賣門票」。我後面排了十幾個人，同行朋友臉皮薄，想付錢了事，被我一把推開。我看到騙子就生氣，臉皮也夠厚，就站在那邊重複十次「我只要門票」。僵持之後她才改口：可以只買 30 歐元的門票，但要用里拉付，總共 1116 里拉，匯率是很差的 1：37.2（一般是 1：34～35）。
 
-<figure><img src="/images/posts/pamukkale-ticket-board.webp" alt="棉堡售票處的價目表" width="993" height="1600" loading="lazy"><figcaption>售票處的價目表</figcaption></figure>
+<figure><img src="/images/posts/pamukkale-ticket-board.webp" srcset="/images/posts/pamukkale-ticket-board-800.webp 800w, /images/posts/pamukkale-ticket-board.webp 993w" sizes="(max-width: 820px) 100vw, 760px" alt="棉堡售票處的價目表" width="993" height="1600" loading="lazy"><figcaption>售票處的價目表</figcaption></figure>
 
 如果票價真的想賣貴，直接標 40 歐元就好，外國遊客還是會買單，何必用這種方式讓人觀感不好？
 

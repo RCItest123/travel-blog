@@ -61,6 +61,6 @@ faq:
 
 朋友的妹妹資工碩士畢業，第一份工作稅後約 800 多歐元，只能和朋友合租一個房間（不是公寓），三餐幾乎都自己煮。越來越多年輕人住在父母家，因為負擔不起房租。
 
-<figure><img src="/images/posts/portugal-castle-han.webp" alt="涵站在葡萄牙古城堡的紅磚城牆前" width="960" height="1280" loading="lazy"><figcaption>葡萄牙的古城堡</figcaption></figure>
+<figure><img src="/images/posts/portugal-castle-han.webp" srcset="/images/posts/portugal-castle-han-800.webp 800w, /images/posts/portugal-castle-han.webp 960w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在葡萄牙古城堡的紅磚城牆前" width="960" height="1280" loading="lazy"><figcaption>葡萄牙的古城堡</figcaption></figure>
 
 秋天的海邊住宿看 [阿爾加維淡季住宿](/posts/algarve-portugal-cheap-stay/)，怎麼找便宜住宿看 [便宜住宿 5 步驟](/posts/how-to-find-cheap-accommodation/)。

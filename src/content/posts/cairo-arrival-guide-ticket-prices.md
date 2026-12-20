@@ -88,6 +88,6 @@ faq:
 
 埃及的清真寺和教堂都免費，還有很多免費的露天景點，我在舊開羅逛一整天花不到多少錢。就算偶爾被騙一點小錢，也比跟團划算。
 
-<figure><img src="/images/posts/tutankhamun-mask.webp" alt="圖坦卡門黃金面具的特寫" width="1200" height="1600" loading="lazy"><figcaption>博物館裡的圖坦卡門黃金面具</figcaption></figure>
+<figure><img src="/images/posts/tutankhamun-mask.webp" srcset="/images/posts/tutankhamun-mask-800.webp 800w, /images/posts/tutankhamun-mask.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="圖坦卡門黃金面具的特寫" width="1200" height="1600" loading="lazy"><figcaption>博物館裡的圖坦卡門黃金面具</figcaption></figure>
 
 整趟埃及怎麼排看 [埃及 33 天行程與花費](/posts/egypt-33-days-itinerary-budget/)，吃什麼看 [埃及美食攻略](/posts/egypt-food-guide/)，棉堡的售票陷阱看 [棉堡售票詐騙](/posts/pamukkale-ticket-scam/)。

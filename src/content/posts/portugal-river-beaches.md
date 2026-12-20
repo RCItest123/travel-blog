@@ -40,7 +40,7 @@ Alqueva 水庫建成後，成了歐洲最大的人工湖之一，湖畔有多個
 5. **Azenhas d'El Rei**：緊鄰西班牙邊界，游幾百公尺就「游泳出國」。
 6. **Avis**：小鎮旁走路就到，旁邊有付費露營區（約 21 歐元一帳）。
 
-<figure><img src="/images/posts/alqueva-river-beach.webp" alt="湖畔的金黃沙灘和遮陽傘" width="1246" height="934" loading="lazy"><figcaption>阿連特茹的湖灘</figcaption></figure>
+<figure><img src="/images/posts/alqueva-river-beach.webp" srcset="/images/posts/alqueva-river-beach-800.webp 800w, /images/posts/alqueva-river-beach.webp 1246w" sizes="(max-width: 820px) 100vw, 760px" alt="湖畔的金黃沙灘和遮陽傘" width="1246" height="934" loading="lazy"><figcaption>阿連特茹的湖灘</figcaption></figure>
 
 ## 區域 B：中部山區與 Zêzere 河谷（水質極佳）
 
@@ -50,7 +50,7 @@ Alqueva 水庫建成後，成了歐洲最大的人工湖之一，湖畔有多個
 10. **Cabril**（水庫一帶）：水質極清澈，群山倒影超美，是我這趟的最愛，去了兩次。
 11. **Álvaro**：景色層次分明，人少安靜。
 
-<figure><img src="/images/posts/portugal-reservoir-view.webp" alt="水庫邊的綠色山丘和停靠的小船" width="1024" height="768" loading="lazy"><figcaption>中部的水庫風景</figcaption></figure>
+<figure><img src="/images/posts/portugal-reservoir-view.webp" srcset="/images/posts/portugal-reservoir-view-800.webp 800w, /images/posts/portugal-reservoir-view.webp 1024w" sizes="(max-width: 820px) 100vw, 760px" alt="水庫邊的綠色山丘和停靠的小船" width="1024" height="768" loading="lazy"><figcaption>中部的水庫風景</figcaption></figure>
 
 ## 區域 C：塔霍河主流（交通方便）
 
@@ -58,7 +58,7 @@ Alqueva 水庫建成後，成了歐洲最大的人工湖之一，湖畔有多個
 
 附近還有河中小島上的 Almourol 城堡，很適合順路看看。
 
-<figure><img src="/images/posts/almourol-castle-river.webp" alt="河中小島上的中世紀城堡" width="1024" height="1124" loading="lazy"><figcaption>塔霍河上的 Almourol 城堡</figcaption></figure>
+<figure><img src="/images/posts/almourol-castle-river.webp" srcset="/images/posts/almourol-castle-river-800.webp 800w, /images/posts/almourol-castle-river.webp 1024w" sizes="(max-width: 820px) 100vw, 760px" alt="河中小島上的中世紀城堡" width="1024" height="1124" loading="lazy"><figcaption>塔霍河上的 Almourol 城堡</figcaption></figure>
 
 ## 住宿
 

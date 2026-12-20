@@ -39,7 +39,7 @@ faq:
 
 阿富汗那張整頁的貼紙簽證跟美簽一樣大，哪個海關看到都會多看兩眼。那天也剛好現場很閒，6 個窗口有 3 個沒人。這本護照在貼阿富汗簽證前，我進出印度好幾次，出境從沒被問過。去過阿富汗再去美國要注意什麼，看 [去過阿富汗、伊朗還能去美國嗎](/posts/afghanistan-iran-travel-then-usa/)。
 
-<figure><img src="/images/posts/dharamshala-tibetan-dress-han.webp" alt="涵穿藏服站在印度山城" width="1200" height="1600" loading="lazy"><figcaption>這趟在達蘭薩拉穿了藏服</figcaption></figure>
+<figure><img src="/images/posts/dharamshala-tibetan-dress-han.webp" srcset="/images/posts/dharamshala-tibetan-dress-han-800.webp 800w, /images/posts/dharamshala-tibetan-dress-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿藏服站在印度山城" width="1200" height="1600" loading="lazy"><figcaption>這趟在達蘭薩拉穿了藏服</figcaption></figure>
 
 ## 印度辦事日常
 

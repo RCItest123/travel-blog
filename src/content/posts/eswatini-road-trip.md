@@ -54,7 +54,7 @@ faq:
 - **台灣大使館**：難得在非洲看到台灣國旗，一定要去大使館前拍張照。
 - **文化體驗**：時間充裕可以去 Mantenga Cultural Village 看傳統舞蹈，門票很佛心。
 
-<figure><img src="/images/posts/eswatini-craft-market.webp" alt="史瓦帝尼的手工藝市集，攤位上掛滿木雕、布料和壁畫" width="1200" height="1600" loading="lazy"><figcaption>史瓦帝尼的手工藝市集</figcaption></figure>
+<figure><img src="/images/posts/eswatini-craft-market.webp" srcset="/images/posts/eswatini-craft-market-800.webp 800w, /images/posts/eswatini-craft-market.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="史瓦帝尼的手工藝市集，攤位上掛滿木雕、布料和壁畫" width="1200" height="1600" loading="lazy"><figcaption>史瓦帝尼的手工藝市集</figcaption></figure>
 
 ## 住宿
 

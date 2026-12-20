@@ -49,6 +49,6 @@ faq:
 
 我這輩子不知道有沒有機會進塞爾維亞，因為護照上有科索沃的入境章，可能要等換新護照再申請看看。科索沃很好玩，我還在那裡玩了鐵索攀岩。
 
-<figure><img src="/images/posts/kosovo-via-ferrata.webp" alt="鐵索攀岩路線上的鋼索和山壁" width="1200" height="1600" loading="lazy"><figcaption>科索沃的鐵索攀岩</figcaption></figure>
+<figure><img src="/images/posts/kosovo-via-ferrata.webp" srcset="/images/posts/kosovo-via-ferrata-800.webp 800w, /images/posts/kosovo-via-ferrata.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="鐵索攀岩路線上的鋼索和山壁" width="1200" height="1600" loading="lazy"><figcaption>科索沃的鐵索攀岩</figcaption></figure>
 
 巴爾幹怎麼玩看 [巴爾幹三國花費](/posts/balkans-3-countries-budget/) 和 [科索沃](/posts/kosovo-cheapest-country-europe/)，非洲各國簽證看 [非洲 9 國簽證整理](/posts/africa-visa-guide-9-countries/)。

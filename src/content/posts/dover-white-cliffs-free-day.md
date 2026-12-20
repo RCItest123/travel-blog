@@ -36,16 +36,16 @@ faq:
 1. **多佛海灘**：從郵輪港口沿著海邊步道走，看當地人游泳。
 2. **鐘樓和市中心老建築**
 
-<figure><img src="/images/posts/dover-town-hall-tower.webp" alt="多佛市區的石造鐘樓" width="1200" height="1600" loading="lazy"><figcaption>市中心的鐘樓</figcaption></figure>
+<figure><img src="/images/posts/dover-town-hall-tower.webp" srcset="/images/posts/dover-town-hall-tower-800.webp 800w, /images/posts/dover-town-hall-tower.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="多佛市區的石造鐘樓" width="1200" height="1600" loading="lazy"><figcaption>市中心的鐘樓</figcaption></figure>
 
 3. **Maison Dieu**：意思是「上帝的居所」，建於 13 世紀，當時是給朝聖者的免費住宿和醫院。**免費參觀**，還有熱情的導覽解說。
 
-<figure><img src="/images/posts/maison-dieu-dover.webp" alt="Maison Dieu 華麗的木造天花板大廳" width="1200" height="1600" loading="lazy"><figcaption>Maison Dieu 大廳</figcaption></figure>
+<figure><img src="/images/posts/maison-dieu-dover.webp" srcset="/images/posts/maison-dieu-dover-800.webp 800w, /images/posts/maison-dieu-dover.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Maison Dieu 華麗的木造天花板大廳" width="1200" height="1600" loading="lazy"><figcaption>Maison Dieu 大廳</figcaption></figure>
 
 4. **St Mary 和 St James 教堂**
 5. **白色懸崖步道**：一邊吹海風看純白峭壁，一邊俯瞰下方繁忙的多佛港。
 
-<figure><img src="/images/posts/dover-castle.webp" alt="山丘上的多佛城堡" width="1600" height="1199" loading="lazy"><figcaption>路上看到的多佛城堡</figcaption></figure>
+<figure><img src="/images/posts/dover-castle.webp" srcset="/images/posts/dover-castle-800.webp 800w, /images/posts/dover-castle.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="山丘上的多佛城堡" width="1600" height="1199" loading="lazy"><figcaption>路上看到的多佛城堡</figcaption></figure>
 
 多佛還有很多免費景點，但走到最後腿軟，只能留給下次。搭郵輪來的話，不用多花錢就能收穫滿滿的一天。
 

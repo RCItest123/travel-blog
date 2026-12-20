@@ -40,7 +40,7 @@ faq:
 
 回旅館後，老闆幫我們問了其他人，確認營地以南是私人土地，以北是公共區域。
 
-<figure><img src="/images/posts/naivasha-hippo-campsite-sign.webp" alt="奈瓦沙湖邊河馬營地的木牌" width="1200" height="1600" loading="lazy"><figcaption>湖邊的營地指標</figcaption></figure>
+<figure><img src="/images/posts/naivasha-hippo-campsite-sign.webp" srcset="/images/posts/naivasha-hippo-campsite-sign-800.webp 800w, /images/posts/naivasha-hippo-campsite-sign.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="奈瓦沙湖邊河馬營地的木牌" width="1200" height="1600" loading="lazy"><figcaption>湖邊的營地指標</figcaption></figure>
 
 ### 遇到類似情況怎麼辦
 
@@ -65,7 +65,7 @@ faq:
 
 結果早上 9 點集合，快 11 點才出發（African time），找了 2 小時沒有龍蝦，只射到一堆小魚和一隻章魚。隔天我去逛魚市場和漁船，終於找到活龍蝦，2 隻才台幣 250，晚上煮了龍蝦粥。
 
-<figure><img src="/images/posts/diani-octopus-catch.webp" alt="漁船上的一隻章魚和小魚" width="1200" height="1600" loading="lazy"><figcaption>射魚的收穫：一隻章魚</figcaption></figure>
+<figure><img src="/images/posts/diani-octopus-catch.webp" srcset="/images/posts/diani-octopus-catch-800.webp 800w, /images/posts/diani-octopus-catch.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="漁船上的一隻章魚和小魚" width="1200" height="1600" loading="lazy"><figcaption>射魚的收穫：一隻章魚</figcaption></figure>
 
 ## 每天會聽一百次的史瓦希里語
 
@@ -80,6 +80,6 @@ faq:
 
 走在路上也常被喊「China」或其他外國人的代稱，大多數人沒有惡意，只是覺得好玩。東非人對外國人非常熱情，走在路上像走星光大道，但相對地，想悠閒散步幾乎不可能。
 
-<figure><img src="/images/posts/kenya-roadside-kitchen.webp" alt="肯亞路邊的簡易廚房和炊煙" width="1041" height="1600" loading="lazy"><figcaption>肯亞路邊的小吃攤</figcaption></figure>
+<figure><img src="/images/posts/kenya-roadside-kitchen.webp" srcset="/images/posts/kenya-roadside-kitchen-800.webp 800w, /images/posts/kenya-roadside-kitchen.webp 1041w" sizes="(max-width: 820px) 100vw, 760px" alt="肯亞路邊的簡易廚房和炊煙" width="1041" height="1600" loading="lazy"><figcaption>肯亞路邊的小吃攤</figcaption></figure>
 
 東非的電子簽證看 [東非電子簽證怎麼辦](/posts/east-africa-evisa-guide/)，女生獨旅的提醒看 [女生獨旅注意事項](/posts/solo-female-travel-tips/)。

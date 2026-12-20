@@ -80,6 +80,6 @@ faq:
 
 當時 BKK 有 3 間 JCB 貴賓室：F 區、G 區很小、食物不多、容易客滿；**S 區最大、人最少、食物最多**，但在另一側，要搭接駁車或走約 20 分鐘，記得抓好回登機門的時間。
 
-<figure><img src="/images/posts/bangkok-airport-gift-bag.webp" alt="手上拿著曼谷機場送的紅色文創小包" width="1200" height="1600" loading="lazy"><figcaption>當時抵達曼谷送的文創小禮</figcaption></figure>
+<figure><img src="/images/posts/bangkok-airport-gift-bag.webp" srcset="/images/posts/bangkok-airport-gift-bag-800.webp 800w, /images/posts/bangkok-airport-gift-bag.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="手上拿著曼谷機場送的紅色文創小包" width="1200" height="1600" loading="lazy"><figcaption>當時抵達曼谷送的文創小禮</figcaption></figure>
 
 長轉機還有一招：土航在伊斯坦堡會送中轉旅館，看 [土航免費中轉旅館](/posts/turkish-airlines-free-transit-hotel/)；長途飛機上帶什麼看 [長途飛機必備四寶](/posts/long-haul-flight-essentials/)。

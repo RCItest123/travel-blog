@@ -41,7 +41,7 @@ faq:
 
 導遊整場都在拍照：趴在地上借位、精準指導動作和角度，尤其乾季找到有水的地方拍倒影，效果超仙。
 
-<figure><img src="/images/posts/uyuni-can-photo.webp" alt="涵在鹽湖上和巨大的啤酒罐拍借位照" width="1020" height="765" loading="lazy"><figcaption>烏尤尼的借位照</figcaption></figure>
+<figure><img src="/images/posts/uyuni-can-photo.webp" srcset="/images/posts/uyuni-can-photo-800.webp 800w, /images/posts/uyuni-can-photo.webp 1020w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在鹽湖上和巨大的啤酒罐拍借位照" width="1020" height="765" loading="lazy"><figcaption>烏尤尼的借位照</figcaption></figure>
 
 同團有個韓國小哥，前幾天才參加三天兩夜的團，回來說導遊完全不幫拍照，立刻又來參加這個一日團補拍。
 

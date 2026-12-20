@@ -26,7 +26,7 @@ faq:
 
 在烏茲別克待了幾天，真的有點審美疲乏，尤其是對藍色 😂 但來到古絲路，重點城市怎麼能錯過？還是搭上火車，往布哈拉前進。
 
-<figure><img src="/images/posts/bukhara-chor-minor.webp" alt="四塔清真寺的四座藍頂小塔" width="1600" height="1600" loading="lazy"><figcaption>四塔清真寺 Chor Minor</figcaption></figure>
+<figure><img src="/images/posts/bukhara-chor-minor.webp" srcset="/images/posts/bukhara-chor-minor-800.webp 800w, /images/posts/bukhara-chor-minor.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="四塔清真寺的四座藍頂小塔" width="1600" height="1600" loading="lazy"><figcaption>四塔清真寺 Chor Minor</figcaption></figure>
 
 ## 布哈拉是什麼地方
 
@@ -50,19 +50,19 @@ faq:
 5. **Bolo Hauz 清真寺**：木柱上的彩繪很漂亮
 6. **薩曼王陵**：整座用磚砌出花紋
 
-<figure><img src="/images/posts/bukhara-poi-kalyan.webp" alt="卡楊廣場的宣禮塔和藍色圓頂" width="1600" height="1200" loading="lazy"><figcaption>卡楊廣場 Poi Kalyan</figcaption></figure>
+<figure><img src="/images/posts/bukhara-poi-kalyan.webp" srcset="/images/posts/bukhara-poi-kalyan-800.webp 800w, /images/posts/bukhara-poi-kalyan.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="卡楊廣場的宣禮塔和藍色圓頂" width="1600" height="1200" loading="lazy"><figcaption>卡楊廣場 Poi Kalyan</figcaption></figure>
 
-<figure><img src="/images/posts/bukhara-camel-old-town.webp" alt="老城磚牆前披著紅色布的駱駝" width="1094" height="1600" loading="lazy"><figcaption>老城裡的駱駝</figcaption></figure>
+<figure><img src="/images/posts/bukhara-camel-old-town.webp" srcset="/images/posts/bukhara-camel-old-town-800.webp 800w, /images/posts/bukhara-camel-old-town.webp 1094w" sizes="(max-width: 820px) 100vw, 760px" alt="老城磚牆前披著紅色布的駱駝" width="1094" height="1600" loading="lazy"><figcaption>老城裡的駱駝</figcaption></figure>
 
-<figure><img src="/images/posts/bukhara-carpets-han.webp" alt="涵站在掛滿地毯的老城建築前" width="1600" height="1200" loading="lazy"><figcaption>到處都是地毯</figcaption></figure>
+<figure><img src="/images/posts/bukhara-carpets-han.webp" srcset="/images/posts/bukhara-carpets-han-800.webp 800w, /images/posts/bukhara-carpets-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在掛滿地毯的老城建築前" width="1600" height="1200" loading="lazy"><figcaption>到處都是地毯</figcaption></figure>
 
-<figure><img src="/images/posts/bukhara-cat-han.webp" alt="涵抱著一隻貓站在磚塔前" width="1200" height="1600" loading="lazy"><figcaption>布哈拉的貓很親人</figcaption></figure>
+<figure><img src="/images/posts/bukhara-cat-han.webp" srcset="/images/posts/bukhara-cat-han-800.webp 800w, /images/posts/bukhara-cat-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵抱著一隻貓站在磚塔前" width="1200" height="1600" loading="lazy"><figcaption>布哈拉的貓很親人</figcaption></figure>
 
-<figure><img src="/images/posts/bukhara-samanid-mausoleum.webp" alt="用磚砌出花紋的薩曼王陵" width="1200" height="1600" loading="lazy"><figcaption>薩曼王陵</figcaption></figure>
+<figure><img src="/images/posts/bukhara-samanid-mausoleum.webp" srcset="/images/posts/bukhara-samanid-mausoleum-800.webp 800w, /images/posts/bukhara-samanid-mausoleum.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="用磚砌出花紋的薩曼王陵" width="1200" height="1600" loading="lazy"><figcaption>薩曼王陵</figcaption></figure>
 
-<figure><img src="/images/posts/bukhara-bolo-hauz-pillars.webp" alt="Bolo Hauz 清真寺彩繪木柱和天花板" width="1200" height="1600" loading="lazy"><figcaption>Bolo Hauz 的木柱</figcaption></figure>
+<figure><img src="/images/posts/bukhara-bolo-hauz-pillars.webp" srcset="/images/posts/bukhara-bolo-hauz-pillars-800.webp 800w, /images/posts/bukhara-bolo-hauz-pillars.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Bolo Hauz 清真寺彩繪木柱和天花板" width="1200" height="1600" loading="lazy"><figcaption>Bolo Hauz 的木柱</figcaption></figure>
 
-<figure><img src="/images/posts/bukhara-madrasa-cat.webp" alt="藍磁磚的神學院大門，前面有一隻黑貓" width="1200" height="1600" loading="lazy"><figcaption>神學院門口的貓</figcaption></figure>
+<figure><img src="/images/posts/bukhara-madrasa-cat.webp" srcset="/images/posts/bukhara-madrasa-cat-800.webp 800w, /images/posts/bukhara-madrasa-cat.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="藍磁磚的神學院大門，前面有一隻黑貓" width="1200" height="1600" loading="lazy"><figcaption>神學院門口的貓</figcaption></figure>
 
 看膩了藍色磁磚的華麗，布哈拉暖色調的古老氛圍反而讓人眼睛一亮。都不需要趕行程，慢慢走、慢慢看。
 

@@ -35,7 +35,7 @@ faq:
 
 路況佳，推薦租機車或汽車。可以去 Flic en Flac 一帶出海看鯨豚、七色土、象龜；有預算的話可以搭直升機看海底瀑布。詳細看 [模里西斯和抹香鯨游泳](/posts/mauritius-swim-with-sperm-whales/)。
 
-<figure><img src="/images/posts/mauritius-whale-freedive.webp" alt="自由潛水者在抹香鯨旁游泳" width="1524" height="860" loading="lazy"><figcaption>模里西斯的抹香鯨</figcaption></figure>
+<figure><img src="/images/posts/mauritius-whale-freedive.webp" srcset="/images/posts/mauritius-whale-freedive-800.webp 800w, /images/posts/mauritius-whale-freedive.webp 1524w" sizes="(max-width: 820px) 100vw, 760px" alt="自由潛水者在抹香鯨旁游泳" width="1524" height="860" loading="lazy"><figcaption>模里西斯的抹香鯨</figcaption></figure>
 
 ### 南非 德班（Durban）
 
@@ -49,7 +49,7 @@ faq:
 
 自然景觀震撼，建議租車或參加一日遊，可以近距離看火烈鳥、粉紅色鹽田、超臭的十字岬海豹（看 [十字岬海豹](/posts/cape-cross-seal-colony/)）、三明治灣。也可以開車去 Uis 拜訪辛巴族和赫雷羅族，但路況極差、風險高，而且要犧牲其他景點。
 
-<figure><img src="/images/posts/kenya-elephant-car-han.webp" alt="涵在車裡看窗外的大象" width="1200" height="1600" loading="lazy"><figcaption>在非洲看動物</figcaption></figure>
+<figure><img src="/images/posts/kenya-elephant-car-han.webp" srcset="/images/posts/kenya-elephant-car-han-800.webp 800w, /images/posts/kenya-elephant-car-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在車裡看窗外的大象" width="1200" height="1600" loading="lazy"><figcaption>在非洲看動物</figcaption></figure>
 
 ## 其他提醒
 

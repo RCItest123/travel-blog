@@ -3,7 +3,8 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Sidebar from '../../components/Sidebar.astro';
 import { SITE, COUNTRIES, TOPICS } from '../../site.config';
-import { livePosts, related, fmt, u, type Post } from '../../lib';
+import { livePosts, related, fmt, u, postCountries, type Post } from '../../lib';
+
 
 export async function getStaticPaths() {
   const all = await livePosts();
@@ -14,6 +15,7 @@ const d = post.data;
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const rel = related(post, all);
+const pc = postCountries(post);
 const cName = COUNTRIES[d.country] ?? d.country;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const abs = (p: string) => new URL(u(p), Astro.site).href;
@@ -36,7 +38,8 @@ const jsonld: object[] = [
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: '首頁', item: abs('/') },
       { '@type': 'ListItem', position: 2, name: cName, item: abs(`/country/${d.country}/`) },
-      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+      ...(pc[0] ? [{ '@type': 'ListItem', position: 3, name: `${pc[0].name} ${pc[0].en}`, item: abs(`/place/${pc[0].slug}/`) }] : []),
+      { '@type': 'ListItem', position: pc[0] ? 4 : 3, name: d.title, item: url },
     ],
   },
 ];
@@ -47,7 +50,7 @@ if (d.faq.length) jsonld.push({
 ---
 <Base title={d.title} description={d.description} image={d.cover ? u(d.cover) : undefined} type="article" jsonld={jsonld} noindex={d.draft}>
 <main>
-  {d.cover && <img class="cover" style={d.coverPosition ? `--pos:${d.coverPosition}` : undefined} src={u(d.cover)} alt={d.coverAlt ?? d.title} width="1600" height="1000" fetchpriority="high" />}
+  {d.cover && <img class="cover" style={d.coverPosition ? `--pos:${d.coverPosition}` : undefined} src={u(d.cover)} srcset={`${u(d.cover.replace(/\.webp$/, "-800.webp"))} 800w, ${u(d.cover)} 1600w`} sizes="100vw" alt={d.coverAlt ?? d.title} width="1600" height="1000" fetchpriority="high" />}
   <div class="wrap art">
     <article>
       <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${d.country}/`)}>{cName}</a>{d.countryName && d.countryName !== cName && ` › ${d.countryName}${d.countryEn ? ` ${d.countryEn}` : ''}`}{d.city && ` › ${d.city}${d.cityEn ? ` ${d.cityEn}` : ''}`}</nav>

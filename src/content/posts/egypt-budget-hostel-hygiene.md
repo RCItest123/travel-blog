@@ -37,7 +37,7 @@ faq:
 
 **開羅 Holy Sheet Hostel**：大家最推薦的青旅，是我在埃及的第一個住宿。一掀開被子有兩根頭髮，以為是意外。兩週後再住，頭髮更多，枕頭有明顯的頭油味，確定有人睡過好幾天。半夜三點入住不好意思叫人換，只好用隔髒睡袋把自己包起來睡。
 
-<figure><img src="/images/posts/cairo-garbage-street.webp" alt="開羅路邊堆滿垃圾" width="1200" height="1600" loading="lazy"><figcaption>開羅路邊的街景</figcaption></figure>
+<figure><img src="/images/posts/cairo-garbage-street.webp" srcset="/images/posts/cairo-garbage-street-800.webp 800w, /images/posts/cairo-garbage-street.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="開羅路邊堆滿垃圾" width="1200" height="1600" loading="lazy"><figcaption>開羅路邊的街景</figcaption></figure>
 
 ## 窮遊埃及的建議
 

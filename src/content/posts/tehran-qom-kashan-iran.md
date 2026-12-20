@@ -40,12 +40,12 @@ faq:
 2. **地鐵**：票價約台幣 2 元。地鐵屬於軍事設施，**禁止拍照**。女性車廂和一般車廂之間有隔板，還有移動小販在賣內衣和化妝品。
 3. **Shah Abdol-Azim 聖陵**：什葉派聖人墓，內部滿是鏡面裝飾，閃到不行。入口免費提供罩袍（chador），入內一定要遵守服裝規定。
 
-<figure><img src="/images/posts/tehran-shrine-mirrors.webp" alt="聖陵內部滿是鏡面馬賽克的天花板" width="1200" height="1600" loading="lazy"><figcaption>聖陵內部的鏡面裝飾</figcaption></figure>
+<figure><img src="/images/posts/tehran-shrine-mirrors.webp" srcset="/images/posts/tehran-shrine-mirrors-800.webp 800w, /images/posts/tehran-shrine-mirrors.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="聖陵內部滿是鏡面馬賽克的天花板" width="1200" height="1600" loading="lazy"><figcaption>聖陵內部的鏡面裝飾</figcaption></figure>
 
 4. **古列斯坦宮**：評價偏普通，我們只在門口拍照，重點是旁邊的**德黑蘭大市集**，好吃又好買。
 5. **薩阿德阿巴德宮殿群**：前皇室宮殿，館館分開收費，距離遠又塞車，時間不夠可以跳過。
 
-<figure><img src="/images/posts/tehran-bazaar-spices.webp" alt="德黑蘭市集攤位上堆滿香料和乾貨" width="1200" height="1600" loading="lazy"><figcaption>德黑蘭大市集</figcaption></figure>
+<figure><img src="/images/posts/tehran-bazaar-spices.webp" srcset="/images/posts/tehran-bazaar-spices-800.webp 800w, /images/posts/tehran-bazaar-spices.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="德黑蘭市集攤位上堆滿香料和乾貨" width="1200" height="1600" loading="lazy"><figcaption>德黑蘭大市集</figcaption></figure>
 
 ## 跨城：叫車比巴士划算
 
@@ -60,7 +60,7 @@ faq:
 - **服裝**：頭巾不小心滑落，附近的阿公阿嬤會立刻提醒，態度不會讓人不舒服。
 - 進聖陵時我們很拘謹，但志工超級熱情，強調非常歡迎不同信仰的人來了解，還一路被要求合照。
 
-<figure><img src="/images/posts/qom-shrine-interior.webp" alt="庫姆聖陵內部的華麗裝飾" width="1200" height="1600" loading="lazy"><figcaption>庫姆的聖陵</figcaption></figure>
+<figure><img src="/images/posts/qom-shrine-interior.webp" srcset="/images/posts/qom-shrine-interior-800.webp 800w, /images/posts/qom-shrine-interior.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="庫姆聖陵內部的華麗裝飾" width="1200" height="1600" loading="lazy"><figcaption>庫姆的聖陵</figcaption></figure>
 
 ## 卡尚：金色古城和玫瑰
 

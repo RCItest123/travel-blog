@@ -50,7 +50,7 @@ faq:
 
 機票參考：我是從巴拿馬飛荷蘭，不具參考性；我媽台北－阿姆斯特丹來回台幣 25,030（配合郵輪日期，不是最低價）。時間充裕的話，建議早點飛去玩，阿姆斯特丹很美。
 
-<figure><img src="/images/posts/cruise-friends-port.webp" alt="涵和旅伴們在港口邊舉手歡呼，背後是郵輪" width="1108" height="1476" loading="lazy"><figcaption>我和郵輪旅伴們</figcaption></figure>
+<figure><img src="/images/posts/cruise-friends-port.webp" srcset="/images/posts/cruise-friends-port-800.webp 800w, /images/posts/cruise-friends-port.webp 1108w" sizes="(max-width: 820px) 100vw, 760px" alt="涵和旅伴們在港口邊舉手歡呼，背後是郵輪" width="1108" height="1476" loading="lazy"><figcaption>我和郵輪旅伴們</figcaption></figure>
 
 ## 郵輪和背包客旅行比較
 

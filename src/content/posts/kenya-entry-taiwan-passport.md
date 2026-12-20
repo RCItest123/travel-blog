@@ -35,7 +35,7 @@ faq:
 
 輪到我時，另一位男移民官多看了兩眼，看到護照封面的「Taiwan」嚇到，趕快叫我妹把護照拿回來，不好意思地說：「呃，我剛剛蓋錯了，我不能在你們的護照上蓋章。」然後在我妹的入境章上**畫了一個大叉叉**，把入境章改蓋在紙上，才放我們通關。
 
-<figure><img src="/images/posts/kenya-elephant-car-han.webp" alt="涵在車裡看窗外的大象" width="1200" height="1600" loading="lazy"><figcaption>肯亞看動物</figcaption></figure>
+<figure><img src="/images/posts/kenya-elephant-car-han.webp" srcset="/images/posts/kenya-elephant-car-han-800.webp 800w, /images/posts/kenya-elephant-car-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在車裡看窗外的大象" width="1200" height="1600" loading="lazy"><figcaption>肯亞看動物</figcaption></figure>
 
 ## 不去肯亞，還能去哪看動物？
 
@@ -49,7 +49,7 @@ faq:
 - **土耳其飛巴黎**：地勤一直指著封面的「China」，逼我拿出申根簽證。我指著內頁的 TWN 代碼、翻出申根免簽的官方名單給他看，他還是不信，查了一小時才放行。結果出境海關又問一次，我差點趕不上飛機。入境巴黎反而一個字都沒問。
 - 墨西哥、玻利維亞、印度的海關，埃及、肯亞、巴拿馬的航空公司也問過。我每次都拿地圖出來教學。
 
-<figure><img src="/images/posts/taiwan-passports-old-new.webp" alt="手上拿著兩本新舊版台灣護照" width="1200" height="1600" loading="lazy"><figcaption>舊版和新版護照</figcaption></figure>
+<figure><img src="/images/posts/taiwan-passports-old-new.webp" srcset="/images/posts/taiwan-passports-old-new-800.webp 800w, /images/posts/taiwan-passports-old-new.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="手上拿著兩本新舊版台灣護照" width="1200" height="1600" loading="lazy"><figcaption>舊版和新版護照</figcaption></figure>
 
 **2023 年換新版護照後**，大部分時候指著封面的 Taiwan 解釋一下就懂。但在非洲有時相反，一帶一路的國家看到 China 反而好過，我妹的舊版護照更方便。
 

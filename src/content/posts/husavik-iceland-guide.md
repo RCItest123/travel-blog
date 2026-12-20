@@ -36,7 +36,7 @@ faq:
 3. **Húsavík Park 和步道**：從市區就能出發，有花、有溪、有鴨子，走到底還有寧靜的湖，高處可以遠眺整個港口。
 4. **GeoSea 溫泉**：這次跳過藍湖，來泡 GeoSea。成人票約台幣 1600，67 歲以上約台幣 1300（2025 年 7 月）。邊泡邊看無敵海景、遠山、小鎮和海鳥。
 
-<figure><img src="/images/posts/husavik-jaja-dingdong.webp" alt="Jaja Ding Dong 咖啡館牆上掛著電影海報" width="1144" height="1600" loading="lazy"><figcaption>電影裡的 Jaja Ding Dong</figcaption></figure>
+<figure><img src="/images/posts/husavik-jaja-dingdong.webp" srcset="/images/posts/husavik-jaja-dingdong-800.webp 800w, /images/posts/husavik-jaja-dingdong.webp 1144w" sizes="(max-width: 820px) 100vw, 760px" alt="Jaja Ding Dong 咖啡館牆上掛著電影海報" width="1144" height="1600" loading="lazy"><figcaption>電影裡的 Jaja Ding Dong</figcaption></figure>
 
 時間夠的話，鯨魚博物館和出海賞鯨也很推薦，這裡是冰島賞鯨名點之一，我們這次把時間留給泡湯和散步。
 

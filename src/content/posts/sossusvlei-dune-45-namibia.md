@@ -29,7 +29,7 @@ faq:
 
 正中午車外溫度高達 **40 度**，我們下車 5 分鐘整個人都要融化。穿涼鞋踩在沙上像糖炒栗子，燙到跳起來，趕快回車上換靴子。
 
-<figure><img src="/images/posts/sossusvlei-dune-ridge.webp" alt="涵走在沙丘稜線上，身後是一串腳印" width="1200" height="1600" loading="lazy"><figcaption>沙丘稜線</figcaption></figure>
+<figure><img src="/images/posts/sossusvlei-dune-ridge.webp" srcset="/images/posts/sossusvlei-dune-ridge-800.webp 800w, /images/posts/sossusvlei-dune-ridge.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵走在沙丘稜線上，身後是一串腳印" width="1200" height="1600" loading="lazy"><figcaption>沙丘稜線</figcaption></figure>
 
 ## 開車前：胎壓要先降
 
@@ -51,11 +51,11 @@ faq:
 - 但**完全包場**，可以拍到零腳印的沙丘
 - 不用跟日出日落的一堆人搶拍，愛拍多久就拍多久
 
-<figure><img src="/images/posts/dune-45-han.webp" alt="涵穿白色洋裝站在 45 號沙丘前" width="1200" height="1600" loading="lazy"><figcaption>42 度高溫下拍網美照</figcaption></figure>
+<figure><img src="/images/posts/dune-45-han.webp" srcset="/images/posts/dune-45-han-800.webp 800w, /images/posts/dune-45-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿白色洋裝站在 45 號沙丘前" width="1200" height="1600" loading="lazy"><figcaption>42 度高溫下拍網美照</figcaption></figure>
 
 <figure><img src="/images/posts/dune-45-tree.webp" alt="45 號沙丘和前面的一棵樹" width="768" height="1024" loading="lazy"><figcaption>45 號沙丘</figcaption></figure>
 
-<figure><img src="/images/posts/dune-45-smile-han.webp" alt="涵在沙丘前笑著回頭" width="1200" height="1600" loading="lazy"><figcaption>只要夠耐熱</figcaption></figure>
+<figure><img src="/images/posts/dune-45-smile-han.webp" srcset="/images/posts/dune-45-smile-han-800.webp 800w, /images/posts/dune-45-smile-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵在沙丘前笑著回頭" width="1200" height="1600" loading="lazy"><figcaption>只要夠耐熱</figcaption></figure>
 
 ## 納米比亞什麼都貴
 

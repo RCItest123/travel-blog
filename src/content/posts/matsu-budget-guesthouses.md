@@ -37,14 +37,14 @@ faq:
 - **心得**：裝潢比較舊，但很乾淨，冷氣很涼。
 - **位置**：在最熱鬧的塘岐村，走路就到海邊、7-11 和餐廳，晚上可以走去海邊碰運氣看藍眼淚。
 
-<figure><img src="/images/posts/beigan-beach-han.webp" alt="涵站在北竿的海灘上" width="1201" height="1600" loading="lazy"><figcaption>北竿的海邊</figcaption></figure>
+<figure><img src="/images/posts/beigan-beach-han.webp" srcset="/images/posts/beigan-beach-han-800.webp 800w, /images/posts/beigan-beach-han.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在北竿的海灘上" width="1201" height="1600" loading="lazy"><figcaption>北竿的海邊</figcaption></figure>
 
 ## 東莒：台北人民宿
 
 - **雙人房**：1450 元
 - **心得**：一樣乾淨、冷氣涼。是海景套房，出門就能玩水，走路就到碼頭，晚上也能走去碰運氣看藍眼淚。
 
-<figure><img src="/images/posts/matsu-guesthouse-room.webp" alt="民宿雙人房，有兩張床和梳妝台" width="1200" height="1600" loading="lazy"><figcaption>東莒民宿的房間</figcaption></figure>
+<figure><img src="/images/posts/matsu-guesthouse-room.webp" srcset="/images/posts/matsu-guesthouse-room-800.webp 800w, /images/posts/matsu-guesthouse-room.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="民宿雙人房，有兩張床和梳妝台" width="1200" height="1600" loading="lazy"><figcaption>東莒民宿的房間</figcaption></figure>
 
 ## 租機車
 
@@ -60,6 +60,6 @@ faq:
 
 為了把時間利用到最大，加上想碰運氣看藍眼淚。這趟風浪偏大，最後只看到幾點不明顯的，但東莒晚上完全沒有光害的星空真的超美。
 
-<figure><img src="/images/posts/dongquan-lighthouse-night.webp" alt="東犬燈塔在滿天星空下打出光束" width="1200" height="1600" loading="lazy"><figcaption>東莒的夜空</figcaption></figure>
+<figure><img src="/images/posts/dongquan-lighthouse-night.webp" srcset="/images/posts/dongquan-lighthouse-night-800.webp 800w, /images/posts/dongquan-lighthouse-night.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="東犬燈塔在滿天星空下打出光束" width="1200" height="1600" loading="lazy"><figcaption>東莒的夜空</figcaption></figure>
 
 行程看 [馬祖 3 天 4 夜跳 5 島](/posts/matsu-3-days-5-islands/) 和 [東莒、西莒行程推薦](/posts/dongju-xiju-matsu-guide/)。

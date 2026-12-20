@@ -60,7 +60,7 @@ faq:
 
 下山碎石坡容易摔，我們也摔了好幾次。也可以走比較安全的柏油路，但時間要加倍。登山口有車輛管制，只有電動車能上去；也可以租電動摩托車或電輔車（約台幣 1,500），但老實說不如直接跟團。
 
-<figure><img src="/images/posts/big-almaty-lake-han.webp" alt="涵背著背包站在大阿拉木圖湖邊，身後是雪山和藍綠色的湖水" width="1108" height="1476" loading="lazy"><figcaption>爬到湖邊時太陽剛好出來</figcaption></figure>
+<figure><img src="/images/posts/big-almaty-lake-han.webp" srcset="/images/posts/big-almaty-lake-han-800.webp 800w, /images/posts/big-almaty-lake-han.webp 1108w" sizes="(max-width: 820px) 100vw, 760px" alt="涵背著背包站在大阿拉木圖湖邊，身後是雪山和藍綠色的湖水" width="1108" height="1476" loading="lazy"><figcaption>爬到湖邊時太陽剛好出來</figcaption></figure>
 
 我們出發前看天氣預報是多雲時晴，前一晚還下了點雪。一到登山口整片白茫茫，氣溫零下，冷到發抖。沒想到爬到湖邊時太陽露臉，讓我們狂拍了一小時，運氣真的太好。
 
@@ -74,7 +74,7 @@ faq:
 - **湖邊管制**：湖的馬路側有管制、不能逗留，再往上走一點就可以。
 - **隱藏景點**：湖邊蘇聯時期遺跡旁有條陡上的小路，爬到頂有露營區和盪鞦韆。
 
-<figure><img src="/images/posts/big-almaty-lake-swing.webp" alt="湖邊山頂上的木製盪鞦韆，背景是雪山和湖" width="900" height="1600" loading="lazy"><figcaption>山頂的盪鞦韆</figcaption></figure>
+<figure><img src="/images/posts/big-almaty-lake-swing.webp" srcset="/images/posts/big-almaty-lake-swing-800.webp 800w, /images/posts/big-almaty-lake-swing.webp 900w" sizes="(max-width: 820px) 100vw, 760px" alt="湖邊山頂上的木製盪鞦韆，背景是雪山和湖" width="900" height="1600" loading="lazy"><figcaption>山頂的盪鞦韆</figcaption></figure>
 
 ## 下山後去泡溫泉步道
 

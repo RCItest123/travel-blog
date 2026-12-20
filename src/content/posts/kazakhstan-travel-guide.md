@@ -53,7 +53,7 @@ faq:
 
 > 簽證政策常變，最準確的資訊請問幫你辦邀請函的旅行社。
 
-<figure><img src="/images/posts/almaty-lake-backpack-han.webp" alt="涵背著背包站在阿拉木圖山區的藍綠色湖邊" width="1094" height="1367" loading="lazy"><figcaption>阿拉木圖郊外的高山湖</figcaption></figure>
+<figure><img src="/images/posts/almaty-lake-backpack-han.webp" srcset="/images/posts/almaty-lake-backpack-han-800.webp 800w, /images/posts/almaty-lake-backpack-han.webp 1094w" sizes="(max-width: 820px) 100vw, 760px" alt="涵背著背包站在阿拉木圖山區的藍綠色湖邊" width="1094" height="1367" loading="lazy"><figcaption>阿拉木圖郊外的高山湖</figcaption></figure>
 
 ## 必去：兩湖一峽谷
 
@@ -64,13 +64,13 @@ faq:
 - 預算高的人可以包車、睡高級旅館，大約 400～500 美元。
 - **不要選單日遊**：這條路線車程非常遠，單日遊幾乎都在拉車。
 
-<figure><img src="/images/posts/charyn-canyon-han.webp" alt="涵站在恰倫峽谷的紅色岩壁邊" width="1600" height="1600" loading="lazy"><figcaption>恰倫峽谷</figcaption></figure>
+<figure><img src="/images/posts/charyn-canyon-han.webp" srcset="/images/posts/charyn-canyon-han-800.webp 800w, /images/posts/charyn-canyon-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在恰倫峽谷的紅色岩壁邊" width="1600" height="1600" loading="lazy"><figcaption>恰倫峽谷</figcaption></figure>
 
 ### 穿傳統服飾和老鷹拍照在哪裡？
 
 就在 **Kolsay 湖**景區入口，一到就會看到。這完全是擺拍，攝影師會瘋狂按快門，老鷹本人超級重，沒做好表情管理的話，回家會看到一堆崩潰照。
 
-<figure><img src="/images/posts/kolsay-eagle-photo-han.webp" alt="涵穿著哈薩克傳統服飾、手上站著一隻老鷹" width="1197" height="1600" loading="lazy"><figcaption>Kolsay 湖的老鷹擺拍</figcaption></figure>
+<figure><img src="/images/posts/kolsay-eagle-photo-han.webp" srcset="/images/posts/kolsay-eagle-photo-han-800.webp 800w, /images/posts/kolsay-eagle-photo-han.webp 1197w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著哈薩克傳統服飾、手上站著一隻老鷹" width="1197" height="1600" loading="lazy"><figcaption>Kolsay 湖的老鷹擺拍</figcaption></figure>
 
 ## 大阿拉木圖湖怎麼去
 

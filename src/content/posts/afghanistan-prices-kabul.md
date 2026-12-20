@@ -30,7 +30,7 @@ faq:
 
 比較敏感的主題寫在 [阿富汗旅遊注意事項](/posts/afghanistan-travel-tips/) 和 [阿富汗女生對我說的話](/posts/afghanistan-women-story/)，這篇先聊無傷大雅的：**物價**。
 
-<figure><img src="/images/posts/kabul-night-market-han.webp" alt="涵站在喀布爾夜晚的路邊攤前" width="1108" height="1477" loading="lazy"><figcaption>喀布爾的夜市</figcaption></figure>
+<figure><img src="/images/posts/kabul-night-market-han.webp" srcset="/images/posts/kabul-night-market-han-800.webp 800w, /images/posts/kabul-night-market-han.webp 1108w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在喀布爾夜晚的路邊攤前" width="1108" height="1477" loading="lazy"><figcaption>喀布爾的夜市</figcaption></figure>
 
 ## 比伊朗貴一點
 
@@ -50,17 +50,17 @@ faq:
 | 路邊攤炸薯球 | 10 | 5 |
 | 95 汽油一公升 | 68 | 32 |
 
-<figure><img src="/images/posts/kabul-pilaf-kebab.webp" alt="桌上的阿富汗抓飯、烤串和烤餅" width="1200" height="1600" loading="lazy"><figcaption>抓飯、烤串和大烤餅</figcaption></figure>
+<figure><img src="/images/posts/kabul-pilaf-kebab.webp" srcset="/images/posts/kabul-pilaf-kebab-800.webp 800w, /images/posts/kabul-pilaf-kebab.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="桌上的阿富汗抓飯、烤串和烤餅" width="1200" height="1600" loading="lazy"><figcaption>抓飯、烤串和大烤餅</figcaption></figure>
 
-<figure><img src="/images/posts/kabul-fruit-stall.webp" alt="路邊果汁攤堆滿柳橙和石榴" width="1200" height="1600" loading="lazy"><figcaption>路邊現打果汁</figcaption></figure>
+<figure><img src="/images/posts/kabul-fruit-stall.webp" srcset="/images/posts/kabul-fruit-stall-800.webp 800w, /images/posts/kabul-fruit-stall.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="路邊果汁攤堆滿柳橙和石榴" width="1200" height="1600" loading="lazy"><figcaption>路邊現打果汁</figcaption></figure>
 
-<figure><img src="/images/posts/kabul-night-street-food.webp" alt="夜晚路邊攤和圍著吃東西的人" width="956" height="1304" loading="lazy"><figcaption>晚上的路邊攤</figcaption></figure>
+<figure><img src="/images/posts/kabul-night-street-food.webp" srcset="/images/posts/kabul-night-street-food-800.webp 800w, /images/posts/kabul-night-street-food.webp 956w" sizes="(max-width: 820px) 100vw, 760px" alt="夜晚路邊攤和圍著吃東西的人" width="956" height="1304" loading="lazy"><figcaption>晚上的路邊攤</figcaption></figure>
 
 ## 油價跟台灣差不多
 
 阿富汗雖然產石油和天然氣，但沒有煉油技術，原油賣出去後還是得向其他國家買精煉好的汽油和柴油，所以油價跟台灣差不多。
 
-<figure><img src="/images/posts/kabul-fuel-prices.webp" alt="加油站的油價看板" width="1385" height="1600" loading="lazy"><figcaption>加油站的價目表</figcaption></figure>
+<figure><img src="/images/posts/kabul-fuel-prices.webp" srcset="/images/posts/kabul-fuel-prices-800.webp 800w, /images/posts/kabul-fuel-prices.webp 1385w" sizes="(max-width: 820px) 100vw, 760px" alt="加油站的油價看板" width="1385" height="1600" loading="lazy"><figcaption>加油站的價目表</figcaption></figure>
 
 是不是和大家原本想像的不太一樣？
 

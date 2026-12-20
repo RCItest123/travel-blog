@@ -27,7 +27,7 @@ faq:
 
 > 以下是我 2026 年初的經驗。
 
-<figure><img src="/images/posts/europe-supermarket-wine.webp" alt="超市一整排紅白酒" width="1080" height="1440" loading="lazy"><figcaption>南歐超市的酒架</figcaption></figure>
+<figure><img src="/images/posts/europe-supermarket-wine.webp" srcset="/images/posts/europe-supermarket-wine-800.webp 800w, /images/posts/europe-supermarket-wine.webp 1080w" sizes="(max-width: 820px) 100vw, 760px" alt="超市一整排紅白酒" width="1080" height="1440" loading="lazy"><figcaption>南歐超市的酒架</figcaption></figure>
 
 ## 第一名：紅白酒
 

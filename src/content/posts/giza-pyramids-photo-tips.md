@@ -26,7 +26,7 @@ faq:
 
 這次去金字塔旅拍，本來還想拍三個景點、換兩套衣服，結果完全是我想太多。現場有不少限制，分享給大家。
 
-<figure><img src="/images/posts/giza-pyramids-photo-han.webp" alt="涵披著絲巾站在吉薩金字塔前" width="1600" height="1109" loading="lazy"><figcaption>挑一套最美的穿進去就好</figcaption></figure>
+<figure><img src="/images/posts/giza-pyramids-photo-han.webp" srcset="/images/posts/giza-pyramids-photo-han-800.webp 800w, /images/posts/giza-pyramids-photo-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵披著絲巾站在吉薩金字塔前" width="1600" height="1109" loading="lazy"><figcaption>挑一套最美的穿進去就好</figcaption></figure>
 
 ## 1. 衣服準備
 

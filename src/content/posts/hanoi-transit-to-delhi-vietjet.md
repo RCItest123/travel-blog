@@ -42,7 +42,7 @@ faq:
 
 整個流程超順。我出發前一週才買票，**單程四千多**，提早買應該更便宜。
 
-<figure><img src="/images/posts/hanoi-transit-backpack-han.webp" alt="涵背著大背包在機場" width="1200" height="1600" loading="lazy"><figcaption>這趟只帶一個背包</figcaption></figure>
+<figure><img src="/images/posts/hanoi-transit-backpack-han.webp" srcset="/images/posts/hanoi-transit-backpack-han-800.webp 800w, /images/posts/hanoi-transit-backpack-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵背著大背包在機場" width="1200" height="1600" loading="lazy"><figcaption>這趟只帶一個背包</figcaption></figure>
 
 ## 提醒
 

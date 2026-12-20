@@ -31,7 +31,7 @@ faq:
 
 > 以下是 2025 年 9 月的價格。
 
-<figure><img src="/images/posts/mersa-matruh-han.webp" alt="涵站在岩石上望著湛藍的地中海" width="994" height="1233" loading="lazy"><figcaption>照片零修圖，現場更藍</figcaption></figure>
+<figure><img src="/images/posts/mersa-matruh-han.webp" srcset="/images/posts/mersa-matruh-han-800.webp 800w, /images/posts/mersa-matruh-han.webp 994w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在岩石上望著湛藍的地中海" width="994" height="1233" loading="lazy"><figcaption>照片零修圖，現場更藍</figcaption></figure>
 
 ## 一日遊景點
 

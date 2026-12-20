@@ -45,7 +45,7 @@ faq:
 
 **理賠**：那支手機買不到兩萬、用了一年，當時的旅平險用新機價打七折折舊，賠了兩萬多。但我寧願不要被偷，因為那趟的照片完全沒備份。
 
-<figure><img src="/images/posts/jerusalem-western-wall-han.webp" alt="涵晚上站在耶路撒冷哭牆廣場" width="1200" height="1600" loading="lazy"><figcaption>那趟以色列只剩幾張傳給我妹的照片</figcaption></figure>
+<figure><img src="/images/posts/jerusalem-western-wall-han.webp" srcset="/images/posts/jerusalem-western-wall-han-800.webp 800w, /images/posts/jerusalem-western-wall-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵晚上站在耶路撒冷哭牆廣場" width="1200" height="1600" loading="lazy"><figcaption>那趟以色列只剩幾張傳給我妹的照片</figcaption></figure>
 
 ## 之後養成的習慣
 

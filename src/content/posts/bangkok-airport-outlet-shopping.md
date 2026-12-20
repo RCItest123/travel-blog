@@ -28,7 +28,7 @@ faq:
 
 搭機前一晚我們住在 BKK 機場附近，搜尋周邊大賣場，發現附近有一個大型 Outlet，想說去吃飯走走，總比關在飯店好。
 
-<figure><img src="/images/posts/bangkok-outlet-han.webp" alt="涵提著購物袋站在 Outlet 裡" width="1199" height="1600" loading="lazy"><figcaption>原本只想逛 2 小時</figcaption></figure>
+<figure><img src="/images/posts/bangkok-outlet-han.webp" srcset="/images/posts/bangkok-outlet-han-800.webp 800w, /images/posts/bangkok-outlet-han.webp 1199w" sizes="(max-width: 820px) 100vw, 760px" alt="涵提著購物袋站在 Outlet 裡" width="1199" height="1600" loading="lazy"><figcaption>原本只想逛 2 小時</figcaption></figure>
 
 原本計畫：逛 2 小時 → 去按摩 → 搭飛機。結果一逛直接 **5 小時** 😂 害我最後根本沒按到摩。
 

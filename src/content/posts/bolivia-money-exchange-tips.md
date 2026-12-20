@@ -71,6 +71,6 @@ faq:
 
 提醒：玻幣在其他國家很難換，行程最後記得控制好餘額。
 
-<figure><img src="/images/posts/la-paz-witches-market.webp" alt="拉巴斯女巫市集的攤位，掛滿紀念品" width="1200" height="1600" loading="lazy"><figcaption>拉巴斯的女巫市集一帶</figcaption></figure>
+<figure><img src="/images/posts/la-paz-witches-market.webp" srcset="/images/posts/la-paz-witches-market-800.webp 800w, /images/posts/la-paz-witches-market.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="拉巴斯女巫市集的攤位，掛滿紀念品" width="1200" height="1600" loading="lazy"><figcaption>拉巴斯的女巫市集一帶</figcaption></figure>
 
 玻利維亞的行程可以看 [拉巴斯城市導覽](/posts/la-paz-red-cap-walking-tour/)、[亞馬遜雨林三日遊](/posts/bolivia-amazon-rurrenabaque-tour/)。

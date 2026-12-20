@@ -42,7 +42,7 @@ Google 地圖上有兩班公車能到眾神瀑布，班次少但時間剛好。
 
 ⚠️ **自己搭公車去，回程一定要早點去排隊。**
 
-<figure><img src="/images/posts/godafoss-han.webp" alt="涵站在眾神瀑布旁" width="1264" height="1600" loading="lazy"><figcaption>眾神瀑布</figcaption></figure>
+<figure><img src="/images/posts/godafoss-han.webp" srcset="/images/posts/godafoss-han-800.webp 800w, /images/posts/godafoss-han.webp 1264w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在眾神瀑布旁" width="1264" height="1600" loading="lazy"><figcaption>眾神瀑布</figcaption></figure>
 
 ## 阿克雷里市區
 

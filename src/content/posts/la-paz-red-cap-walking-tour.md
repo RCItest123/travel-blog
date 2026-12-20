@@ -34,7 +34,7 @@ faq:
 
 他不講「這是 18 世紀建的教堂」那種無聊說明，而是用故事、八卦、都市傳說，甚至黑歷史，把整個拉巴斯講到大家嘖嘖稱奇。以下是我印象最深的幾個。
 
-<figure><img src="/images/posts/la-paz-mural-face.webp" alt="拉巴斯巷弄裡的大型人像壁畫" width="1201" height="1600" loading="lazy"><figcaption>拉巴斯街頭的壁畫</figcaption></figure>
+<figure><img src="/images/posts/la-paz-mural-face.webp" srcset="/images/posts/la-paz-mural-face-800.webp 800w, /images/posts/la-paz-mural-face.webp 1201w" sizes="(max-width: 820px) 100vw, 760px" alt="拉巴斯巷弄裡的大型人像壁畫" width="1201" height="1600" loading="lazy"><figcaption>拉巴斯街頭的壁畫</figcaption></figure>
 
 ## 那不是流浪漢，是薩滿
 
