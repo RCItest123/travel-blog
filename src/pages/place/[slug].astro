@@ -65,7 +65,7 @@ const jsonld = [{
     <div class="tldr hub-points"><h2>{c.name}旅遊重點</h2><ul>{points.map((p) => <li><a href={p.href}>{p.text}</a></li>)}</ul></div>
   )}
   {sections.length > 1 && <nav class="place-chips" aria-label="主題">{sections.map((s) => <a href={`#${s.id}`}>{s.h}<small>{s.posts.length}</small></a>)}</nav>}
-  {KKDAY_DEST[c.name] && <a class="kk-box" href={KKDAY_DEST[c.name]} rel="sponsored noopener" target="_blank"><b>要去{c.name}玩？</b><span>在 KKday 找{c.name}的行程、門票和交通票券</span><small>分潤連結，不會增加你的花費</small></a>}
+  {KKDAY_DEST[c.name] && <a class="kk-box" href={KKDAY_DEST[c.name]} rel="sponsored noopener" target="_blank"><b>要去{c.name}玩？</b><span>在 KKday 找{c.name}的行程、門票和交通票券</span></a>}
   {sections.map((s) => (
     <section class="hub-sec" id={s.id}>
       {sections.length > 1 && <h2>{s.h}</h2>}

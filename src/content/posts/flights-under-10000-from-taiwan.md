@@ -52,7 +52,7 @@ faq:
 
 日本、韓國、泰國、越南、菲律賓、印尼、新加坡、馬來西亞，再加上香港和上海，一萬以內的選擇很多。
 
-機票買好之後，當地行程和票券可以在 KKday 找：<a href="https://www.kkday.com/zh-tw/destination/jp-japan?cid=23781" rel="sponsored noopener" target="_blank">日本</a>、<a href="https://www.kkday.com/zh-tw/destination/kr-south-korea?cid=23781" rel="sponsored noopener" target="_blank">韓國</a>、<a href="https://www.kkday.com/zh-tw/destination/th-thailand?cid=23781" rel="sponsored noopener" target="_blank">泰國</a>、<a href="https://www.kkday.com/zh-tw/destination/vn-vietnam?cid=23781" rel="sponsored noopener" target="_blank">越南</a>（分潤連結）。
+機票買好之後，當地行程和票券可以在 KKday 找：<a href="https://www.kkday.com/zh-tw/destination/jp-japan?cid=23781" rel="sponsored noopener" target="_blank">日本</a>、<a href="https://www.kkday.com/zh-tw/destination/kr-south-korea?cid=23781" rel="sponsored noopener" target="_blank">韓國</a>、<a href="https://www.kkday.com/zh-tw/destination/th-thailand?cid=23781" rel="sponsored noopener" target="_blank">泰國</a>、<a href="https://www.kkday.com/zh-tw/destination/vn-vietnam?cid=23781" rel="sponsored noopener" target="_blank">越南</a>。
 
 ## 最便宜的票都有但書
 
@@ -64,8 +64,8 @@ faq:
 
 我之前飛印度，單程只花台幣 4,800（現在應該會貴一些）。想抓到這種價錢，我的習慣是：
 
-- **日期不要先定**，打開比價網（我常用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>，分潤連結）看整個月哪天最便宜。
-- **去韓國想要含托運行李**的，可以看 <a href="https://www.kkday.com/zh-tw/product/138818?cid=23781" rel="sponsored noopener" target="_blank">KKday 韓國機票</a>：桃園、台中、高雄出發，含托運行李（分潤連結）。這種票通常不能退改，買之前看清楚條款。
+- **日期不要先定**，打開比價網（我常用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>）看整個月哪天最便宜。
+- **去韓國想要含托運行李**的，可以看 <a href="https://www.kkday.com/zh-tw/product/138818?cid=23781" rel="sponsored noopener" target="_blank">KKday 韓國機票</a>：桃園、台中、高雄出發，含托運行李。這種票通常不能退改，買之前看清楚條款。
 - **練到只帶手提行李**，廉航的便宜才是真的便宜。
 
 完整的找機票流程看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)，過年怎麼買看 [過年出國機票太貴怎麼辦](/posts/lunar-new-year-cheap-flights/)。

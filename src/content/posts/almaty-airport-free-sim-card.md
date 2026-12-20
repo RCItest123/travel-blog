@@ -53,7 +53,7 @@ faq:
 
 - 免費卡那家電信，我覺得郊區訊號普通
 - 聽說市區門市辦最便宜，但要特地跑一趟
-- 整趟下來，**網路買的 eSIM 山區訊號最好**。出發前可以先在 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a> 比價（分潤連結）
+- 整趟下來，**網路買的 eSIM 山區訊號最好**。出發前可以先在 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a> 比價
 
 阿拉木圖可以直接用 inDrive 叫車，提前註冊好，我一路都沒受影響。
 

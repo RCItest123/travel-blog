@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Sidebar from '../../components/Sidebar.astro';
-import { SITE, COUNTRIES, TOPICS , KKDAY_DEST } from '../../site.config';
+import { SITE, COUNTRIES, TOPICS , KKDAY_DEST, AFFILIATES } from '../../site.config';
 import { livePosts, related, fmt, u, postCountries, type Post } from '../../lib';
 
 
@@ -16,6 +16,7 @@ const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const rel = related(post, all);
 const pc = postCountries(post);
+const SKYSCANNER = AFFILIATES.find((a) => a.name === 'Skyscanner')?.url ?? 'https://skyscanner.pxf.io/m477ND';
 const kk = pc.filter((c) => KKDAY_DEST[c.name]);
 const cName = COUNTRIES[d.country] ?? d.country;
 const url = new URL(Astro.url.pathname, Astro.site).href;
@@ -58,12 +59,14 @@ if (d.faq.length) jsonld.push({
       {d.topics.length > 0 && <div class="topics-inline">{d.topics.map((t) => <a class="kicker" href={u(`/topic/${t}/`)}>{TOPICS[t]?.name ?? t}</a>)}</div>}
       <h1>{d.title}</h1>
       <div class="byline"><img src={u(SITE.avatar)} alt="" width="40" height="40" /><span>{SITE.authorFull}，親自走過</span><span>{d.updated ? `更新於 ${fmt(d.updated)}` : fmt(d.date)}</span><span>約 {Math.max(1, Math.round(words / 500))} 分鐘讀完</span></div>
-      {(d.affiliate || kk.length > 0) && <p class="disc">本文含聯盟行銷連結，透過連結購買我會獲得少量分潤，不影響你的價格。文中價格為查價當日含稅總價。</p>}
       {d.summary.length > 0 && <div class="tldr"><h2>30 秒懶人包</h2><ul>{d.summary.map((s) => <li>{s}</li>)}</ul></div>}
       {toc.length > 2 && <nav class="toc" aria-label="文章目錄"><b>這篇會講到</b><ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}
       <div class="body"><Content /></div>
       {d.faq.length > 0 && <section class="body faq"><h2 id="faq">常見問題</h2>{d.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>}
-      {kk.map((c) => <a class="kk-box" href={KKDAY_DEST[c.name]} rel="sponsored noopener" target="_blank"><b>要去{c.name}玩？</b><span>在 KKday 找{c.name}的行程、門票和交通票券</span><small>分潤連結，不會增加你的花費</small></a>)}
+      <div class="kk-row">
+        {kk.map((c) => <a class="kk-box" href={KKDAY_DEST[c.name]} rel="sponsored noopener" target="_blank"><b>要去{c.name}玩？</b><span>在 KKday 找{c.name}的行程、門票和交通票券</span></a>)}
+        <a class="kk-box" href={SKYSCANNER} rel="sponsored noopener" target="_blank"><b>機票比價</b><span>用 Skyscanner 找最便宜的日期和航班</span></a>
+      </div>
       <div class="author"><img src={u(SITE.avatar)} alt="流浪涵" width="88" height="88" loading="lazy" /><div><b>{SITE.authorFull}</b><p>{SITE.authorIntro}</p><p><a href={SITE.facebook} rel="noopener">追蹤粉專</a>・<a href={SITE.instagram} rel="noopener">Instagram</a></p></div></div>
     </article>
     <div><div class="sticky"><Sidebar posts={rel} title="延伸閱讀" /></div></div>

@@ -49,7 +49,7 @@ faq:
 
 2025 年過年，我妹突然說要一起出去玩，但我們兩個都有拖延症，拖到很晚才買機票，熱門地方全都貴到下不了手。
 
-我本來就是世界各地都想去，所以常常在 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>（分潤連結）設定「台北出發、任意目的地」搜尋，**價錢便宜的地方，就是我想去的地方**。我妹提議去非洲，因為那邊機票沒有因為過年漲很多。
+我本來就是世界各地都想去，所以常常在 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>設定「台北出發、任意目的地」搜尋，**價錢便宜的地方，就是我想去的地方**。我妹提議去非洲，因為那邊機票沒有因為過年漲很多。
 
 但非洲這麼多國家，要從哪裡開始？
 

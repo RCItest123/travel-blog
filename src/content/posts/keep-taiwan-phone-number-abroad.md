@@ -50,6 +50,6 @@ faq:
 
 ## 出國上網另外處理
 
-門號只負責收簡訊，上網用當地 SIM 卡或 eSIM 比較便宜，出發前可以先在 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a> 買好（分潤連結）。看 [出國網路怎麼買](/posts/travel-sim-esim-prices/) 和 [Visa 信用卡免費換全球 eSIM](/posts/visa-free-global-esim/)。長期旅行的保險看 [長期旅行保險怎麼保](/posts/long-term-travel-insurance-nomad/)。
+門號只負責收簡訊，上網用當地 SIM 卡或 eSIM 比較便宜，出發前可以先在 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a> 買好。看 [出國網路怎麼買](/posts/travel-sim-esim-prices/) 和 [Visa 信用卡免費換全球 eSIM](/posts/visa-free-global-esim/)。長期旅行的保險看 [長期旅行保險怎麼保](/posts/long-term-travel-insurance-nomad/)。
 
 延伸閱讀：[長途旅行遇到生理期怎麼辦](/posts/period-while-traveling-menstrual-disc/)。

@@ -46,7 +46,7 @@ AirHint 是在歐美滿紅的 **免費機票價格預測平台**，用 AI 機器
 
 好多人問我飛印度的機票怎麼買到 4800 的。其實廉航飛印度一直都很便宜，我也沒用什麼特別方法，還是**出發前 2 週**才買的。
 
-我只有用比價平台（我常用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>，分潤連結）看看，挑最便宜的日子。
+我只有用比價平台（我常用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a>）看看，挑最便宜的日子。
 
 > 以下是 2026 年 2 月查的廉航單程價格。
 

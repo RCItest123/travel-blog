@@ -57,6 +57,6 @@ faq:
 2. **待比較久再辦當地 SIM**：通常比較划算。
 3. **外國朋友來台灣**：我固定養一張預付卡，借給來玩的朋友。
 
-我整理在蝦皮的 <a href="https://s.shopee.tw/AUwQSFAKrz" rel="sponsored noopener" target="_blank">eSIM 網卡</a>（分潤連結，不會增加你的花費）。買之前先確認你的手機支援 eSIM。
+我整理在蝦皮的 <a href="https://s.shopee.tw/AUwQSFAKrz" rel="sponsored noopener" target="_blank">eSIM 網卡</a>。買之前先確認你的手機支援 eSIM。
 
-想比較各國的 SIM 卡、eSIM 和 WiFi 分享器，可以看 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>（分潤連結）。手機不支援 eSIM、或好幾個人要一起用網路的，WiFi 分享器比較方便。
+想比較各國的 SIM 卡、eSIM 和 WiFi 分享器，可以看 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>。手機不支援 eSIM、或好幾個人要一起用網路的，WiFi 分享器比較方便。

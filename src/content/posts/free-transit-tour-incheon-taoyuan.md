@@ -33,7 +33,7 @@ faq:
 
 很多人不知道，仁川機場有提供 **免費過境觀光（Free Transit Tour）**，有好幾條特色路線，甚至可以去最近的距離遠眺北韓。
 
-如果不是轉機，是想直接飛韓國，<a href="https://www.kkday.com/zh-tw/product/138818?cid=23781" rel="sponsored noopener" target="_blank">KKday 韓國機票</a> 有桃園、台中、高雄出發含托運行李的方案（分潤連結，通常不能退改）。
+如果不是轉機，是想直接飛韓國，<a href="https://www.kkday.com/zh-tw/product/138818?cid=23781" rel="sponsored noopener" target="_blank">KKday 韓國機票</a> 有桃園、台中、高雄出發含托運行李的方案（通常不能退改）。
 
 韓國自助很方便，自己安排也可以；不想動腦的話，直接預約機場的免費一日遊最省事，人家都幫你排好了。我妹參加過朝鮮非軍事區那條，除了吃飯，一毛不花。
 

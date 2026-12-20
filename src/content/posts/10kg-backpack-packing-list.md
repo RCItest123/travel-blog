@@ -69,7 +69,7 @@ faq:
 
 ## 我整理在蝦皮的旅遊小物
 
-下面是我整理在蝦皮的幾樣，是分潤連結，不會增加你的花費：
+下面是我整理在蝦皮的幾樣：
 
 - <a href="https://s.shopee.tw/1gL1vwOKxO" rel="sponsored noopener" target="_blank">廉航神器頸枕</a>
 - <a href="https://s.shopee.tw/BWE990slz" rel="sponsored noopener" target="_blank">萬用薄紗巾</a>

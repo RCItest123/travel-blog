@@ -55,7 +55,7 @@ faq:
 
 ## 留到網路貴的國家再用
 
-日本、韓國、泰國的 eSIM 本來就很便宜，幾百塊台幣就有吃到飽，拿免費流量去用有點浪費，直接買當地網卡就好，例如 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>（分潤連結）。真正划算的是冷門國家：
+日本、韓國、泰國的 eSIM 本來就很便宜，幾百塊台幣就有吃到飽，拿免費流量去用有點浪費，直接買當地網卡就好，例如 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>。真正划算的是冷門國家：
 
 - **阿富汗**：我買當地網路 3GB 花了 15 美金。照這價錢算，25GB 等於 125 美金
 - **格陵蘭**：1GB 要 30 美金，我之前完全不敢買網路
