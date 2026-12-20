@@ -78,7 +78,7 @@ faq:
 - 以前託運行李箱輪子壞掉，我成功理賠過兩次各 5000；現在主流保險公司大多不賠箱子配件。
 - 前年旅伴保了最高額的旅平險和不便險，在蒙古錢包被偷，我花一整天陪她去警局申請報案證明，最後只賠 1000 元，因為她根本沒看不便險條款。
 
-行李延誤的理賠看 [行李延誤 PIR 與不便險](/posts/delayed-baggage-claim/)。
+行李延誤的理賠看 [行李延誤 PIR 與不便險](/posts/delayed-baggage-claim/)，不便險各項目怎麼挑看 [不便險怎麼挑](/posts/how-to-choose-travel-inconvenience-insurance/)。
 
 ## 總結
 
