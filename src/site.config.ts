@@ -68,7 +68,7 @@ export const TOOLS = [
 // 分潤平台（換成申請到的專屬連結與折扣碼後才會顯示「前往」按鈕）
 // 分潤連結：url 留空的不會顯示。group: book＝訂票平台、gear＝旅遊小物。泡泡按鈕和側欄都讀這裡
 export const AFFILIATES = [
-  { group: 'book', name: 'KKday 韓國機票', code: '桃園、台中、高雄出發，含托運行李', icon: 'plane', url: 'https://www.kkday.com/zh-tw/product/138818?cid=23781' },
+  { group: 'book', name: 'KKday', code: '機票、行程、車票、飯店', icon: 'bed', url: 'https://www.kkday.com/zh-tw?cid=23781' },
   { group: 'book', name: 'Trip.com', code: '買機票、訂飯店、訂車票和行程', icon: 'bed', url: 'https://www.trip.com/t/9dl9T9lobX2' },
   { group: 'book', name: 'Skyscanner', code: '比價找便宜機票', icon: 'plane', url: 'https://skyscanner.pxf.io/m477ND' },
   { group: 'gear', name: 'KKday 網卡、WiFi 機', code: '各國 SIM 卡、eSIM、WiFi 分享器', icon: 'sim', url: 'https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781' },
