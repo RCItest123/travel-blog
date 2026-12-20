@@ -11,7 +11,7 @@ const regions = Object.entries(COUNTRIES).filter(([k]) => REGION_IMAGES[k] || co
 const [first, ...rest] = posts;
 const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.slug) })).filter((f) => f.p);
 ---
-<Base title={`${SITE.name} ${SITE.nameEn}`} description={`${SITE.tagline}。${SITE.authorIntro}`} image="/images/site/hero-camels-snow-mountains.webp">
+<Base title={`${SITE.name} ${SITE.nameEn}`} description={`${SITE.tagline}。${SITE.authorIntro}`} >
 <main>
   <section class="hero">
     <img class="hero-bg" src={u('/images/site/hero-camels-snow-mountains.webp')} srcset={`${u('/images/site/hero-camels-snow-mountains-1000.webp')} 1000w, ${u('/images/site/hero-camels-snow-mountains.webp')} 2000w`} sizes="100vw" alt="雪山下的湖邊，一列駱駝走過金黃的樹林" width="2000" height="1500" fetchpriority="high" />
