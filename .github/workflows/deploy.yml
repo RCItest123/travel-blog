@@ -3,6 +3,9 @@ name: 部署到 GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    # 每天 00:15 UTC（台灣 08:15）重建，讓排程的文章準時上線
+    - cron: '15 0 * * *'
   workflow_dispatch:
     inputs:
       indexnow_all:
@@ -65,11 +68,18 @@ jobs:
           ALL: ${{ inputs.indexnow_all }}
         run: |
           set -e
-          if [ "$ALL" = "true" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+          TODAY=$(date -u +%F)
+          if [ "$ALL" = "true" ]; then
             sleep 30
             urls=$(curl -s "https://$HOST/sitemap-0.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+          elif [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            # 排程重建：只送今天上線的文章
+            urls=$( (echo "https://$HOST/"; grep -l "^date: $TODAY" src/content/posts/*.md | sed -E "s#src/content/posts/(.*)\.md#https://$HOST/posts/\1/#") )
+          elif git cat-file -e "$BEFORE" 2>/dev/null; then
+            # 推送：有改到、而且日期不在未來的文章
+            urls=$( (echo "https://$HOST/"; for f in $(git diff --name-only "$BEFORE" "$GITHUB_SHA" -- src/content/posts | grep '\.md$'); do [ -f "$f" ] || continue; d=$(grep -m1 '^date:' "$f" | awk '{print $2}'); [ "$d" \> "$TODAY" ] && continue; echo "$f" | sed -E "s#src/content/posts/(.*)\.md#https://$HOST/posts/\1/#"; done) )
           else
-            urls=$( (echo "https://$HOST/"; git diff --name-only "$BEFORE" "$GITHUB_SHA" -- src/content/posts | grep '\.md$' | sed -E "s#src/content/posts/(.*)\.md#https://$HOST/posts/\1/#") )
+            urls=""
           fi
           n=$(echo "$urls" | grep -c . || true)
           echo "送出 $n 個網址"

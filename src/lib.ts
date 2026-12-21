@@ -15,7 +15,9 @@ export const fmt = (d: Date) =>
 
 // 上線的文章（草稿只在本機開發時顯示）
 export async function livePosts() {
-  const all = await getCollection('posts', (p) => import.meta.env.DEV || !p.data.draft);
+  // 草稿不上線；日期在未來的文章（排程）等到那天才出現，每天早上 08:15（台灣時間）自動重建
+  const now = Date.now();
+  const all = await getCollection('posts', (p) => import.meta.env.DEV || (!p.data.draft && +p.data.date <= now));
   return all.sort((a, b) => +(b.data.updated ?? b.data.date) - +(a.data.updated ?? a.data.date));
 }
 

@@ -3,6 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
 import path from 'node:path';
 import rehypeSrcset from './scripts/rehype-srcset.mjs';
+import remarkHideFutureLinks from './scripts/remark-hide-future-links.mjs';
 
 // SITE：網站正式網址；BASE：還沒接自訂網域時的子路徑。部署流程會自動帶入
 const SITE = process.env.SITE || 'https://hanswanderlust.xiaodianup.com';
@@ -14,8 +15,8 @@ const posts = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => {
   const fm = (fs.readFileSync(path.join(dir, f), 'utf8').match(/^---\n([\s\S]*?)\n---/) || [])[1] || '';
   const get = (k) => (fm.match(new RegExp('^' + k + ':\\s*(.+)$', 'm')) || [])[1]?.trim();
   const list = (k) => (get(k) || '').replace(/[\[\]]/g, '').split(',').map((s) => s.trim()).filter(Boolean);
-  return { slug: f.replace(/\.md$/, ''), draft: get('draft') === 'true', date: get('updated') || get('date'), country: get('country'), topics: list('topics'), places: (get('countryEn') || '').split(/\s+and\s+|,\s*/).map(slugify).filter(Boolean), names: (get('countryName') || '').split('、') };
-}).filter((p) => !p.draft);
+  return { slug: f.replace(/\.md$/, ''), draft: get('draft') === 'true', pub: get('date'), date: get('updated') || get('date'), country: get('country'), topics: list('topics'), places: (get('countryEn') || '').split(/\s+and\s+|,\s*/).map(slugify).filter(Boolean), names: (get('countryName') || '').split('、') };
+}).filter((p) => !p.draft && p.pub <= new Date().toISOString().slice(0, 10));
 // 跟 src/lib.ts 的 slugify 一樣，算國家頁網址
 function slugify(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 const placePosts = (slug) => posts.filter((x) => x.places.includes(slug));
@@ -34,7 +35,7 @@ export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: 'always',
-  markdown: { rehypePlugins: [rehypeSrcset] },
+  markdown: { remarkPlugins: [remarkHideFutureLinks], rehypePlugins: [rehypeSrcset] },
   integrations: [sitemap({
     filter: (url) => {
       const p = new URL(url).pathname;

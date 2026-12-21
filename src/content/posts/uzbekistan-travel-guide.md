@@ -96,3 +96,5 @@ faq:
 出國前別忘了保旅平險，怎麼挑可以看[旅平險買 300 萬還是 1500 萬](/posts/travel-insurance-sos-coverage/)。
 
 布哈拉老城路線看 [布哈拉自由行](/posts/bukhara-uzbekistan-guide/)，門票漲價和查票狀況看 [烏茲別克門票](/posts/uzbekistan-ticket-prices-samarkand/)。
+
+更多烏茲別克：[7 天行程](/posts/uzbekistan-7-day-itinerary/)、[交通換匯網路](/posts/uzbekistan-transport-money-sim/)、[機票和 14 天花費](/posts/uzbekistan-flights-and-cost/)、[撒馬爾罕帖木兒墓](/posts/samarkand-timur-gur-emir/)。
