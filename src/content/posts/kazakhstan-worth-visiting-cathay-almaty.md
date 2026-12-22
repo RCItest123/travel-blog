@@ -10,8 +10,9 @@ city: 阿拉木圖
 cityEn: Almaty
 topics: [stories, budget]
 tags: [哈薩克, 阿拉木圖, 國泰航空, 香港直飛, 中亞旅遊, 中亞跟團, 冷門國家]
-cover: /images/posts/big-almaty-lake-han.webp
-coverAlt: 涵站在大阿拉木圖湖邊，身後是雪山和淡藍色湖水
+cover: /images/posts/big-almaty-lake-sisters-cx.webp
+coverAlt: 涵和妹妹站在大阿拉木圖湖前，身後是雪山和淡藍色湖水
+coverPosition: center 55%
 summary:
   - 哈薩克景色美、物價便宜、治安好、人超友善，缺點是以前飛很久
   - 大阿拉木圖湖從市區搭公車就能到，兩湖一峽谷兩天一夜就能看完
@@ -49,7 +50,7 @@ faq:
 
 那天早上零下 1 度，爬到一半整片白霧，頭髮都結霜了，本來超想放棄直接去泡溫泉。結果走到湖邊，太陽剛好出來，那個雪山湖特有的淡藍色，真的不用修圖！我們在湖邊狂拍了一小時才捨得下山。
 
-<figure><img src="/images/posts/big-almaty-lake-view.webp" srcset="/images/posts/big-almaty-lake-view-800.webp 800w, /images/posts/big-almaty-lake-view.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="雪山下淡藍色的大阿拉木圖湖" width="1200" height="1600" loading="lazy"><figcaption>大阿拉木圖湖，不用修圖的淡藍色</figcaption></figure>
+<figure><img src="/images/posts/big-almaty-lake-sisters-cx.webp" srcset="/images/posts/big-almaty-lake-sisters-cx-800.webp 800w, /images/posts/big-almaty-lake-sisters-cx.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵和妹妹站在大阿拉木圖湖前，身後是雪山" width="1600" height="1600" loading="lazy"><figcaption>大阿拉木圖湖，那個淡藍色真的不用修圖</figcaption></figure>
 
 公車怎麼轉、怎麼爬上去，看 [大阿拉木圖湖健行](/posts/big-almaty-lake-hike/)。
 
@@ -63,9 +64,9 @@ faq:
 
 兩天一夜就可以看到這麼壯麗的風景，實在太超值！
 
-<figure><img src="/images/posts/kaindy-lake-han.webp" alt="涵站在凱因迪湖邊，湖裡插滿枯木" width="674" height="998" loading="lazy"><figcaption>凱因迪湖的沉木森林</figcaption></figure>
+<figure><img src="/images/posts/kaindy-lake-sunken-forest-han.webp" alt="涵站在凱因迪湖邊，湖裡插滿枯木" width="674" height="998" loading="lazy"><figcaption>凱因迪湖，湖裡插滿枯木的沉木森林</figcaption></figure>
 
-<figure><img src="/images/posts/charyn-canyon-han.webp" srcset="/images/posts/charyn-canyon-han-800.webp 800w, /images/posts/charyn-canyon-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵站在恰倫峽谷的紅色岩壁邊" width="1600" height="1600" loading="lazy"><figcaption>中亞版的大峽谷</figcaption></figure>
+<figure><img src="/images/posts/charyn-canyon-view-han.webp" srcset="/images/posts/charyn-canyon-view-han-800.webp 800w, /images/posts/charyn-canyon-view-han.webp 1600w" sizes="(max-width: 820px) 100vw, 760px" alt="涵坐在恰倫大峽谷邊，看著紅色岩壁和谷底步道" width="1600" height="1600" loading="lazy"><figcaption>恰倫大峽谷，中亞版的大峽谷</figcaption></figure>
 
 怎麼報團、多少錢，看 [阿拉木圖兩湖一峽谷 2 日遊](/posts/almaty-two-lakes-canyon-tour/)。
 
@@ -78,7 +79,9 @@ faq:
 
 還有騎馬，馬場說有傳統服可以穿，到現場……😂
 
-<figure><img src="/images/posts/kolsay-eagle-photo-han.webp" srcset="/images/posts/kolsay-eagle-photo-han-800.webp 800w, /images/posts/kolsay-eagle-photo-han.webp 1197w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著哈薩克傳統服飾、手上站著一隻老鷹" width="1197" height="1600" loading="lazy"><figcaption>科爾塞湖入口的老鷹擺拍</figcaption></figure>
+<figure><img src="/images/posts/almaty-horse-costume-han.webp" srcset="/images/posts/almaty-horse-costume-han-800.webp 800w, /images/posts/almaty-horse-costume-han.webp 1505w" sizes="(max-width: 820px) 100vw, 760px" alt="涵穿著紫色傳統服騎在馬上，背後是阿拉木圖郊區和雪山" width="1505" height="1436" loading="lazy"><figcaption>馬場說的傳統服，到現場是這樣</figcaption></figure>
+
+<figure><img src="/images/posts/kolsay-eagle-costume-han.webp" srcset="/images/posts/kolsay-eagle-costume-han-800.webp 800w, /images/posts/kolsay-eagle-costume-han.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="涵戴著狐皮帽、穿哈薩克傳統服，手上站著一隻老鷹" width="1200" height="1600" loading="lazy"><figcaption>科爾塞湖入口的老鷹擺拍</figcaption></figure>
 
 ## 哈薩克最大的門檻：不是簽證，是「飛過去」
 
