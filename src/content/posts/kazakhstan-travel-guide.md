@@ -95,7 +95,7 @@ faq:
 ## 怎麼去哈薩克：機票和轉機
 
 - 台灣目前**沒有直飛**阿拉木圖，要在其他城市轉機
-- 國泰航空公布 **2027 年 1 月 9 日**開香港到阿拉木圖直飛，每週二、四、六三班，之後從台灣過去會方便很多
+- 國泰航空公布 **2027 年 1 月 9 日**開香港到阿拉木圖直飛，每週二、四、六三班，之後從台灣過去會方便很多，訂票看 <a href="https://flights.cathaypacific.com/destinations/zh_TW/%E5%88%B0%E9%98%BF%E6%8B%89%E6%9C%A8%E5%9C%96%E7%9A%84%E8%88%AA%E7%8F%AD" rel="sponsored noopener" target="_blank">國泰航空官網</a>。為什麼推薦冬天搭國泰去，看 [哈薩克值得去嗎？](/posts/kazakhstan-worth-visiting-cathay-almaty/)
 - 一定要**拿到邀請函再買機票**。比價可以用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a> 看轉機點和日期
 - 想順便玩烏茲別克的，從哈薩克飛塔什干的機票更便宜，記得哈薩克只能搭飛機出境
 
