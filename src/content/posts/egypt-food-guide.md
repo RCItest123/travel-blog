@@ -62,3 +62,5 @@ faq:
 埃及的整趟路線和花費看 [埃及 33 天路線與花費](/posts/egypt-33-days-itinerary-budget/)。
 
 延伸閱讀：[達哈卜紅海海釣](/posts/dahab-squid-fishing/)。
+
+也愛吃的話，看 [蒙古美食推薦](/posts/mongolia-food-guide/)。

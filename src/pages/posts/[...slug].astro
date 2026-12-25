@@ -28,7 +28,7 @@ const jsonld: object[] = [
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: d.title, description: d.description,
     datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
-    author: { '@id': abs('/about/#han') },
+    author: { '@type': 'Person', '@id': abs('/about/#han'), name: SITE.authorFull, url: abs('/about/') },
     publisher: { '@id': abs('/about/#han') },
     mainEntityOfPage: url, inLanguage: SITE.lang,
     ...(d.cover ? { image: abs(d.cover) } : {}),
@@ -52,10 +52,10 @@ if (d.faq.length) jsonld.push({
 ---
 <Base title={d.title} description={d.description} image={d.cover ? u(d.cover) : undefined} type="article" jsonld={jsonld} noindex={d.draft}>
 <main>
-  {d.cover && <img class="cover" style={d.coverPosition ? `--pos:${d.coverPosition}` : undefined} src={u(d.cover)} srcset={`${u(d.cover.replace(/\.webp$/, "-800.webp"))} 800w, ${u(d.cover)} 1600w`} sizes="100vw" alt={d.coverAlt ?? d.title} width="1600" height="1000" fetchpriority="high" />}
+  {d.cover && <img class="cover" style={d.coverPosition ? `--pos:${d.coverPosition}` : undefined} src={u(d.cover)} srcset={`${u(d.cover.replace(/\.webp$/, "-800.webp"))} 800w, ${u(d.cover)} 1600w`} sizes="(max-width: 820px) 66vw, 100vw" alt={d.coverAlt ?? d.title} width="1600" height="1000" fetchpriority="high" />}
   <div class="wrap art">
     <article>
-      <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${d.country}/`)}>{cName}</a>{d.countryName && d.countryName !== cName && ` › ${d.countryName}${d.countryEn ? ` ${d.countryEn}` : ''}`}{d.city && ` › ${d.city}${d.cityEn ? ` ${d.cityEn}` : ''}`}</nav>
+      <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${d.country}/`)}>{cName}</a>{pc.length > 0 ? pc.map((c, i) => <>{i === 0 ? ' › ' : '、'}<a href={u(`/place/${c.slug}/`)}>{c.name} {c.en}</a></>) : d.countryName && d.countryName !== cName && ` › ${d.countryName}${d.countryEn ? ` ${d.countryEn}` : ''}`}{d.city && ` › ${d.city}${d.cityEn ? ` ${d.cityEn}` : ''}`}</nav>
       {d.topics.length > 0 && <div class="topics-inline">{d.topics.map((t) => <a class="kicker" href={u(`/topic/${t}/`)}>{TOPICS[t]?.name ?? t}</a>)}</div>}
       <h1>{d.title}</h1>
       <div class="byline"><img src={u(SITE.avatar)} alt="" width="40" height="40" /><span>{SITE.authorFull}，親自走過</span><span>{d.updated ? `更新於 ${fmt(d.updated)}` : fmt(d.date)}</span><span>約 {Math.max(1, Math.round(words / 500))} 分鐘讀完</span></div>

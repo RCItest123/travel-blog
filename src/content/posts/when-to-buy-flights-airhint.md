@@ -66,3 +66,4 @@ AirHint 是在歐美滿紅的 **免費機票價格預測平台**，用 AI 機器
 - [台灣出發一萬元以內的機票](/posts/flights-under-10000-from-taiwan/)
 - [河內轉機到德里：越捷經驗](/posts/hanoi-transit-to-delhi-vietjet/)
 - [北印度 30 天路線](/posts/north-india-30-day-route/)
+- [Trip.com 換語言訂機票，實測省 4～6%](/posts/trip-com-switch-language-cheaper-flights/)

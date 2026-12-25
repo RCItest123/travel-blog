@@ -59,3 +59,5 @@ faq:
 **日內瓦一日遊總共只花約台幣 500**（寄物加交通）。
 
 長轉機還能怎麼省，看 [免費機場貴賓室攻略](/posts/free-airport-lounge-guide/) 和 [土航免費中轉旅館](/posts/turkish-airlines-free-transit-hotel/)。
+
+我那趟是分段買票，才在日內瓦停一天。機票怎麼再省一點，看 [Trip.com 換語言訂機票實測](/posts/trip-com-switch-language-cheaper-flights/)。

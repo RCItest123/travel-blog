@@ -83,3 +83,5 @@ faq:
 先下載離線地圖和離線翻譯，沒網路時可以救命。護照、信用卡先拍照存在隱藏相簿，萬一不見能快速補辦。
 
 去印度的女生，另外看 [印度女生獨旅安全](/posts/india-solo-female-travel-safety/)。
+
+去約旦前，先看 [佩特拉愛情騙子的搭訕套路](/posts/petra-bedouin-love-scam/)。

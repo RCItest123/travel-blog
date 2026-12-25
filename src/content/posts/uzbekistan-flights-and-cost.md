@@ -6,6 +6,7 @@ country: central-asia
 countryName: 烏茲別克、哈薩克
 countryEn: Uzbekistan and Kazakhstan
 topics: [budget, hacks]
+affiliate: true
 tags: [烏茲別克機票, 塔什干, 便宜機票, 中亞, 旅費, 哈薩克]
 cover: /images/posts/samarkand-blue-tile-door-han.webp
 coverPosition: center 65%

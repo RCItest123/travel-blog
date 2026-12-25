@@ -93,3 +93,5 @@ faq:
 整趟埃及怎麼排看 [埃及 33 天行程與花費](/posts/egypt-33-days-itinerary-budget/)，吃什麼看 [埃及美食攻略](/posts/egypt-food-guide/)，棉堡的售票陷阱看 [棉堡售票詐騙](/posts/pamukkale-ticket-scam/)。
 
 延伸閱讀：[埃及簽證延長怎麼辦](/posts/egypt-visa-extension/)。
+
+想住在金字塔旁邊，看 [吉薩金字塔旁平價飯店](/posts/giza-pyramids-budget-hotel/)。

@@ -67,3 +67,5 @@ faq:
 我沒有特別省錢，就是正常吃、正常住。印度貧富差距大，當地人還有更便宜的選擇；想住五星飯店、吃精品餐廳也一堆。
 
 路線看 [北印度 30 天路線](/posts/north-india-30-day-route/)，交通看 [印度國內交通](/posts/india-domestic-transport-guide/)，女生獨旅看 [印度女生獨旅安全](/posts/india-solo-female-travel-safety/)。
+
+尼泊爾和印度一起玩要多少錢，看 [尼泊爾＋印度 25 天花費](/posts/nepal-india-25-days-cost/)；想找地方長住，看 [Vashisht 療癒小鎮](/posts/vashisht-manali-guide/)。

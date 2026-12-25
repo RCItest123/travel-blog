@@ -60,3 +60,5 @@ faq:
 我整理在蝦皮的 <a href="https://s.shopee.tw/AUwQSFAKrz" rel="sponsored noopener" target="_blank">eSIM 網卡</a>。買之前先確認你的手機支援 eSIM。
 
 想比較各國的 SIM 卡、eSIM 和 WiFi 分享器，可以看 <a href="https://www.kkday.com/zh-tw/portable-travel-wifi-sim-card?cid=23781" rel="sponsored noopener" target="_blank">KKday 網卡、WiFi 機</a>。手機不支援 eSIM、或好幾個人要一起用網路的，WiFi 分享器比較方便。
+
+長期出國又想留著台灣號碼，看 [怎麼低成本保留台灣門號](/posts/keep-taiwan-phone-number-abroad/)。

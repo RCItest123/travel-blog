@@ -81,3 +81,5 @@ faq:
 - **服務和餐廳真的很棒**：食物品質普遍很好，我每天暴飲暴食都沒拉肚子，服務也很貼心。
 
 自己怎麼找便宜郵輪，看 [郵輪怎麼訂比較便宜](/posts/how-to-book-cheap-cruise/)；冰島停靠站的一日遊看 [冰島黃金圈一日遊](/posts/iceland-golden-circle-day-tour/)。
+
+比較冷門的停靠港看 [法羅群島 Runavík](/posts/faroe-islands-runavik-cruise/)。
