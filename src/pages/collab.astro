@@ -1,13 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import { SITE } from '../site.config';
+import { u } from '../lib';
 ---
 <Base title="旅遊部落客業配合作邀約" description={`與旅遊部落客流浪涵合作：粉專 ${SITE.fbFollowers} 追蹤，擅長長途旅行與冷門國家。開放旅宿體驗、航空與旅行社專案、旅遊保險、票券與 eSIM 開箱、觀光單位活動。`}>
 <main class="wrap page">
   <h1>廣告與業配合作</h1>
   <p>歡迎旅宿、航空公司、旅行社、旅遊保險、eSIM 與票券平台、觀光單位洽談合作。</p>
   <p>Facebook 粉專 {SITE.fbFollowers} 人追蹤。擅長長途旅行、冷門國家、旅費與簽證實用資訊，以及深度人文故事。</p>
-  <ul><li>部落格文章（長期搜尋曝光）</li><li>Facebook 粉專貼文與 Instagram</li><li>旅宿、行程與旅遊產品實際體驗</li></ul>
+  <ul><li>部落格文章（長期搜尋曝光）</li><li>Facebook 粉專貼文與 Instagram</li><li>旅宿、行程與旅遊產品實際體驗</li><li>旅遊講座、企業分享與節目來賓：<a href={u('/posts/tv-show-travel-talks-collaboration/')}>看我的節目和演講經歷</a></li></ul>
   <p>合作文章會清楚標示為合作內容。</p>
   <p>聯絡信箱：<b>{SITE.email}</b></p>
 </main>
