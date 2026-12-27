@@ -38,7 +38,7 @@ const latest = [...c.posts].sort(byDate)[0];
 const lastDate = latest.data.updated ?? latest.data.date;
 const hub = c.posts.length >= 2;
 const covers = sections.map((s) => s.t).filter(Boolean).slice(0, 3).join('、');
-const title = hub ? `${c.name} ${c.en} 自由行懶人包：${covers}（${c.posts.length} 篇）` : `${c.name}（${c.en}）自助旅行攻略`;
+const title = hub ? `${c.name}自助旅行攻略：${c.en} 自由行${covers}（${c.posts.length} 篇）` : `${c.name}（${c.en}）自助旅行攻略`;
 const description = hub
   ? `${c.name}（${c.en}）自助旅行懶人包，整理流浪涵親自走過的 ${c.posts.length} 篇攻略：${sections.map((s) => s.h).join('、')}，價格都附查價時間。`
   : `流浪涵的${c.name}（${c.en}）自助旅行紀錄：路線、交通、住宿、簽證與實際花費，親自走過的第一手心得。`;
@@ -59,7 +59,7 @@ const jsonld = [{
 <Base title={title} description={description} jsonld={jsonld} noindex={!hub}>
 <main class="wrap sec hub">
   <nav class="crumb" aria-label="麵包屑"><a href={u('/')}>首頁</a> › <a href={u(`/country/${c.region}/`)}>{region}</a> › {c.name}</nav>
-  <div class="sec-h"><h1>{c.name}{hub ? '自由行懶人包' : '旅遊攻略'} <span class="en">{c.en}</span></h1><span class="note">共 {c.posts.length} 篇・最後更新 {fmt(lastDate)}</span></div>
+  <div class="sec-h"><h1>{c.name}{hub ? '自助旅行攻略' : '旅遊攻略'} <span class="en">{c.en}</span></h1><span class="note">共 {c.posts.length} 篇・最後更新 {fmt(lastDate)}</span></div>
   {hub && <p class="hub-lede">我在{c.name}親自走過、記帳整理的攻略都在這裡。先看下面的重點，再依你要的主題往下找。價格都是當時查到的數字，出發前請再確認。</p>}
   {hub && points.length > 1 && (
     <div class="tldr hub-points"><h2>{c.name}旅遊重點</h2><ul>{points.map((p) => <li><a href={p.href}>{p.text}</a></li>)}</ul></div>
