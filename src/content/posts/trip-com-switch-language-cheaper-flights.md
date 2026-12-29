@@ -45,9 +45,16 @@ faq:
 
 同一天、同一班飛機，幣別都是台幣，我只換了語言：
 
-<figure><img src="/images/posts/trip-taipei-madrid-language-price.webp" srcset="/images/posts/trip-taipei-madrid-language-price-800.webp 800w, /images/posts/trip-taipei-madrid-language-price.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Trip.com App 查同一班台北飛馬德里的阿提哈德航空來回機票，中文 20,515 元、德文 19,840 元、法文 19,775 元" width="1200" height="1968" loading="lazy"><figcaption>同樣 3 月 23 日 18:30 出發的阿提哈德，一個人來回含稅：中文 20,515、德文 19,840、法文 19,775 元</figcaption></figure>
+| 語言 | 一人來回含稅 | 跟法文差 |
+| --- | --- | --- |
+| 英文 | 20,731 元 | 956 元 |
+| 中文 | 20,515 元 | 740 元 |
+| 德文 | 19,840 元 | 65 元 |
+| **法文** | **19,775 元** | 最便宜 |
 
-中文跟法文差 740 元。一個人看起來還好，一家四口就差快 3,000 元了。
+<figure><img src="/images/posts/trip-taipei-madrid-4-languages.webp" srcset="/images/posts/trip-taipei-madrid-4-languages-800.webp 800w, /images/posts/trip-taipei-madrid-4-languages.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Trip.com App 查同一班台北飛馬德里的阿提哈德航空來回機票，英文 20,731 元、中文 20,515 元、德文 19,840 元、法文 19,775 元" width="1200" height="2279" loading="lazy"><figcaption>四張都是 3 月 23 日 18:30 出發的阿提哈德，只有語言不一樣</figcaption></figure>
+
+這次英文比中文還貴。用中文訂會多付 740 元，用英文訂會多付快 1,000 元。一家四口用中文訂，就多付快 3,000 元了。
 
 這是最低價的票，去程連轉機要 31 個多小時，頁面上也只寫含手提行李，訂之前要看清楚。
 
@@ -75,31 +82,61 @@ faq:
 
 我也不知道規律在哪，最便宜的語言每次都不一定。最保險的做法是全部試一輪。
 
-## 怎麼操作：4 個步驟
+## 怎麼操作：手機 App 6 個步驟
 
-**1. 先用比價網鎖定航班**
+### 步驟 1：先找到便宜的日期和航班
 
-我會先用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a> 或 Google Flights，找出便宜的日期和航班。這一步怎麼做，看 [便宜機票怎麼找](/posts/how-to-find-cheap-flights/)。
+用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a> 或 Google Flights 找，記下**日期、航空公司、起飛時間**。這一步怎麼做，看 [便宜機票怎麼找](/posts/how-to-find-cheap-flights/)。
 
-**2. 用中文查一次，記下價格**
+### 步驟 2：用中文查一次，把價格截圖
 
-到 <a href="https://www.trip.com/t/9dl9T9lobX2" rel="sponsored noopener" target="_blank">Trip.com</a> 查同一班飛機。**幣別固定用同一種**，後面才好比較。
+1. 打開 <a href="https://www.trip.com/t/9dl9T9lobX2" rel="sponsored noopener" target="_blank">Trip.com</a>，輸入出發地、目的地、日期和人數
+2. 排序選「價格最低」
+3. 找到步驟 1 那班飛機，看起飛和抵達時間有沒有一樣
+4. 看價格旁邊的幣別，台幣會寫 TWD。**後面每次都要用同一種幣別**
+5. 截圖
 
-**3. 到設定換語言，再查一次**
+### 步驟 3：進設定換語言
 
-App 在「帳戶」頁右上角的設定圖示裡換語言。查同一天、同一班，把價格記下來，再換下一個語言。
+1. 回到 App，點「帳戶」
+2. 點右上角的設定圖示
+3. 點「語言」
 
 <figure><img src="/images/posts/trip-app-language-setting.webp" srcset="/images/posts/trip-app-language-setting-800.webp 800w, /images/posts/trip-app-language-setting.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Trip.com App 帳戶頁面，紅圈圈出右上角的設定圖示" width="1200" height="1124" loading="lazy"><figcaption>從右上角的設定圖示進去換語言</figcaption></figure>
 
-點「語言」會看到這個清單，選你要試的語言就好：
+選一個你要試的語言。第一次可以先試法文（Français）或德文（Deutsch）：
 
 <figure><img src="/images/posts/trip-app-language-list.webp" srcset="/images/posts/trip-app-language-list-800.webp 800w, /images/posts/trip-app-language-list.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Trip.com App 的語言選單，有英文、繁體中文、韓文、日文、法文、德文、西班牙文、義大利文、俄文" width="1200" height="1600" loading="lazy"><figcaption>語言清單：Français 是法文、Deutsch 是德文、Español 是西班牙文、Italiano 是義大利文，往下滑還有其他語言</figcaption></figure>
 
-**看不懂外文，要怎麼換回來？** 清單裡的「繁體中文」一直都是中文字，照原路進來點它就好。
+### 步驟 4：查同一班飛機，再截圖一次
 
-**4. 用最便宜的語言訂，付款前截圖翻譯**
+重新搜尋同樣的日期和人數，找**同一家航空、同一個起飛時間**的航班，把價格截圖。
 
-電腦版可以開瀏覽器的網頁翻譯，比較不會按錯。手機版熟了很快，但付款前還是要截圖翻譯，全部確認一次。
+看不懂外文沒關係，看數字和航空公司的標誌就好。
+
+### 步驟 5：再換下一個語言，全部比一次
+
+重複步驟 3 和 4，試 3～4 種語言就差不多了。比價時注意：
+
+- 起飛和抵達時間要一樣
+- 行李額度要一樣，不要拿沒有託運的票去比有託運的票
+- 幣別要一樣
+
+### 步驟 6：用最便宜的語言訂，付款前截圖翻譯
+
+切到最便宜的語言開始訂。每一頁都先截圖，用翻譯 App 看過再按下一步。電腦版可以開瀏覽器的網頁翻譯，比較不會按錯。
+
+這幾個字最常用到，可以先存起來：
+
+| 中文 | 英文 | 法文 | 德文 |
+| --- | --- | --- | --- |
+| 最便宜 | Cheapest | Le moins cher | Günstigster Flug |
+| **姓** | Surname | Nom | Nachname |
+| **名** | Given names | Prénom | Vorname |
+| 手提行李 | Carry-on baggage | Bagage à main | Hand&shy;gepäck |
+| 託運行李 | Checked baggage | Bagage en soute | Aufgabe&shy;gepäck |
+
+**訂完怎麼換回中文？** 照步驟 3 再進一次語言清單，「繁體中文」一直都是中文字，點它就好。
 
 > **查價時不要按到最後的付款頁。** 進到待付款會先幫你保留機位。如果那個價格剛好只剩一張，你再換語言查，票價可能就漲上去了。
 
