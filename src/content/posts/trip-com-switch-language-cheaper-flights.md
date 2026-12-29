@@ -2,7 +2,7 @@
 title: Trip.com 換語言訂機票真的比較便宜？5 段航班實測價差和注意事項
 description: 同一班飛機，Trip.com 切換語言價格就不一樣。整理我實測的 5 段航班：台北飛馬德里來回，中文 20,515 元、法文 19,775 元，大約省 4～6%。附切換步驟、哪些語言常便宜，和我用義大利文訂票結果姓名填反的教訓。
 date: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 country: world
 topics: [hacks, budget]
 affiliate: true
@@ -82,19 +82,21 @@ faq:
 
 我也不知道規律在哪，最便宜的語言每次都不一定。最保險的做法是全部試一輪。
 
-## 怎麼操作：手機 App 6 個步驟
+## 怎麼操作：手把手帶你做
+
+我用 App 示範，但實際操作**建議用電腦**，直接打開瀏覽器的翻譯功能，這樣比較不會出錯。
 
 ### 步驟 1：先找到便宜的日期和航班
 
 用 <a href="https://skyscanner.pxf.io/m477ND" rel="sponsored noopener" target="_blank">Skyscanner</a> 或 Google Flights 找，記下**日期、航空公司、起飛時間**。這一步怎麼做，看 [便宜機票怎麼找](/posts/how-to-find-cheap-flights/)。
 
-### 步驟 2：用中文查一次，把價格截圖
+### 步驟 2：用中文查一次，記下數字，開始比價
 
 1. 打開 <a href="https://www.trip.com/t/9dl9T9lobX2" rel="sponsored noopener" target="_blank">Trip.com</a>，輸入出發地、目的地、日期和人數
 2. 排序選「價格最低」
 3. 找到步驟 1 那班飛機，看起飛和抵達時間有沒有一樣
 4. 看價格旁邊的幣別，台幣會寫 TWD。**後面每次都要用同一種幣別**
-5. 截圖
+5. 把價格記下來，等一下跟其他語言比
 
 ### 步驟 3：進設定換語言
 
@@ -108,9 +110,9 @@ faq:
 
 <figure><img src="/images/posts/trip-app-language-list.webp" srcset="/images/posts/trip-app-language-list-800.webp 800w, /images/posts/trip-app-language-list.webp 1200w" sizes="(max-width: 820px) 100vw, 760px" alt="Trip.com App 的語言選單，有英文、繁體中文、韓文、日文、法文、德文、西班牙文、義大利文、俄文" width="1200" height="1600" loading="lazy"><figcaption>語言清單：Français 是法文、Deutsch 是德文、Español 是西班牙文、Italiano 是義大利文，往下滑還有其他語言</figcaption></figure>
 
-### 步驟 4：查同一班飛機，再截圖一次
+### 步驟 4：查同一班飛機，再記一次價格
 
-重新搜尋同樣的日期和人數，找**同一家航空、同一個起飛時間**的航班，把價格截圖。
+重新搜尋同樣的日期和人數，找**同一家航空、同一個起飛時間**的航班，把價格記下來，跟中文的比比看。
 
 看不懂外文沒關係，看數字和航空公司的標誌就好。
 
@@ -122,9 +124,9 @@ faq:
 - 行李額度要一樣，不要拿沒有託運的票去比有託運的票
 - 幣別要一樣
 
-### 步驟 6：用最便宜的語言訂，付款前截圖翻譯
+### 步驟 6：用最便宜的語言訂，付款前翻譯看清楚
 
-切到最便宜的語言開始訂。每一頁都先截圖，用翻譯 App 看過再按下一步。電腦版可以開瀏覽器的網頁翻譯，比較不會按錯。
+切到最便宜的語言開始訂。用電腦的話，開著瀏覽器翻譯一頁一頁看；用手機的話，每一頁先截圖，用翻譯 App 看過再按下一步。
 
 這幾個字最常用到，可以先存起來：
 
