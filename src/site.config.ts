@@ -54,7 +54,7 @@ export const TOPICS: Record<string, { name: string; title: string; intro: string
   visa: { name: '簽證攻略', short: '怎麼辦、要什麼文件、等多久', icon: 'M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM15 9.5a3 3 0 1 1-6 0a3 3 0 1 1 6 0M9 16h6', title: '各國簽證攻略：怎麼辦、要準備什麼、要等多久', intro: '伊朗、阿富汗、印度、中亞與非洲各國簽證怎麼辦、要準備哪些文件、要等多久，親身辦過的第一手心得。' },
   safety: { name: '旅平險與安全', short: '旅平險、生病受傷、防偷防騙', icon: 'M12 3l8 3v6c0 4.5-3.4 8-8 9c-4.6-1-8-4.5-8-9V6zM9 12l2 2l4-4', title: '旅平險怎麼買？旅遊安全與國外出事處理指南', intro: '旅平險怎麼挑、SOS 救援與急難救助差在哪、在國外生病受傷該怎麼處理，自助旅行十幾年的安全經驗整理。' },
   'long-trip': { name: '長途旅行準備', short: '路線、預算、打包和交通', icon: 'M7 9a5 5 0 0 1 10 0v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2zM9.5 7V5.5a2.5 2.5 0 0 1 5 0V7M9 14h6', title: '長途旅行準備：環遊世界的路線、預算與行前規劃', intro: '一年以上的長途旅行要怎麼規劃路線、預算、行李和保險？405 天走過 40 國的真實經驗分享。' },
-  hacks: { name: '窮遊小密技', short: '便宜機票、免費貴賓室、省錢工具', icon: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z', title: '窮遊小密技：便宜機票、免費貴賓室與旅行省錢方法', intro: '怎麼買到便宜機票、免費進貴賓室、轉機拿免費旅館、出國上網和打包怎麼省？長途旅行實測過的省錢方法。' },
+  hacks: { name: '窮遊小密技', short: '便宜機票、免費貴賓室、省錢工具', icon: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z', title: '旅遊省錢小密技：便宜機票怎麼買、免費貴賓室、出國上網', intro: '便宜機票怎麼買、機場貴賓室怎麼免費進、轉機怎麼拿免費旅館、出國上網和打包怎麼省？全部是我長途旅行實測過的省錢方法。' },
   stories: { name: '旅途故事', short: '路上遇到的人和事', icon: 'M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4zM9 9h6M9 13h4', title: '旅途故事：阿富汗、伊朗、非洲的真實見聞', intro: '一個人走過阿富汗、伊朗、非洲與中南美洲，旅途上遇到的人和事，那些攻略不會寫的真實面。' },
 };
 
@@ -101,3 +101,16 @@ export const FEATURED = [
   { slug: 'afghanistan-women-story', label: '路上的人' },
   { slug: 'travel-the-world-1800-a-day', label: '窮遊心法' },
 ];
+
+// 主題頁分組：沒列到的文章會自動放在最後的「其他」
+export const TOPIC_GROUPS: Record<string, { name: string; intro: string; slugs: string[] }[]> = {
+  hacks: [
+    { name: '便宜機票怎麼買', intro: '從找日期、比價到切換語言，買機票前先看這幾篇。', slugs: ['how-to-find-cheap-flights', 'trip-com-switch-language-cheaper-flights', 'when-to-buy-flights-airhint', 'flights-under-10000-from-taiwan', 'lunar-new-year-cheap-flights', 'uzbekistan-flights-and-cost'] },
+    { name: '轉機和機場福利', intro: '免費貴賓室、免費過境旅館和免費市區觀光。', slugs: ['free-airport-lounge-guide', 'turkish-airlines-free-transit-hotel', 'free-transit-tour-incheon-taoyuan', 'geneva-layover-day-trip', 'hanoi-transit-to-delhi-vietjet'] },
+    { name: '出國上網和保留門號', intro: 'SIM 卡、eSIM、VPN 和台灣門號怎麼處理。', slugs: ['visa-free-global-esim', 'travel-sim-esim-prices', 'almaty-airport-free-sim-card', 'keep-taiwan-phone-number-abroad', 'free-vpn-restricted-countries'] },
+    { name: '便宜住宿和郵輪', intro: '訂房怎麼比價，郵輪怎麼買到低價。', slugs: ['how-to-find-cheap-accommodation', 'thailand-low-season-hotels', 'taipei-station-manga-cafe-overnight', 'how-to-book-cheap-cruise', 'cruise-repositioning-port-planning'] },
+    { name: '換錢、刷卡和防偷', intro: '少付手續費，也把錢顧好。', slugs: ['credit-card-cash-advance-abroad', 'protect-money-while-traveling', 'backpacker-money-rideshare-apps'] },
+    { name: '打包和長途飛行', intro: '背包怎麼帶、飛機上怎麼睡。', slugs: ['10kg-backpack-packing-list', 'backpack-vs-suitcase-travel', 'long-haul-flight-essentials', 'period-while-traveling-menstrual-disc'] },
+    { name: '物價便宜的國家', intro: '花一樣的錢可以玩更久的地方。', slugs: ['best-value-countries', 'cheapest-countries-live-a-month', 'travel-the-world-1800-a-day', 'what-1-dollar-buys'] },
+  ],
+};

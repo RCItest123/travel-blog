@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import { u } from '../lib';
+const HOT = ['便宜機票', '簽證', '旅平險', '貴賓室', '轉機', 'eSIM', '哈薩克', '埃及', '印度', '泰國'];
+---
+<Base title="搜尋文章" description="搜尋流浪涵的足跡所有文章：國家、簽證、機票、旅平險、花費和省錢小密技。" noindex>
+<main class="wrap sec">
+  <div class="sec-h"><h1>搜尋文章</h1></div>
+  <form class="sbox" role="search" action={u('/search/')} method="get">
+    <input id="q" name="q" type="search" placeholder="國家、城市或關鍵字，例如：印度簽證" aria-label="搜尋文章" autocomplete="off" enterkeyhint="search" autofocus />
+    <button class="btn" type="submit">搜尋</button>
+  </form>
+  <p class="hot"><span>大家常找</span>{HOT.map((h) => <a href={u(`/search/?q=${encodeURIComponent(h)}`)}>{h}</a>)}</p>
+  <p class="note" id="st" role="status" aria-live="polite"></p>
+  <div class="rows" id="out" data-src={u('/search.json')}></div>
+  <noscript><p>搜尋需要開啟 JavaScript，也可以從上方選單依主題或地區找文章。</p></noscript>
+</main>
+</Base>
+<style is:global>
+.hot{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:15px;margin:16px 0 20px}
+.hot span{color:var(--mute);font-size:14px}
+.hot a{color:var(--lapis);text-underline-offset:3px;padding:4px 0}
+#out mark{background:color-mix(in srgb,var(--saffron) 38%,transparent);color:inherit}
+#out .row p{margin:0;font-size:14px;line-height:1.65;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+<script>
+  type P = { u: string; t: string; d: string; i: string; n: string; p: string; g: string[]; b: string; T: string; D: string; M: string; B: string };
+  // 異體字和大小寫都當成同一個字；每個字換成一個字，標示關鍵字時位置才不會跑掉
+  const SAME: Record<string, string> = { 臺: '台', 祕: '秘', 裡: '裏', 峯: '峰', 甚: '什', 週: '周' };
+  const norm = (s: string) => [...s].map((c) => { const l = c.normalize('NFKC').toLowerCase(); const k = l.length === c.length ? l : c; return SAME[k] ?? k; }).join('');
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const input = document.querySelector<HTMLInputElement>('#q')!;
+  const out = document.querySelector<HTMLElement>('#out')!;
+  const st = document.querySelector<HTMLElement>('#st')!;
+  let data: P[] | undefined, vocab: string[] = [], timer = 0;
+
+  async function load() {
+    if (data) return;
+    const r = await fetch(out.dataset.src!);
+    if (!r.ok) throw new Error(String(r.status));
+    const j: P[] = await r.json();
+    const v = new Set<string>(['簽證', '機票', '花費', '攻略', '住宿', '交通', '行程', '安全', '保險', '景點', '美食']);
+    for (const p of j) {
+      p.T = norm(p.t); p.D = norm(p.d); p.M = norm(p.p + ' ' + p.g.join(' ')); p.B = norm(p.b);
+      for (const w of [...p.p.split('、'), ...p.g]) if (w.length > 1) v.add(norm(w));
+    }
+    vocab = [...v].sort((a, b) => b.length - a.length);
+    data = j;
+  }
+  // 「印度簽證」沒有空格也拆成「印度」「簽證」
+  function split(w: string): string[] {
+    for (const v of vocab) {
+      const i = w.indexOf(v);
+      if (i < 0 || v.length === w.length) continue;
+      return [...split(w.slice(0, i)), v, ...split(w.slice(i + v.length))].filter((x) => x.length > 1);
+    }
+    return w ? [w] : [];
+  }
+  const one = (p: P, w: string) => (p.T.includes(w) ? 12 : 0) + (p.M.includes(w) ? 8 : 0) + (p.D.includes(w) ? 4 : 0) + (p.B.includes(w) ? 1 + Math.min(3, p.B.split(w).length / 4) : 0);
+  function find(q: string) {
+    const raw = norm(q).split(/\s+/).filter(Boolean);
+    const run = (terms: string[], need: number) => data!.map((p) => {
+      const s = terms.map((w) => one(p, w));
+      return { p, hit: s.filter(Boolean).length, s: s.reduce((a, b) => a + b, 0) + (p.T.includes(norm(q)) ? 20 : 0) };
+    }).filter((x) => x.hit >= need && x.s > 0).sort((a, b) => b.hit - a.hit || b.s - a.s);
+    let terms = raw, r = run(raw, raw.length);
+    const cut = [...new Set(raw.flatMap(split))];
+    if (cut.length > raw.length || cut.join() !== raw.join()) { const r2 = run(cut, cut.length); if (cut.length && r2.length > r.length) { terms = [...raw, ...cut]; r = r2; } }
+    let loose = false;
+    if (!r.length) { const g = [...new Set(raw.flatMap((w) => (/^[a-z0-9.\-]+$/.test(w) || w.length < 3 ? [w] : [...w].slice(0, -1).map((c, i) => c + w[i + 1]))))]; r = run(g, Math.max(1, Math.ceil(g.length * 0.5))).slice(0, 12); terms = g; loose = r.length > 0; }
+    return { r: r.map((x) => x.p), terms: [...new Set(terms)].sort((a, b) => b.length - a.length), loose };
+  }
+  function mark(s: string, terms: string[]) {
+    const n = norm(s); let h = '', i = 0;
+    while (i < s.length) { const w = terms.find((t) => n.startsWith(t, i)); if (w) { h += `<mark>${esc(s.slice(i, i + w.length))}</mark>`; i += w.length; } else h += esc(s[i++]); }
+    return h;
+  }
+  function snip(p: P, terms: string[]) {
+    if (terms.some((w) => p.D.includes(w))) return p.d;
+    const at = terms.map((w) => p.B.indexOf(w)).filter((i) => i >= 0)[0];
+    return at === undefined ? p.d : (at > 24 ? '…' : '') + p.b.slice(Math.max(0, at - 24), at + 90) + '…';
+  }
+  async function go() {
+    const q = input.value.trim();
+    const url = new URL(location.href);
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+    if (!q) { out.innerHTML = ''; st.textContent = ''; return; }
+    if (!data) st.textContent = '搜尋中…';
+    try { await load(); } catch { st.textContent = '文章清單載入失敗，請檢查網路後再試一次。'; return; }
+    if (q !== input.value.trim()) return;
+    const { r, terms, loose } = find(q);
+    st.textContent = !r.length ? `找不到「${q}」的文章。換短一點的關鍵字試試，例如只打國家名。` : loose ? `沒有完全符合「${q}」的文章，這幾篇比較接近：` : `「${q}」找到 ${r.length} 篇`;
+    out.innerHTML = r.slice(0, 40).map((p) => `<a class="row" href="${esc(p.u)}"><div class="th">${p.i ? `<img src="${esc(p.i)}" alt="" loading="lazy" width="280" height="280">` : ''}</div><div><span class="kicker">${esc(p.p.split('、')[0])}</span><h3>${mark(p.t, terms)}</h3><p>${mark(snip(p, terms), terms)}</p></div></a>`).join('');
+  }
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+  if (input.value) go();
+  input.addEventListener('focus', () => { load().catch(() => {}); }, { once: true });
+  input.addEventListener('input', (e) => { clearTimeout(timer); if ((e as InputEvent).isComposing) return; timer = window.setTimeout(go, 200); });
+  input.addEventListener('compositionend', () => { clearTimeout(timer); timer = window.setTimeout(go, 200); });
+  input.form!.addEventListener('submit', (e) => { e.preventDefault(); go(); input.blur(); });
+</script>

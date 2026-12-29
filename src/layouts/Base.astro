@@ -81,6 +81,7 @@ const personLd = {
       {Object.entries(TOPICS).map(([k, v]) => <a href={u(`/topic/${k}/`)} aria-current={Astro.url.pathname.includes(`/topic/${k}/`) ? 'page' : undefined}>{v.name}</a>)}
       <a href={u('/about/')}>關於涵</a>
     </nav>
+    <a class="nav-s" href={u('/search/')} aria-current={Astro.url.pathname === u('/search/') ? 'page' : undefined}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13M15.5 15.5L20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>搜尋</a>
   </div>
   <nav class="regionbar topicbar" aria-label="依主題">
     <div class="wrap"><span>依主題</span>{Object.entries(TOPICS).map(([k, v]) => <a href={u(`/topic/${k}/`)} aria-current={Astro.url.pathname.includes(`/topic/${k}/`) ? 'page' : undefined}>{v.name}</a>)}</div>

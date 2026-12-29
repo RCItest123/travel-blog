@@ -68,4 +68,6 @@ faq:
 - **去韓國想要含托運行李**的，可以看 <a href="https://www.kkday.com/zh-tw/product/138818?cid=23781" rel="sponsored noopener" target="_blank">KKday 韓國機票</a>：桃園、台中、高雄出發，含托運行李。這種票通常不能退改，買之前看清楚條款。
 - **練到只帶手提行李**，廉航的便宜才是真的便宜。
 
+選好航班後，可以再試試 [Trip.com 切換語言會不會更便宜](/posts/trip-com-switch-language-cheaper-flights/)。
+
 完整的找機票流程看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)，過年怎麼買看 [過年出國機票太貴怎麼辦](/posts/lunar-new-year-cheap-flights/)。

@@ -45,6 +45,7 @@ export default defineConfig({
       if ((m = p.match(/\/posts\/([^/]+)\/$/))) return posts.some((x) => x.slug === m[1]);
       // 只有 1 篇的國家頁設了 noindex，不放進 sitemap
       if ((m = p.match(/\/place\/([^/]+)\/$/))) return placePosts(m[1]).length >= 2;
+      if (p.endsWith('/search/')) return false;
       return true;
     },
     serialize: (item) => {

@@ -239,3 +239,9 @@ header.nav .region-menu .wrap{display:flex;flex-wrap:wrap;align-items:center;hei
 
 .kk-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:32px 0}
 .kk-row .kk-box{margin:0}
+
+/* 站內搜尋 */
+.nav-s{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;font-size:15px;font-weight:700;color:var(--lapis);text-decoration:none;margin-left:auto}
+.sbox{display:flex;gap:8px;max-width:640px}
+.sbox input{flex:1;min-height:48px;padding:0 14px;border:1.5px solid var(--mute);border-radius:4px;background:var(--card);color:var(--ink);font:16px var(--sans)}
+.sbox .btn{min-height:48px;flex:none}

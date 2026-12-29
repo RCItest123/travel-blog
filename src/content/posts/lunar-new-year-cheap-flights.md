@@ -79,6 +79,6 @@ faq:
 
 我們兩個機票、簽證、租車搞定後就沒再做功課，直到出發前一天才看景點。隨性的行程一路上當然遇到各種困難，但也處處是驚喜。
 
-找便宜機票的方法看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)。
+找便宜機票的方法看 [便宜機票 5 步驟](/posts/how-to-find-cheap-flights/)，結帳前也可以試 [切換訂票語言省 4～6%](/posts/trip-com-switch-language-cheaper-flights/)。
 
 延伸閱讀：[1 美元在國外可以買什麼](/posts/what-1-dollar-buys/)。

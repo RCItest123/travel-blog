@@ -46,6 +46,10 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
 
   <section class="by-topic" aria-label="依主題找文章"><div class="wrap">
     <div class="bt-head"><h2>依主題找文章</h2><p>不知道從哪一國開始看？先挑你現在最需要的。</p></div>
+    <form class="sbox home-s" role="search" action={u('/search/')} method="get">
+      <input name="q" type="search" placeholder="想找什麼？例如：印度簽證" aria-label="搜尋文章" enterkeyhint="search" required />
+      <button class="btn" type="submit">搜尋</button>
+    </form>
     <ul class="topic-grid">
       {Object.entries(TOPICS).map(([k, t]) => (
         <li><a href={u(`/topic/${k}/`)}>
@@ -105,6 +109,7 @@ const featured = FEATURED.map((f) => ({ ...f, p: posts.find((p) => p.id === f.sl
 .bt-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px}
 .bt-head h2{margin:0}
 .bt-head p{margin:0;color:var(--mute);font-size:15px}
+.home-s{margin-bottom:22px}
 .topic-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .topic-grid a{position:relative;display:flex;flex-direction:column;gap:6px;height:100%;padding:22px 18px 18px;border-radius:14px;background:var(--card,transparent);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
 .topic-grid a:hover,.topic-grid a:focus-visible{border-color:var(--lapis);transform:translateY(-2px)}
